@@ -9,6 +9,13 @@ on:
       - '_config.yml'
       - 'locale/**'
       - '.github/workflows/deploy-production.yml'
+      - 'scripts/**'
+      - 'conf.py'
+      - '_toc.yml'
+      - 'references.bib'
+      - 'images/**'
+      - '_static/**'
+      - '_addons/**'
       - '**/*.md'
       - '**/*.ipynb'
       - 'requirements.txt'
@@ -24,6 +31,8 @@ concurrency:
 jobs:
   build-multilingual:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write   # to commit new/updated .po translation files back to the repo
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -36,7 +45,31 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt
-          pip install sphinx-intl
+          pip install sphinx-intl polib deep-translator
+
+      - name: Extract English text (.pot files)
+        run: sphinx-build -b gettext -D nb_execution_mode=off . _build/gettext
+
+      - name: Merge new English text into Spanish .po files
+        run: sphinx-intl update -p _build/gettext -l es
+
+      - name: Machine-translate new or changed paragraphs
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}  # optional; Google Translate is used if not set
+        run: python scripts/auto_translate.py es
+
+      - name: Commit translation updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add locale/
+          if git diff --cached --quiet; then
+            echo "No translation changes"
+          else
+            git commit -m "Update Spanish translations [skip ci]"
+            # If someone pushed in the meantime the push is refused; the next run redoes the translation.
+            git push origin "HEAD:${GITHUB_REF_NAME}" || echo "::warning::Could not push translations (branch moved); they will be regenerated on the next run"
+          fi
 
       - name: Compile translations
         run: |

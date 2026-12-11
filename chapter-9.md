@@ -26,7 +26,7 @@ keywords: []
 
 # Overview
 
-In this experimental practical, students use a spirometer to record the volume of air inhaled and exhaled during normal and forced respiration while simultaneously recording EMGs from respiratory muscles. Overall, this practical helps students to understand the mechanics of respiration, and comprehend the relationship between electrical activation of respiratory muscles and the volume of air inhaled or exhaled. The duration of this practical can vary from 1-2 hours, depending on the complexity of the breathing sequences studied and the number of different respiratory muscles recorded. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](oxa:EPpXta8zJdzN048lz8AR/hZTnTYzQR5EQmCKX51Wj "Ch. 1: Muscle physiology and EMG  basics ")prior to this practical.
+In this experimental practical, students use a spirometer to record the volume of air inhaled and exhaled during normal and forced respiration while simultaneously recording EMGs from respiratory muscles. Overall, this practical helps students to understand the mechanics of respiration, and comprehend the relationship between electrical activation of respiratory muscles and the volume of air inhaled or exhaled. The duration of this practical can vary from 1-2 hours, depending on the complexity of the breathing sequences studied and the number of different respiratory muscles recorded. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)prior to this practical.
 
 # Learning objectives
 
@@ -82,7 +82,7 @@ In this experimental practical, students use a spirometer to record the volume o
 
 ## Types of respiration
 
-Respiration can be divided into two types depending on the effort exerted and the muscles involved: (1) normal respiration (eupnea), which is carried out under resting conditions, and (2) forced respiration (hyperpnea), which occurs when the oxygen demand of the body increases, for example, during exercise {cite:p}`openStax_breathing; whited2023respir` . Normal inhalation is an active process during which primary inspiratory muscles (see below) activate. Normal exhalation is a passive process during which the lungs return to their resting position due to elastic recoil. Forced inhalation involves extra effort to bring more than the normal volume of air into the lungs, and requires the activation of additional muscle groups. Forced exhalation, unlike normal exhalation, is an active process which requires the activation of select muscles to compress the thoracic cavity and lungs beyond the point of normal elastic recoil and push additional air out of the lungs {cite:p}`openStax_breathing`.
+Respiration can be divided into two types depending on the effort exerted and the muscles involved: (1) normal respiration (eupnea), which is carried out under resting conditions, and (2) forced respiration (hyperpnea), which occurs when the oxygen demand of the body increases, for example, during exercise {cite:p}`openStax_breathing, whited2023respir` . Normal inhalation is an active process during which primary inspiratory muscles (see below) activate. Normal exhalation is a passive process during which the lungs return to their resting position due to elastic recoil. Forced inhalation involves extra effort to bring more than the normal volume of air into the lungs, and requires the activation of additional muscle groups. Forced exhalation, unlike normal exhalation, is an active process which requires the activation of select muscles to compress the thoracic cavity and lungs beyond the point of normal elastic recoil and push additional air out of the lungs {cite:p}`openStax_breathing`.
 
 ## Respiratory muscles and the mechanics of respiration
 
@@ -90,7 +90,7 @@ The muscles involved in respiration can be classified as either primary or acces
 
 ### Primary respiratory muscles
 
-The primary inspiratory muscles are the diaphragm and the external intercostals (Fig 1) {cite:p}`sieck2013mechanical; openStax_breathing`. The diaphragm contracts, moving downward to increase the volume of the thoracic cavity in the vertical axis. The external intercostals contract, pulling the rib cage up and out to expand the thoracic cavity in the anterior to posterior axis. During exhalation, the diaphragm and the external intercostals simply relax, returning to their resting positions due to the elastic recoil properties of the lungs and decreasing the volume of the thoracic cavity. Thus, normal inhalation is an active process that requires the activation of the diaphragm and external intercostals, while normal exhalation is a passive process that involves muscle relaxation and elastic recoil of the lungs {cite:p}`sieck2013mechanical; openStax_breathing`.
+The primary inspiratory muscles are the diaphragm and the external intercostals (Fig 1) {cite:p}`sieck2013mechanical, openStax_breathing`. The diaphragm contracts, moving downward to increase the volume of the thoracic cavity in the vertical axis. The external intercostals contract, pulling the rib cage up and out to expand the thoracic cavity in the anterior to posterior axis. During exhalation, the diaphragm and the external intercostals simply relax, returning to their resting positions due to the elastic recoil properties of the lungs and decreasing the volume of the thoracic cavity. Thus, normal inhalation is an active process that requires the activation of the diaphragm and external intercostals, while normal exhalation is a passive process that involves muscle relaxation and elastic recoil of the lungs {cite:p}`sieck2013mechanical, openStax_breathing`.
 
 ```{figure} images/EPpXta8zJdzN048lz8AR-WGrdnDZwZ27a4E8YcK8e-v1.jpeg
 :name: xn9qCYWK2p
@@ -102,7 +102,7 @@ Movement of the diaphragm and external intercostal muscles during normal inspira
 
 ### Accessory respiratory muscles
 
-The accessory muscles are those that only activate during forced respiration, when extra effort is required to pull more air in or push more air out of the lungs {cite:p}`sieck2013mechanical; openStax_breathing`. The accessory muscles involved in forced inhalation are shown in Fig. 2 and include the sternocleidomastoid, the scalenes, the serratus anterior, and the pectoralis minor, among others {cite:p}`troyer1986action; ratnovsky2008mechanics`. These muscles, found in the neck and chest areas, act to expand the volume of the thoracic cavity beyond what can be achieved by the primary inspiratory muscles alone and bring more air in. The accessory muscles involved in forced expiration are shown in Fig. 3 and include the internal intercostals, traversus thoracis, external oblique, internal oblique, and the rectus abdominus {cite:p}`troyer1986action; ratnovsky2008mechanics`. These muscles, located in the chest and abdominal areas, act to further reduce the volume of the thoracic cavity and push more air out of the lungs than what can be achieved by simple elastic recoil.
+The accessory muscles are those that only activate during forced respiration, when extra effort is required to pull more air in or push more air out of the lungs {cite:p}`sieck2013mechanical, openStax_breathing`. The accessory muscles involved in forced inhalation are shown in Fig. 2 and include the sternocleidomastoid, the scalenes, the serratus anterior, and the pectoralis minor, among others {cite:p}`troyer1986action, ratnovsky2008mechanics`. These muscles, found in the neck and chest areas, act to expand the volume of the thoracic cavity beyond what can be achieved by the primary inspiratory muscles alone and bring more air in. The accessory muscles involved in forced expiration are shown in Fig. 3 and include the internal intercostals, traversus thoracis, external oblique, internal oblique, and the rectus abdominus {cite:p}`troyer1986action, ratnovsky2008mechanics`. These muscles, located in the chest and abdominal areas, act to further reduce the volume of the thoracic cavity and push more air out of the lungs than what can be achieved by simple elastic recoil.
 
 ```{figure} images/EPpXta8zJdzN048lz8AR-5C3XpABmhrY8LDxouKXW-v1.png
 :name: J6PBsiWSRk
@@ -212,7 +212,7 @@ Schematic of a spirometer that uses a differential pressure transducer. Image cr
 
 ## Pulmonary volumes and capacities
 
-By analyzing the spirogram we can estimate different pulmonary volumes and capacities (Fig. 8) {cite:p}`guyton2016book; openStax_breathing`. The 3 volumes and 2 capacities that can be measured with spirometry are:
+By analyzing the spirogram we can estimate different pulmonary volumes and capacities (Fig. 8) {cite:p}`guyton2016book, openStax_breathing`. The 3 volumes and 2 capacities that can be measured with spirometry are:
 
 - **tidal volume (TV)**: volume of air inhaled and exhaled under normal, resting conditions
 - **inspiratory reserve volume (IRV)**: additional volume of air that can be inhaled beyond tidal
@@ -335,3 +335,9 @@ Recording software interface. Image credit: Backyard Brains, CC BY-SA
  9. EMGs should be saved and exported in .wav and spirograms in .txt formats for analysis
 10. If gathering data from additional subjects, clean out the spirometer with alcohol wipes and replace the disposable mouthpiece with a new one before proceeding
 
+
+## References
+
+```{bibliography}
+:filter: docname in docnames
+```

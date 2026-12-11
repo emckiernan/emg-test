@@ -35,7 +35,7 @@ keywords: []
 
 # Overview
 
-In this experimental practical, students learn how agonist-antagonist muscle pairs work to produce opposing movements like flexion and extension. Students learn how to record electromyograms (EMGs) from various of these muscle pairs and what types of movements activate them. Overall, this practical is designed to help students gain deeper understanding of the biomechanics of the musculoskeletal system, and how movement is related to electrical activity in groups of muscles. The duration of the practical can be as short as 30 minutes or up to 2 hours, depending on the number of muscle pairs recorded and the complexity of the different muscle activities explored. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](oxa:EPpXta8zJdzN048lz8AR/hZTnTYzQR5EQmCKX51Wj "Ch. 1: Muscle physiology and EMG  basics ")prior to this practical.
+In this experimental practical, students learn how agonist-antagonist muscle pairs work to produce opposing movements like flexion and extension. Students learn how to record electromyograms (EMGs) from various of these muscle pairs and what types of movements activate them. Overall, this practical is designed to help students gain deeper understanding of the biomechanics of the musculoskeletal system, and how movement is related to electrical activity in groups of muscles. The duration of the practical can be as short as 30 minutes or up to 2 hours, depending on the number of muscle pairs recorded and the complexity of the different muscle activities explored. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)prior to this practical.
 
 # Learning objectives
 
@@ -77,7 +77,7 @@ In this experimental practical, students learn how agonist-antagonist muscle pai
 
 ## Joints of the human body
 
-A joint is a specialized structure where two bones meet {cite:p}`levangie2011joint`. If we think back to [Ch. 1: Muscle physiology and EMG basics](oxa:EPpXta8zJdzN048lz8AR/hZTnTYzQR5EQmCKX51Wj "Ch. 1: Muscle physiology and EMG  basics "), joints act as fulcrums or pivot points around which movement occurs. Synovial joints, in which the bones are separated by a space within a joint capsule filled with special fluid, allow for the greatest motility, and are the most prevalent type of joint found in the human body {cite:p}`openStax_joints`. Synovial joints are further classified based on the shape of the bones, the form of their union, and the types of movement possible based on these factors {cite:p}`{numref}`Figure %s <QClq2ogUPX>`` .
+A joint is a specialized structure where two bones meet {cite:p}`levangie2011joint`. If we think back to [Ch. 1: Muscle physiology and EMG basics](chapter-1.md), joints act as fulcrums or pivot points around which movement occurs. Synovial joints, in which the bones are separated by a space within a joint capsule filled with special fluid, allow for the greatest motility, and are the most prevalent type of joint found in the human body {cite:p}`openStax_joints`. Synovial joints are further classified based on the shape of the bones, the form of their union, and the types of movement possible based on these factors ({numref}`Figure %s <QClq2ogUPX>`) .
 
 ```{figure} images/EPpXta8zJdzN048lz8AR-jLP0k4w0kzCdocwoFe0K-v1.png
 :name: QClq2ogUPX
@@ -103,7 +103,7 @@ Tonye Ogele CNX, CC BY-SA 3.0, via Wikimedia Commons, <https://upload.wikimedia.
 
 ### Flexion and extension
 
-In simplest terms, flexion involves bending of the joint, while extension involves straightening (see e.g. {numref}`Figure %s <quLOxq4fuy>`a-d). Flexion and extension occurs in several joint types, including ball-and-socket, condyloid, hinge, and saddle joints {cite:p}`openStax_movements`. For many extremities, like the fingers, arms, and legs, full extension is when the joint is at a 180{sup}`o` angle, though some texts will refer to this neutral position as 0{sup}`o`. Flexion begins when the joint angle decreases, with the final angle at full flexion depending on the joint in question. Extension begins again when the limb moves in the opposite direction and the joint angle increases. Many actions, like walking or repeated bicep curls, involve sequential cycles of flexion and extension {cite:p}`{numref}`Figure %s <iKYfFOGvoB>``.
+In simplest terms, flexion involves bending of the joint, while extension involves straightening (see e.g. {numref}`Figure %s <quLOxq4fuy>`a-d). Flexion and extension occurs in several joint types, including ball-and-socket, condyloid, hinge, and saddle joints {cite:p}`openStax_movements`. For many extremities, like the fingers, arms, and legs, full extension is when the joint is at a 180{sup}`o` angle, though some texts will refer to this neutral position as 0{sup}`o`. Flexion begins when the joint angle decreases, with the final angle at full flexion depending on the joint in question. Extension begins again when the limb moves in the opposite direction and the joint angle increases. Many actions, like walking or repeated bicep curls, involve sequential cycles of flexion and extension ({numref}`Figure %s <iKYfFOGvoB>`).
 
 ```{figure} images/EPpXta8zJdzN048lz8AR-EZzG4O7JVZZVl5WQ6zpi-v1.png
 :name: iKYfFOGvoB
@@ -117,7 +117,7 @@ In some joints, flexion and extension is less intuitive than bending a knee or e
 
 ### Abduction and adduction
 
-Ball-and-socket, condyloid, and saddle joints, but not hinge joints, can also perform opposing movements called abduction and adduction (see {numref}`Figure %s <quLOxq4fuy>`e). In loose terms, abduction refers to moving away, while adduction describes moving toward, though the point of reference for movement is different depending on whether we refer to large limbs like arms and legs, or smaller extremities like fingers {cite:p}`openStax_movements`. In large limbs, the reference point is the midline of the body. For example, abduction of the arm (or more specifically, the shoulder joint) involves lifting the arm laterally away from the torso, while adduction involves lowering the arm back into resting position alongside the torso. For the fingers, abduction means moving the fingers away from one another, e.g. spreading all the fingers or moving a single finger laterally outward, and adduction means bringing them back together {cite:p}`{numref}`Figure %s <BVSYO3GkY2>``. With the thumb, abduction involves moving the digit away from the palm and adduction means bringing the thumb back towards the palm, but these actions can happen in the radial and palmar planes. Angles for abduction and adduction will depend on the joint. For example, the thumb can abduct out to an average of around 50{sup}`o`, while other digits typically reach maximums of 20-30{sup}`o `{cite:p}`erdogan2023evaluation`.
+Ball-and-socket, condyloid, and saddle joints, but not hinge joints, can also perform opposing movements called abduction and adduction (see {numref}`Figure %s <quLOxq4fuy>`e). In loose terms, abduction refers to moving away, while adduction describes moving toward, though the point of reference for movement is different depending on whether we refer to large limbs like arms and legs, or smaller extremities like fingers {cite:p}`openStax_movements`. In large limbs, the reference point is the midline of the body. For example, abduction of the arm (or more specifically, the shoulder joint) involves lifting the arm laterally away from the torso, while adduction involves lowering the arm back into resting position alongside the torso. For the fingers, abduction means moving the fingers away from one another, e.g. spreading all the fingers or moving a single finger laterally outward, and adduction means bringing them back together ({numref}`Figure %s <BVSYO3GkY2>`). With the thumb, abduction involves moving the digit away from the palm and adduction means bringing the thumb back towards the palm, but these actions can happen in the radial and palmar planes. Angles for abduction and adduction will depend on the joint. For example, the thumb can abduct out to an average of around 50{sup}`o`, while other digits typically reach maximums of 20-30{sup}`o `{cite:p}`erdogan2023evaluation`.
 
 ```{figure} images/EPpXta8zJdzN048lz8AR-Esr0oXnb2Gil2T8wIWjt-v1.png
 :name: BVSYO3GkY2
@@ -141,7 +141,7 @@ As the terms indicate, elevation is an upward movement, while depression is down
 
 ### Agonists and antagonists
 
-Opposing movements like flexion and extension are accomplished by agonist and antagonist muscles, known collectively as antagonistic pairs {cite:p}`tortora2018principles`. The classic example of such a pair includes the biceps and triceps muscles. However, which muscle is labelled the agonist or antagonist will depend on the movement being studied {cite:p}`openStax_lever`. The agonist is also called the ‘primer mover’, meaning it is the primary muscle involved in carrying out a specific action. So, the biceps brachii is the prime mover or agonist when examining flexion of the arm, while the triceps brachii fulfills that role in extension {cite:p}`{numref}`Figure %s <oxikRm83EQ>``. If we perform repeated biceps curls, lifting and lowering a weight, we will see alternating cycles of contraction and relaxation in the two muscles.
+Opposing movements like flexion and extension are accomplished by agonist and antagonist muscles, known collectively as antagonistic pairs {cite:p}`tortora2018principles`. The classic example of such a pair includes the biceps and triceps muscles. However, which muscle is labelled the agonist or antagonist will depend on the movement being studied {cite:p}`openStax_lever`. The agonist is also called the ‘primer mover’, meaning it is the primary muscle involved in carrying out a specific action. So, the biceps brachii is the prime mover or agonist when examining flexion of the arm, while the triceps brachii fulfills that role in extension ({numref}`Figure %s <oxikRm83EQ>`). If we perform repeated biceps curls, lifting and lowering a weight, we will see alternating cycles of contraction and relaxation in the two muscles.
 
 ```{figure} images/EPpXta8zJdzN048lz8AR-BVQ0T16wHUzXHNy9O81x-v1.png
 :name: oxikRm83EQ
@@ -158,7 +158,7 @@ The biceps shortens or contracts and the triceps lengthens or relaxes during arm
 
 ### Synergists
 
-Instead of opposing each others actions, some muscles work together. These synergists can act to stabilize a joint to ensure that movement happens only in the desired direction {cite:p}`openStax_lever; tortora2018principles`. Or, synergists can also aid in the contraction itself by providing additional force. Continuing with the same example as above — arm flexion — the agonist is often considered the biceps brachii, while the brachialis and brachioradialis are designated as synergists {cite:p}`{numref}`Figure %s <lnZL7Lff4l>``.
+Instead of opposing each others actions, some muscles work together. These synergists can act to stabilize a joint to ensure that movement happens only in the desired direction {cite:p}`openStax_lever, tortora2018principles`. Or, synergists can also aid in the contraction itself by providing additional force. Continuing with the same example as above — arm flexion — the agonist is often considered the biceps brachii, while the brachialis and brachioradialis are designated as synergists ({numref}`Figure %s <lnZL7Lff4l>`).
 
 ```{figure} images/EPpXta8zJdzN048lz8AR-fn0eQBivGbNMRBJHH9vy-v2.png
 :name: lnZL7Lff4l
@@ -168,7 +168,7 @@ Instead of opposing each others actions, some muscles work together. These syner
 Prime mover and synergists shown with full set of muscles (left) and with biceps dissected out to show muscles below. Image source: OpenStax College, CC BY-SA 3.0, via Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/9/96/Biceps_Muscle_CNX.jpg>
 ```
 
-Interestingly, in other references, the brachialis muscle is labelled as the primary mover for arm flexion, since it generates significantly more force during this action than the biceps. However, the relative contribution of the two muscles can depend on the position of the forearm during movement. The biceps may contribute less force during flexion if the forearm is pronated (palm of the hand facing downward) but more force if it is supinated (face upward) {cite:p}`mansfield2019structure; plantz2023back`. Could you test this in your EMG experiments?
+Interestingly, in other references, the brachialis muscle is labelled as the primary mover for arm flexion, since it generates significantly more force during this action than the biceps. However, the relative contribution of the two muscles can depend on the position of the forearm during movement. The biceps may contribute less force during flexion if the forearm is pronated (palm of the hand facing downward) but more force if it is supinated (face upward) {cite:p}`mansfield2019structure, plantz2023back`. Could you test this in your EMG experiments?
 
 # Experimental protocol
 
@@ -176,8 +176,8 @@ Interestingly, in other references, the brachialis muscle is labelled as the pri
 
 1. Place two surface electrodes over the bicep muscle, in parallel with the muscle fibers, and one on the back of the hand or wrist to serve as the reference/ground
 2. Place another two surface electrodes over the tricep muscle in parallel with the muscle fibers; you can use the reference electrode already on the back of the hand as a common ground
-3. If working with a dual channel SpikerBox (Muscle SpikerBox Pro or the Human SpikerBox), attach two red clips from one of the orange cables to the electrodes over one muscle, and then do the same with the other muscle; both black clips can be connected to the same ground electrode; connect the two orange cables to their corresponding ports on the SpikerBox {cite:p}`{numref}`Figure %s <oI7Gxpn4ek>``
-4. If using two separate Muscle SpikerBoxes with only one channel each, carry out the steps in stage 1 and 2 of the [Ch. 1: Muscle physiology and EMG basics ](oxa:EPpXta8zJdzN048lz8AR/hZTnTYzQR5EQmCKX51Wj "Ch. 1: Muscle physiology and EMG  basics ")experimental protocol to set up the recording devices; you will need two separate phones and two people to press record at the same instant so that the recordings from the two muscles can later be synced (only do if equipment in bullet 3 is not available)
+3. If working with a dual channel SpikerBox (Muscle SpikerBox Pro or the Human SpikerBox), attach two red clips from one of the orange cables to the electrodes over one muscle, and then do the same with the other muscle; both black clips can be connected to the same ground electrode; connect the two orange cables to their corresponding ports on the SpikerBox ({numref}`Figure %s <oI7Gxpn4ek>`)
+4. If using two separate Muscle SpikerBoxes with only one channel each, carry out the steps in stage 1 and 2 of the [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)experimental protocol to set up the recording devices; you will need two separate phones and two people to press record at the same instant so that the recordings from the two muscles can later be synced (only do if equipment in bullet 3 is not available)
 
 ```{figure} images/EPpXta8zJdzN048lz8AR-aHjkFyk3suOJaQBKegLq-v1.png
 :name: oI7Gxpn4ek
@@ -216,3 +216,9 @@ Human SpikerBox from Backyard Brains showing a dual muscle recording. Note that 
 5. Try varying the force, opening and closing the jaw slowly and then holding at the maximum open or clenched position for several seconds
 6. Compare the recording when performing elevation and depression versus other actions like chewing or smiling
 
+
+## References
+
+```{bibliography}
+:filter: docname in docnames
+```
