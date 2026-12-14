@@ -20,349 +20,452 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.19.0\n"
 
+# auto-translated: please review
 msgid "<mark>Experimental practical</mark>"
-msgstr ""
+msgstr "<mark>Práctica experimental</mark>"
 
+# auto-translated: please review
 msgid "Ch. 1: Muscle physiology and EMG basics"
-msgstr ""
+msgstr "Cap. 1: Fisiología muscular y conceptos básicos del EMG"
 
+# auto-translated: please review
 msgid "**Authors:** Erin McKiernan     **Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)    **Date:** February 16, 2025"
-msgstr ""
+msgstr "**Autores:** Erin McKiernan     **Afiliación:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)    **Fecha:** 16 de febrero de 2025"
 
+# auto-translated: please review
 msgid "Overview"
-msgstr ""
+msgstr "Resumen"
 
+# auto-translated: please review
 msgid "In this experimental practical, students learn about the basics of muscle structure and function, and how muscles provide the force to move the three types of lever system found in the human body. Students learn how to record from their skeletal muscles using electromyography, recording muscles from all three types of lever system. Overall, this practical is designed to help students understand the biomechanics of the musculoskeletal system, and how movement is related to electrical activity in excitable muscle cells. The duration of the practical can be as short as 30 minutes or up to 2 hours, depending on the number of muscles recorded and the complexity of the different muscle activities explored."
-msgstr ""
+msgstr "En esta práctica experimental, los alumnos aprenden los fundamentos de la estructura y la función muscular, así como la forma en que los músculos proporcionan la fuerza necesaria para mover los tres tipos de sistemas de palanca que se encuentran en el cuerpo humano. Los alumnos aprenden a registrar la actividad de sus músculos esqueléticos mediante electromiografía, registrando los músculos de los tres tipos de sistemas de palanca. En general, esta práctica está diseñada para ayudar a los alumnos a comprender la biomecánica del sistema musculoesquelético y cómo el movimiento está relacionado con la actividad eléctrica de las células musculares excitables. La duración de la práctica puede oscilar entre 30 minutos y 2 horas, dependiendo del número de músculos registrados y de la complejidad de las diferentes actividades musculares exploradas."
 
+# auto-translated: please review
 msgid "Learning objectives"
-msgstr ""
+msgstr "Objetivos de aprendizaje"
 
+# auto-translated: please review
 msgid "**Before** this practical, students should be able to:"
-msgstr ""
+msgstr "**Antes** de esta actividad práctica, los alumnos deberían ser capaces de:"
 
+# auto-translated: please review
 msgid "identify and describe the function of different cellular components and compartments (e.g. plasma membrane, endoplasmic reticulum)"
-msgstr ""
+msgstr "identificar y describir la función de los diferentes componentes y compartimentos celulares (por ejemplo, la membrana plasmática, el retículo endoplásmico)"
 
+# auto-translated: please review
 msgid "understand the basics of action potential generation, e.g. at the neuromuscular junction"
-msgstr ""
+msgstr "comprender los fundamentos de la generación del potencial de acción, por ejemplo, en la unión neuromuscular"
 
+# auto-translated: please review
 msgid "explain basic concepts in physics, like lever function, work, and force"
-msgstr ""
+msgstr "explicar conceptos básicos de física, como el funcionamiento de la palanca, el trabajo y la fuerza"
 
+# auto-translated: please review
 msgid "**During** this practical, students will:"
-msgstr ""
+msgstr "**Durante** esta actividad práctica, los alumnos:"
 
+# auto-translated: please review
 msgid "learn how to record electromyograms (EMGs) from skeletal muscles"
-msgstr ""
+msgstr "aprender a registrar electromiogramas (EMG) de los músculos esqueléticos"
 
+# auto-translated: please review
 msgid "observe and record changes in the EMG when muscles contract and relax"
-msgstr ""
+msgstr "observar y registrar los cambios en el electromiograma (EMG) cuando los músculos se contraen y se relajan"
 
+# auto-translated: please review
 msgid "investigate the effects of changing the speed and force of contraction on EMG signals"
-msgstr ""
+msgstr "investigar los efectos que tiene la variación de la velocidad y la fuerza de contracción en las señales de EMG"
 
+# auto-translated: please review
 msgid "compare and contrast recordings from three different lever systems in the body"
-msgstr ""
+msgstr "comparar y contrastar las grabaciones de tres sistemas de palancas diferentes del cuerpo"
 
+# auto-translated: please review
 msgid "**After** this practical, students should be able to:"
-msgstr ""
+msgstr "**Tras** esta actividad práctica, los alumnos deberían ser capaces de:"
 
+# auto-translated: please review
 msgid "explain the relationship between muscle cell electrical activity and muscle contraction"
-msgstr ""
+msgstr "Explica la relación entre la actividad eléctrica de las células musculares y la contracción muscular."
 
+# auto-translated: please review
 msgid "understand the basics of EMG recording"
-msgstr ""
+msgstr "comprender los fundamentos del registro de la electromiografía (EMG)"
 
+# auto-translated: please review
 msgid "design further experiments to investigate the activity of different skeletal muscles"
-msgstr ""
+msgstr "diseñar nuevos experimentos para investigar la actividad de diferentes músculos esqueléticos"
 
+# auto-translated: please review
 msgid "Equipment and materials"
-msgstr ""
+msgstr "Equipos y materiales"
 
+# auto-translated: please review
 msgid "[Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) (Backyard Brains)"
-msgstr ""
+msgstr "[Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) (Backyard Brains)"
 
+# auto-translated: please review
 msgid "9V battery to power SpikerBox"
-msgstr ""
+msgstr "Pila de 9 V para alimentar el SpikerBox"
 
+# auto-translated: please review
 msgid "Round surface electrodes (any medical supply provider)"
-msgstr ""
+msgstr "Electrodos de superficie redondos (cualquier proveedor de material sanitario)"
 
+# auto-translated: please review
 msgid "Cable with alligator clips to connect electrodes to SpikerBox (Backyard Brains)"
-msgstr ""
+msgstr "Cable con pinzas cocodrilo para conectar los electrodos al SpikerBox (Backyard Brains)"
 
+# auto-translated: please review
 msgid "Cable to connect SpikerBox to a computer, tablet, or smartphone (Backyard Brains)"
-msgstr ""
+msgstr "Cable para conectar el SpikerBox a un ordenador, una tableta o un smartphone (Backyard Brains)"
 
 msgid "Computer, tablet, or phone with free Backyard Brains [Spike Recorder software](https://backyardbrains.com/products/byb-spike-recorder) installed"
 msgstr ""
 
+# auto-translated: please review
 msgid "Phone or tablet adaptor, 3.5mm aux to USB-C (if no aux port on devices; any provider)"
-msgstr ""
+msgstr "Adaptador para teléfono o tableta, de auxiliar de 3,5 mm a USB-C (si los dispositivos no tienen puerto auxiliar; de cualquier marca)"
 
+# auto-translated: please review
 msgid "Alcohol and cotton swabs to help remove electrodes after recording (optional)"
-msgstr ""
+msgstr "Alcohol y bastoncillos de algodón para ayudar a retirar los electrodos tras el registro (opcional)"
 
+# auto-translated: please review
 msgid "Other indications: Wear loose clothing to permit electrode placement"
-msgstr ""
+msgstr "Otras indicaciones: Lleva ropa holgada para facilitar la colocación de los electrodos."
 
+# auto-translated: please review
 msgid "Background information"
-msgstr ""
+msgstr "Información general"
 
+# auto-translated: please review
 msgid "Skeletal muscles provide force to move levers in human body"
-msgstr ""
+msgstr "Los músculos esqueléticos proporcionan la fuerza necesaria para mover las palancas del cuerpo humano."
 
+# auto-translated: please review
 #, python-brace-format
 msgid "Movements of the human musculoskeletal system are accomplished by sets of bones, joints, and muscles that work together much like lever systems {cite:p}`leversOLI, guyton2016book, openStax_lever`. A lever is composed of a rigid rod or bar (the lever arm) that pivots about a fixed point (the fulcrum) and can move a load or overcome a resistance when a force is applied. Levers are grouped into three classes, depending on the relative placement of the fulcrum, force applied, and the load or resistance ({numref}`01-1`). Class 1 levers have a central fulcrum with the force applied on one side and the load on the other (e.g., a crowbar). For class 2 levers, the load is central and the force and fulcrum are on either side (e.g., a wheelbarrow). For class 3 levers, the force is applied centrally and the fulcrum and load on are opposing ends of the arm (e.g. a pair of tweezers is a pair of 3rd class levers)."
-msgstr ""
+msgstr "Los movimientos del sistema musculoesquelético humano se llevan a cabo gracias a conjuntos de huesos, articulaciones y músculos que funcionan conjuntamente de forma muy similar a los sistemas de palanca {cite:p}`leversOLI, guyton2016book, openStax_lever`. Una palanca está compuesta por una varilla o barra rígida (el brazo de palanca) que gira alrededor de un punto fijo (el punto de apoyo) y que puede mover una carga o superar una resistencia cuando se aplica una fuerza. Las palancas se clasifican en tres tipos, dependiendo de la ubicación relativa del punto de apoyo, la fuerza aplicada y la carga o resistencia ({numref}`01-1`). Las palancas de clase 1 tienen un punto de apoyo central, con la fuerza aplicada en un lado y la carga en el otro (p. ej., una palanca). En las palancas de clase 2, la carga se encuentra en el centro y la fuerza y el punto de apoyo están a ambos lados (p. ej., una carretilla). En las palancas de clase 3, la fuerza se aplica en el centro y el punto de apoyo y la carga se encuentran en extremos opuestos del brazo (por ejemplo, unas pinzas son un par de palancas de tercera clase)."
 
 # auto-translated: please review
 msgid "The three classes of levers — class 1 (a), class 2 (b), and class 3 (c) — with corresponding examples in the human body. Shown are the relative positions of the fulcrum (F), resistance (R), and effort (E) or force applied in each case. Image credit: “Lever Systems of the Human Body\" by Daniel Donnelly, CC BY 4.0, Retrieved from <a href=\"https://www.flickr.com/photos/187096960@N06/51172431376\">https://www.flickr.com/photos/187096960@N06/51172431376</a>"
-msgstr ""
+msgstr "Las tres clases de palancas —clase 1 (a), clase 2 (b) y clase 3 (c)— con los ejemplos correspondientes en el cuerpo humano. Se muestran las posiciones relativas del punto de apoyo (F), la resistencia (R) y el esfuerzo (E) o la fuerza aplicada en cada caso. Crédito de la imagen: «Lever Systems of the Human Body», de Daniel Donnelly, CC BY 4.0, extraída de <a href=\"https://www.flickr.com/photos/187096960@N06/51172431376\">https://www.flickr.com/photos/187096960@N06/51172431376</a>"
 
+# auto-translated: please review
 #, python-brace-format
 msgid "In the human body, bones act as lever arms and joints as fulcrums. The force to overcome a resistance or lift a load is provided by the contraction of skeletal muscles, which are attached to the bones by tendons {cite:p}`leversOLI, guyton2016book, openStax_lever`. All three classes of levers are found in the human body, though some are more common than others. Class 1 levers are rare, but a few examples do exist, including the bone-joint system responsible for head flexion and extension (lowering or lifting the head, respectively; {numref}`01-1`a). In this case, the fulcrum is the joint between the cranium and the first cervical vertebrae. The load, or resistance, is the weight of the head itself. The force to lift the head is applied by contraction of skeletal muscles in the neck and upper back, including the splenius capitis and semispinalis capitis {cite}`openStax_axial`. The lever arm in this case is not as obvious as in long-bone systems, but is the cranium itself. A line can be imagined running diagonally from the neck muscles on the left, up through the cervical joint, and ending at a point on the cranium above the eye socket."
-msgstr ""
+msgstr "En el cuerpo humano, los huesos actúan como brazos de palanca y las articulaciones como puntos de apoyo. La fuerza necesaria para vencer una resistencia o levantar una carga proviene de la contracción de los músculos esqueléticos, que se unen a los huesos mediante tendones {cite:p}`leversOLI, guyton2016book, openStax_lever`. En el cuerpo humano se encuentran las tres clases de palancas, aunque algunas son más comunes que otras. Las palancas de clase 1 son poco frecuentes, pero existen algunos ejemplos, entre ellos el sistema óseo-articular responsable de la flexión y la extensión de la cabeza (bajar o levantar la cabeza, respectivamente; {numref}`01-1`a). En este caso, el punto de apoyo es la articulación entre el cráneo y la primera vértebra cervical. La carga, o resistencia, es el peso de la propia cabeza. La fuerza necesaria para levantar la cabeza se aplica mediante la contracción de los músculos esqueléticos del cuello y la parte superior de la espalda, incluidos el esplenio de la cabeza y el semiespinal de la cabeza {cite}`openStax_axial`. El brazo de palanca en este caso no es tan evidente como en los sistemas de huesos largos, sino que es el propio cráneo. Se puede imaginar una línea que discurre en diagonal desde los músculos del cuello a la izquierda, sube a través de la articulación cervical y termina en un punto del cráneo situado por encima de la cuenca del ojo."
 
 # auto-translated: please review
 #, python-brace-format
 msgid "When a person stands on tip toes, we can see an example of a class 2 lever in the human body ({numref}`01-1`b). The foot is the lever arm, the joints between the bones of the foot and those of the toes — the metatarsophalangeal joints {cite}`openStax_lower` — act as the fulcrum, and the load is the person’s body weight {cite}`leversOLI`. The force required to lift the body is provided by contraction of the gastrocnemius and soleus muscles in the calf {cite}`openStax_limbs`."
-msgstr ""
+msgstr "Cuando una persona se pone de puntillas, podemos observar un ejemplo de palanca de clase 2 en el cuerpo humano ({numref}`01-1`b). El pie es el brazo de palanca, las articulaciones entre los huesos del pie y los de los dedos —las articulaciones metatarsofalángicas {cite}`openStax_lower`— actúan como punto de apoyo, y la carga es el peso corporal de la persona {cite}`leversOLI`. La fuerza necesaria para elevar el cuerpo la proporciona la contracción de los músculos gastrocnemio y sóleo de la pantorrilla {cite}`openStax_limbs`."
 
+# auto-translated: please review
 #, python-brace-format
 msgid "Class 3 levers are the most observed type in the human body {cite}`leversOLI`. The classical example is the complex formed by the biceps brachii, elbow, and forearm ({numref}`01-1`c). In this example, the forearm is the lever arm, the elbow joint is the fulcrum, and the force required to move the arm upwards (flex) or lift a load is provided by the bicep."
-msgstr ""
+msgstr "Las palancas de clase 3 son el tipo más común en el cuerpo humano {cite}`leversOLI`. El ejemplo clásico es el conjunto formado por el bíceps braquial, el codo y el antebrazo ({numref}`01-1`c). En este ejemplo, el antebrazo es el brazo de palanca, la articulación del codo es el punto de apoyo y la fuerza necesaria para mover el brazo hacia arriba (flexión) o levantar una carga la proporciona el bíceps."
 
+# auto-translated: please review
 msgid "Skeletal muscle structure"
-msgstr ""
+msgstr "Estructura del músculo esquelético"
 
+# auto-translated: please review
 #, python-brace-format
 msgid "To understand how muscles contract, we must first know about their structure. Skeletal muscles are composed of multiple fascicles, which are bundles of many smaller muscle fibers surrounded by a layer of connective tissue ({numref}`01-2`). Each muscle fiber is itself composed of many smaller myofibrils, containing the molecular machinery for contraction {cite:p}`guyton2016book, openStax_muscle`. In many skeletal muscles, the fascicles are aligned parallel to one another, running along the length of the muscle. Other muscles show a circular fascicle arrangement. Some muscles have fascicles which meet at one attachment point (convergent), while others feather out from a central tendon (pennate). The arrangement of the fascicles affects the direction and angle at which the fibers can pull, and also affects force generation in the muscle {cite}`openStax_lever`."
-msgstr ""
+msgstr "Para comprender cómo se contraen los músculos, primero debemos conocer su estructura. Los músculos esqueléticos están compuestos por múltiples fascículos, que son haces formados por numerosas fibras musculares más pequeñas rodeadas por una capa de tejido conjuntivo ({numref}`01-2`). Cada fibra muscular está compuesta, a su vez, por numerosas miofibrillas más pequeñas, que contienen el mecanismo molecular necesario para la contracción {cite:p}`guyton2016book, openStax_muscle`. En muchos músculos esqueléticos, los fascículos están alineados en paralelo entre sí, discurriendo a lo largo del músculo. Otros músculos presentan una disposición circular de los fascículos. Algunos músculos tienen fascículos que convergen en un único punto de inserción (convergentes), mientras que otros se extienden en forma de pluma a partir de un tendón central (penados). La disposición de los fascículos influye en la dirección y el ángulo en los que las fibras pueden ejercer tracción, y también afecta a la generación de fuerza en el músculo {cite}`openStax_lever`."
 
+# auto-translated: please review
 msgid "Muscle structure and levels of organization. The top image shows the muscle fascicles. The middle image zooms in on one fascicle to show the muscle fibers. The bottom image zooms in on one muscle fiber to show the myofibrils. Image credit: OpenStax, CC BY 4.0, Retrieved from: <a href=\"https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle\">https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle</a>"
-msgstr ""
+msgstr "Estructura muscular y niveles de organización. La imagen superior muestra los fascículos musculares. La imagen del centro amplía uno de los fascículos para mostrar las fibras musculares. La imagen inferior amplía una fibra muscular para mostrar las miofibrillas. Crédito de la imagen: OpenStax, CC BY 4.0, extraída de: <a href=\"https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle\">https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle</a>"
 
+# auto-translated: please review
 #, python-brace-format
 msgid "Surrounding the muscle fiber is the plasma membrane, or sarcolemma. In the sarcolemma are embedded transmembrane proteins, like ion channels that mediate currents and permit the generation of muscle action potentials (APs). These APs propagate via invaginations in the sarcolemma, known as tranverse (T) tubules ({numref}`01-3`). Positioned right next to the T-tubules is the sarcoplasmic reticulum, the equivalent of endoplasmic reticulum in muscle. Here, select channels respond to the changes in voltage generated by the propagating APs to initiate intracellular events that activate the contractile machinery {cite:p}`guyton2016book, openStax_muscle`."
-msgstr ""
+msgstr "La fibra muscular está rodeada por la membrana plasmática, o sarcolema. En el sarcolema se encuentran incrustadas proteínas transmembranales, como los canales iónicos que median las corrientes y permiten la generación de potenciales de acción muscular (PA). Estos PA se propagan a través de invaginaciones en el sarcolema, conocidas como túbulos transversales (T) ({numref}`01-3`). Justo al lado de los túbulos T se encuentra el retículo sarcoplásmico, el equivalente al retículo endoplásmico en el músculo. Aquí, determinados canales responden a los cambios de voltaje generados por los PA que se propagan para iniciar eventos intracelulares que activan la maquinaria contráctil {cite:p}`guyton2016book, openStax_muscle`."
 
+# auto-translated: please review
 msgid "Invaginations in the sarcolemma form the T-tubules, which run down the myofibrils and are flanked by sarcoplasmic reticulum (SR) on either side. <em>Right</em>: Near the SR, proteins are arranged in sarcomeres, the contractile unit of muscle. Image credit: OpenStax, CC BY 4.0, via Wikimedia Commons <a href=\"https://upload.wikimedia.org/wikipedia/commons/9/94/1023_T-tubule.jpg\">https://upload.wikimedia.org/wikipedia/commons/9/94/1023_T-tubule.jpg</a> and <a href=\"https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle\">https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle</a>"
-msgstr ""
+msgstr "Las invaginaciones del sarcolema forman los túbulos en T, que discurren a lo largo de las miofibrillas y están flanqueados por el retículo sarcoplásmico (RS) a ambos lados. <em>Derecha</em>: Cerca del RS, las proteínas se organizan en sarcómeros, la unidad contráctil del músculo. Crédito de la imagen: OpenStax, CC BY 4.0, a través de Wikimedia Commons <a href=\"https://upload.wikimedia.org/wikipedia/commons/9/94/1023_T-tubule.jpg\">https://upload.wikimedia.org/wikipedia/commons/9/94/1023_T-tubule.jpg</a> y <a href=\"https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle\">https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle</a>"
 
+# auto-translated: please review
 #, python-brace-format
 msgid "The functional contractile unit of skeletal muscle is known as the sarcomere. In skeletal muscles, sarcomeres are arranged in series along the length of the myofibrils. Regular and repeated changes in the density of particular proteins in the sarcomeres is what give skeletal muscles their striped, or striated, look microscopically {cite:p}`Rall2018What`."
-msgstr ""
+msgstr "La unidad contráctil funcional del músculo esquelético se conoce como sarcómero. En los músculos esqueléticos, los sarcómeros se disponen en serie a lo largo de las miofibrillas. Los cambios regulares y repetidos en la densidad de determinadas proteínas de los sarcómeros son los que confieren a los músculos esqueléticos su aspecto rayado, o estriado, al observarlos al microscopio {cite:p}`Rall2018What`."
 
+# auto-translated: please review
 msgid "Sliding filament model and length-tension relationship"
-msgstr ""
+msgstr "Modelo del filamento deslizante y relación entre longitud y tensión"
 
 # auto-translated: please review
 #, python-brace-format
 msgid "Sarcomeres contain a number of proteins, like titin, which acts as a “molecular spring” and is important for establishing elasticity and passive tension in muscles {cite:p}`granzier2006giant`. However, the basis for contraction lies in the interaction between actin (thin) filaments and myosin (thick) filaments {cite:p}`guyton2016book, openStax_contraction`. These filaments are arranged in parallel, with areas of overlap. Myosin can attach to actin via binding sites in the myosin head region, forming what is called a cross-bridge. When the head moves, this causes the filaments to slide past one another, increasing the area of overlap and shortening the sarcomere ({numref}`01-4`)."
-msgstr ""
+msgstr "Los sarcómeros contienen una serie de proteínas, como la titina, que actúa como un «resorte molecular» y es importante para establecer la elasticidad y la tensión pasiva en los músculos {cite:p}`granzier2006giant`. Sin embargo, la base de la contracción radica en la interacción entre los filamentos de actina (delgados) y los filamentos de miosina (gruesos) {cite:p}`guyton2016book, openStax_contraction`. Estos filamentos están dispuestos en paralelo, con zonas de solapamiento. La miosina puede unirse a la actina a través de sitios de unión situados en la región de la cabeza de la miosina, formando lo que se denomina un puente cruzado. Cuando la cabeza se mueve, esto hace que los filamentos se deslicen unos sobre otros, aumentando la zona de solapamiento y acortando el sarcómero ({numref}`01-4`)."
 
 # auto-translated: please review
 msgid "Sliding filament model of muscle contraction. Top image shows sarcomere in relaxed muscle. Filaments have areas of overlap, but are not actively engaged. Bottom image shows sarcomere in contracted muscle. Myosin heads bind to actin filaments, moving inward toward the M-line, and slide to shorten the sarcomere. Image credit: Richfield, David (2014). “Medical gallery of David Richfield”. WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.009. ISSN 2002-4436."
-msgstr ""
+msgstr "Modelo de filamentos deslizantes de la contracción muscular. La imagen superior muestra un sarcómero en un músculo relajado. Los filamentos presentan zonas de solapamiento, pero no están interactuando activamente. La imagen inferior muestra un sarcómero en un músculo contraído. Las cabezas de miosina se unen a los filamentos de actina, se desplazan hacia el interior, en dirección a la línea M, y se deslizan para acortar el sarcómero. Crédito de la imagen: Richfield, David (2014). «Medical gallery of David Richfield». WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.009. ISSN 2002-4436."
 
+# auto-translated: please review
 #, python-brace-format
 msgid "When this happens in multiple sarcomeres along the length of the myofibril, the myofibril shortens. If the same effect occurs in many myofibrils within many fascicles, the entire muscle shortens and produces a contraction. This description of the interaction of the myosin and actin filaments is called the sliding filament model of contraction {cite:p}`openStax_contraction, guyton2016book`. The steps by which the myosin and actin filaments engage, slide, disengage, and then reset is collectively called the cross-bridge cycle (discussed in more detail below)."
-msgstr ""
+msgstr "Cuando esto ocurre en varios sarcómeros a lo largo de la miofibrilla, esta se acorta. Si el mismo efecto se produce en muchas miofibrillas dentro de numerosos fascículos, todo el músculo se acorta y genera una contracción. Esta descripción de la interacción entre los filamentos de miosina y de actina se denomina «modelo de contracción por deslizamiento de filamentos» {cite:p}`openStax_contraction, guyton2016book`. Los pasos mediante los cuales los filamentos de miosina y de actina se acoplan, se deslizan, se desacoplan y, a continuación, se reinician se denominan colectivamente «ciclo del puente cruzado» (que se analiza con más detalle a continuación)."
 
+# auto-translated: please review
 #, python-brace-format
 msgid "There is an optimal, intermediary level of filament overlap that produces maximal tension in the muscle {cite:p}`guyton2016book, openStax_neuro`. Too little overlap and the filaments cannot bind and interact; too much overlap and there is no capacity for additional filament sliding. The relationship between filament overlap (i.e., the length of the sarcomere) and muscle tension is called the length-tension relationship, and is shown in {numref}`01-5`."
-msgstr ""
+msgstr "Existe un nivel óptimo e intermedio de solapamiento de los filamentos que produce la máxima tensión en el músculo {cite:p}`guyton2016book, openStax_neuro`. Si el solapamiento es insuficiente, los filamentos no pueden unirse ni interactuar; si es excesivo, no hay capacidad para que los filamentos se deslicen más. La relación entre la superposición de los filamentos (es decir, la longitud del sarcómero) y la tensión muscular se denomina relación longitud-tensión, y se muestra en {numref}`01-5`."
 
+# auto-translated: please review
 #, python-format
 msgid "Length-tension relationship in muscle. Maximal tension is produced when actin and myosin filaments have optimal overlap for sliding, i.e., at around 80-100% of the sarcomere’s resting length. Image credit: OpenStax, CC BY, <a href=\"https://openstax.org/books/anatomy-and-physiology/pages/10-4-nervous-system-control-of-muscle-tension?query=length-tension&amp;target=%7B%22index%22%3A0%2C%22type%22%3A%22search%22%7D#fs-id2329081\">https://openstax.org/books/anatomy-and-physiology/pages/10-4-nervous-system-control-of-muscle-tension</a>"
-msgstr ""
+msgstr "Relación longitud-tensión en el músculo. La tensión máxima se produce cuando los filamentos de actina y miosina presentan un solapamiento óptimo para el deslizamiento, es decir, en torno al 80-100 % de la longitud de reposo del sarcómero. Crédito de la imagen: OpenStax, CC BY, <a href=\"https://openstax.org/books/anatomy-and-physiology/pages/10-4-nervous-system-control-of-muscle-tension?query=length-tension&amp;target=%7B%22index%22%3A0%2C%22type%22%3A%22search%22%7D#fs-id2329081\">https://openstax.org/books/anatomy-and-physiology/pages/10-4-nervous-system-control-of-muscle-tension</a>"
 
+# auto-translated: please review
 msgid "Excitation-contraction coupling and cross-bridge cycling"
-msgstr ""
+msgstr "Acoplamiento excitación-contracción y ciclo de los puentes transversales"
 
+# auto-translated: please review
 #, python-brace-format
 msgid "How does an action potential (AP) generated at the neuromuscular junction (NMJ)(Action potential generation at the NMJ is not discussed herein, but can be reviewed in Ch. 7 of Guyton & Hall.) lead to cross-bridge cycling within the sarcomeres? In other words, how is excitation coupled to contraction? The AP propagates from the NMJ down through the T-tubules to reach the interior of the myofibrils {cite:p}`openStax_contraction, guyton2016book`. Within the T-tubule, the change in voltage activates a voltage-gated calcium channel known as Ca~v~1.1, or the dihydropyridine receptor (DHPR) {cite:p}`schneider2012skeletal`. The DHPR is mechanically linked to the ryanodine receptor (RyR) embedded in the membrane of the sarcoplasmic reticulum (SR). Activation of DHPR causes a conformational change that, in turn, activates RyR, opening the channel and allowing calcium to exit the SR down its electrochemical gradient. This increase in free intracellular calcium, in turn, permits cross-bridge formation. If calcium is not present, cross-bridges cannot form because a complex of tropomyosin and troponin proteins blocks the myosin binding site on the actin filaments. When calcium binds with troponin, it results in a conformational change that moves tropomyosin out of the way and allows myosin and actin to bind. Once they are bound, the filaments can slide {cite:p}`schneider2012skeletal, openStax_contraction`."
-msgstr ""
+msgstr "¿Cómo es que un potencial de acción (PA) generado en la unión neuromuscular (UNM) —la generación del potencial de acción en la UNM no se aborda en este documento, pero puede consultarse en el capítulo 7 de Guyton y Hall— da lugar al ciclo de los puentes cruzados dentro de los sarcómeros? En otras palabras, ¿cómo se acopla la excitación a la contracción? El PA se propaga desde la JNM a través de los túbulos T hasta llegar al interior de las miofibrillas {cite:p}`openStax_contraction, guyton2016book`. Dentro del túbulo T, el cambio de voltaje activa un canal de calcio dependiente del voltaje conocido como Ca~v~1.1, o receptor de dihidropiridina (DHPR) {cite:p}`schneider2012skeletal`. El DHPR está unido mecánicamente al receptor de rianodina (RyR) incrustado en la membrana del retículo sarcoplásmico (RS). La activación del DHPR provoca un cambio conformacional que, a su vez, activa el RyR, abriendo el canal y permitiendo que el calcio salga del RS siguiendo su gradiente electroquímico. Este aumento del calcio intracelular libre, a su vez, permite la formación de puentes cruzados. Si no hay calcio presente, los puentes cruzados no pueden formarse porque un complejo de proteínas de tropomiosina y troponina bloquea el sitio de unión de la miosina en los filamentos de actina. Cuando el calcio se une a la troponina, se produce un cambio conformacional que aparta la tropomiosina y permite que la miosina y la actina se unan. Una vez unidas, los filamentos pueden deslizarse {cite:p}`schneider2012skeletal, openStax_contraction`."
 
+# auto-translated: please review
 #, python-brace-format
 msgid "To continue cycling, the myosin and actin filaments must also be able to unbind and reset their position. This process requires the input of energy in the form of ATP {cite:p}`openStax_contraction, guyton2016book`. When myosin binds with ATP, it detaches from actin. Subsequently, the ATP is hydrolyzed and the energy released is used to move the myosin head back into the “cocked” position, ready to bind with actin. ADP and one inorganic phosphate remain attached to the myosin head. Then, myosin binds to actin and releases the inorganic phosphate. Next, the myosin head releases the ADP and moves inward in what is called the power stroke, which causes the actin filaments to slide toward the midline and shorten the sarcomere. Cross-bridge cycling continues as long as sufficient ATP and calcium are present. The muscle relaxes when calcium is pumped back into the SR and is no longer available, thereby allowing tropomyosin to block the actin-myosin binding site once more {cite:p}`openStax_contraction, guyton2016book`."
-msgstr ""
+msgstr "Para continuar el ciclo, los filamentos de miosina y actina también deben poder desunirse y restablecer su posición. Este proceso requiere un aporte de energía en forma de ATP {cite:p}`openStax_contraction, guyton2016book`. Cuando la miosina se une al ATP, se desprende de la actina. Posteriormente, el ATP se hidroliza y la energía liberada se utiliza para devolver la cabeza de miosina a la posición «amartillada», lista para unirse a la actina. El ADP y un fosfato inorgánico permanecen unidos a la cabeza de miosina. A continuación, la miosina se une a la actina y libera el fosfato inorgánico. A continuación, la cabeza de la miosina libera el ADP y se desplaza hacia dentro en lo que se denomina «ciclo de potencia», lo que hace que los filamentos de actina se deslicen hacia la línea media y acorten el sarcómero. El ciclo de los puentes cruzados continúa mientras haya suficiente ATP y calcio. El músculo se relaja cuando el calcio se bombea de nuevo al RS y ya no está disponible, lo que permite que la tropomiosina bloquee una vez más el sitio de unión entre la actina y la miosina {cite:p}`openStax_contraction, guyton2016book`."
 
+# auto-translated: please review
 msgid "**Study question**: How do the molecular details of excitation-contraction coupling differ in cardiac and smooth muscle, compared to skeletal muscle?"
-msgstr ""
+msgstr "**Pregunta de estudio**: ¿En qué se diferencian los detalles moleculares del acoplamiento excitación-contracción en el músculo cardíaco y el músculo liso, en comparación con el músculo esquelético?"
 
+# auto-translated: please review
 msgid "Muscle fiber responses, summation, and recruitment"
-msgstr ""
+msgstr "Respuestas de las fibras musculares, sumación y reclutamiento"
 
+# auto-translated: please review
 #, python-brace-format
 msgid "The response of a muscle to stimulation depends on the timing and strength of the stimulus {cite:p}`schneider2012skeletal, openStax_neuro`. If only a brief stimulus occurs, then a muscle fiber will respond with a single AP and only a short (tens to hundreds of milliseconds) twitch will be produced. Because the intracellular events needed to produce a twitch take longer than those to generate an AP, another AP can arrive before the muscle fiber has fully relaxed. If this occurs, the second response will add to the tension already present in the muscle in a process called summation. Achieving sustained muscle fiber contraction and generating tension large enough to do work requires the summation of multiple stimulatory events {cite:p}`schneider2012skeletal, guyton2016book`."
-msgstr ""
+msgstr "La respuesta de un músculo a la estimulación depende de la duración y la intensidad del estímulo {cite:p}`schneider2012skeletal, openStax_neuro`. Si solo se produce un estímulo breve, la fibra muscular responderá con un único potencial de acción (PA) y solo se producirá una contracción corta (de decenas a cientos de milisegundos). Dado que los procesos intracelulares necesarios para producir una contracción duran más que los que generan un PA, puede llegar otro PA antes de que la fibra muscular se haya relajado por completo. Si esto ocurre, la segunda respuesta se sumará a la tensión ya presente en el músculo en un proceso denominado «suma». Para lograr una contracción sostenida de la fibra muscular y generar una tensión lo suficientemente grande como para realizar trabajo, es necesaria la suma de múltiples eventos estimulantes {cite:p}`schneider2012skeletal, guyton2016book`."
 
+# auto-translated: please review
 #, python-brace-format
 msgid "In addition to summation within single muscles fibers, multiple fibers are activated to achieve whole-muscle contraction. A motor neuron and all the muscle fibers it sends signals to (innervates) within a muscle is called a motor unit. Motor units can vary in size, with some motor neurons innervating few fibers (small unit) and others innervating many (large unit). Muscles can vary the force they generate depending on the number and type of motor units that are recruited {cite:p}`openStax_neuro`."
-msgstr ""
+msgstr "Además de la suma de las señales en las fibras musculares individuales, se activan múltiples fibras para lograr la contracción de todo el músculo. Una neurona motora y todas las fibras musculares a las que envía señales (inerva) dentro de un músculo se denominan «unidad motora». Las unidades motoras pueden variar en tamaño: algunas neuronas motoras inervan pocas fibras (unidad pequeña) y otras, muchas (unidad grande). Los músculos pueden variar la fuerza que generan en función del número y el tipo de unidades motoras que se activan {cite:p}`openStax_neuro`."
 
+# auto-translated: please review
 msgid "Muscle responses. <em>Left</em>: Myogram showing tension developed during a muscle fiber twitch resulting from a single, brief stimulus. <em>Right</em>: Multiple stimuli delivered in quick succession produce summation and increasing tension. If stimulation frequency is high enough, the responses fuse into tetanus. Maximal tension and a smooth contraction is achieved. Image credit: Open Stax, CC BY, <a href=\"https://openstax.org/books/anatomy-and-physiology/pages/10-4-nervous-system-control-of-muscle-tension\">https://openstax.org/books/anatomy-and-physiology/pages/10-4-nervous-system-control-of-muscle-tension</a>"
-msgstr ""
+msgstr "Respuestas musculares. <em>Izquierda</em>: Miograma que muestra la tensión desarrollada durante una contracción de una fibra muscular provocada por un único estímulo breve. <em>Derecha</em>: La aplicación de múltiples estímulos en rápida sucesión produce una suma de respuestas y un aumento de la tensión. Si la frecuencia de estimulación es lo suficientemente alta, las respuestas se fusionan en un tetano. Se alcanza la tensión máxima y una contracción suave. Crédito de la imagen: Open Stax, CC BY, <a href=\"https://openstax.org/books/anatomy-and-physiology/pages/10-4-nervous-system-control-of-muscle-tension\">https://openstax.org/books/anatomy-and-physiology/pages/10-4-nervous-system-control-of-muscle-tension</a>"
 
+# auto-translated: please review
 msgid "Measuring electrical activity of skeletal muscles - electromyogram"
-msgstr ""
+msgstr "Medición de la actividad eléctrica de los músculos esqueléticos: electromiograma"
 
+# auto-translated: please review
 #, python-brace-format
 msgid "To record the electrical activity of muscles we use a technique called electromyography, and the recordings we obtain are called electromyograms (EMGs) {cite:p}`garcia2011surface`. EMG recording can be done invasively by inserting electrodes into the muscle of interest, or non-invasively by using surface electrodes placed on the skin above the muscle. Electrode insertion has the advantage of giving ‘cleaner’ EMG recordings in which the activity of separate motor units can be distinguished. However, electrode insertion can be painful and requires sterile conditions to prevent infection, making this type of recording not ideal for classroom settings. Surface electrodes, in contrast, can be easily applied to and removed from the skin without injury. The limitations of this type of extracellular recording include only being able to record from superficial muscles, and recordings which often do not allow for the separation of individual motor units {cite:p}`garcia2011surface`. These limitations are not prohibitive and are typically outweighed by the benefits of non-invasiveness, but should be kept in mind when thinking about electrode placement and data analysis."
-msgstr ""
+msgstr "Para registrar la actividad eléctrica de los músculos utilizamos una técnica denominada electromiografía, y los registros que obtenemos se denominan electromiogramas (EMG) {cite:p}`garcia2011surface`. El registro del EMG puede realizarse de forma invasiva, insertando electrodos en el músculo de interés, o de forma no invasiva, utilizando electrodos de superficie colocados sobre la piel, por encima del músculo. La inserción de electrodos tiene la ventaja de proporcionar registros de EMG «más nítidos», en los que se puede distinguir la actividad de unidades motoras separadas. Sin embargo, la inserción de electrodos puede resultar dolorosa y requiere condiciones estériles para prevenir infecciones, lo que hace que este tipo de registro no sea ideal para entornos educativos. Los electrodos de superficie, por el contrario, pueden colocarse y retirarse fácilmente de la piel sin causar lesiones. Entre las limitaciones de este tipo de registro extracelular se encuentran el hecho de que solo permite registrar la actividad de los músculos superficiales y que, a menudo, los registros no permiten separar las unidades motoras individuales {cite:p}`garcia2011surface`. Estas limitaciones no son insuperables y suelen verse compensadas por las ventajas de la no invasividad, pero deben tenerse en cuenta a la hora de planificar la colocación de los electrodos y el análisis de los datos."
 
+# auto-translated: please review
 #, python-brace-format
 msgid "One of the most common recording configurations is known as a bipolar EMG, or a single differential EMG {cite:p}`garcia2011surface`. Two surface electrodes are placed on the skin above the muscle just a few centimeters apart {numref}`01-7`. By subtracting the signals recorded at the two points and then amplifying the difference, common signals that may result from muscles outside the recording site are largely excluded, and predominantly local changes in activity are recorded. This configuration thereby decreases muscle cross-talk {cite:p}`garcia2011surface`."
-msgstr ""
+msgstr "Una de las configuraciones de registro más habituales se conoce como EMG bipolar o EMG diferencial simple {cite:p}`garcia2011surface`. Se colocan dos electrodos de superficie sobre la piel, por encima del músculo, separados entre sí por unos pocos centímetros {numref}`01-7`. Al restar las señales registradas en los dos puntos y amplificar posteriormente la diferencia, se excluyen en gran medida las señales comunes que puedan provenir de músculos ajenos a la zona de registro, y se registran principalmente los cambios locales en la actividad. De este modo, esta configuración reduce la interferencia entre músculos {cite:p}`garcia2011surface`."
 
+# auto-translated: please review
 msgid "Bipolar EMG recording setup. For simplicity, not all body or recording components are shown. Image credit: Erin C. McKiernan, CC BY, based on a figure from <span class=\"citation\" data-cites=\"garcia2011surface\"></span>."
-msgstr ""
+msgstr "Configuración para el registro de EMG bipolar. Para simplificar, no se muestran todas las partes del cuerpo ni todos los componentes de registro. Crédito de la imagen: Erin C. McKiernan, CC BY, basada en una figura de <span class=\"citation\" data-cites=\"garcia2011surface\"></span>."
 
+# auto-translated: please review
 #, python-brace-format
 msgid "Bipolar surface EMGs can tell us several things about muscle activity {cite:p}`garcia2011surface`. One is the timing of muscle activation and relaxation. Most muscles show very little activity at rest. When activated, we see a noticeable increase in the occurrence of electrical impulses, as shown in Figure <a href=\"#ol35g72GqC\" data-reference-type=\"ref\" data-reference=\"ol35g72GqC\">7</a>, right-hand side. When the muscle relaxes, these impulses disappear and only the baseline noise is recorded. The timing of muscle activity can then be correlated with other measures. We can also, to some extent, estimate the force or effort exerted during a contraction. As the subject increases the force of contraction, we see an increase in both the frequency of electrical impulses and the signal amplitude. These changes result from two factors: (1) a higher frequency of firing in already active motor units, and (2) the recruitment of additional motor units. Remember, we are recording the activity of multiple motor units. With increasing contraction force, more motor units are recruited and begin to fire, their activity sums, and contributes to the frequency and amplitude increases."
-msgstr ""
+msgstr "Los EMG superficiales bipolares pueden proporcionarnos diversa información sobre la actividad muscular {cite:p}`garcia2011surface`. Una de ellas es la sincronización de la activación y la relajación muscular. La mayoría de los músculos muestran muy poca actividad en reposo. Cuando se activan, se observa un aumento notable en la frecuencia de los impulsos eléctricos, tal y como se muestra en la figura <a href=\"#ol35g72GqC\" data-reference-type=\"ref\" data-reference=\"ol35g72GqC\">7</a>, en la parte derecha. Cuando el músculo se relaja, estos impulsos desaparecen y solo se registra el ruido de fondo. El momento en que se produce la actividad muscular puede correlacionarse con otras medidas. También podemos, hasta cierto punto, estimar la fuerza o el esfuerzo ejercido durante una contracción. A medida que el sujeto aumenta la fuerza de contracción, observamos un aumento tanto en la frecuencia de los impulsos eléctricos como en la amplitud de la señal. Estos cambios se deben a dos factores: (1) una mayor frecuencia de disparo en las unidades motoras ya activas, y (2) el reclutamiento de unidades motoras adicionales. Recuerda que estamos registrando la actividad de múltiples unidades motoras. A medida que aumenta la fuerza de contracción, se reclutan más unidades motoras que comienzan a dispararse; su actividad se suma y contribuye al aumento de la frecuencia y la amplitud."
 
+# auto-translated: please review
 msgid "Study questions"
-msgstr ""
+msgstr "Preguntas del estudio"
 
+# auto-translated: please review
 msgid "Where will you need to place the electrodes to record EMGs from a class 1, class 2, or class 3 lever system?"
-msgstr ""
+msgstr "¿Dónde hay que colocar los electrodos para registrar los EMG de un sistema de palancas de clase 1, clase 2 o clase 3?"
 
+# auto-translated: please review
 msgid "Will you be able to record from any muscle you want in each lever system? Why, or why not?"
-msgstr ""
+msgstr "¿Podrás registrar la actividad de cualquier músculo que quieras en cada sistema de palanca? ¿Por qué sí o por qué no?"
 
+# auto-translated: please review
 msgid "How will you know if you have correctly placed the electrodes? What could you do to verify this?"
-msgstr ""
+msgstr "¿Cómo sabrás si has colocado correctamente los electrodos? ¿Qué podrías hacer para comprobarlo?"
 
+# auto-translated: please review
 msgid "Experimental protocol"
-msgstr ""
+msgstr "Protocolo experimental"
 
+# auto-translated: please review
 msgid "Before beginning, make sure you have all the necessary equipment and have installed the [Backyard Brains Spike Recorder software](https://backyardbrains.com/products/byb-spike-recorder) on your computer or smartphone. The following steps will guide you in setting up the equipment and carrying out recordings."
-msgstr ""
+msgstr "Antes de empezar, asegúrate de que dispones de todo el equipo necesario y de que has instalado el software [Backyard Brains Spike Recorder](https://backyardbrains.com/products/byb-spike-recorder) en tu ordenador o smartphone. Los siguientes pasos te guiarán en la configuración del equipo y en la realización de los registros."
 
+# auto-translated: please review
 msgid "Set up EMG recordings"
-msgstr ""
+msgstr "Configurar los registros de EMG"
 
+# auto-translated: please review
 msgid "The [Backyard Brains Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) comes fully assembled and ready to record. All you have to do is connect the battery, cables, and electrodes."
-msgstr ""
+msgstr "El [Backyard Brains Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox)] viene completamente montado y listo para registrar datos. Lo único que hay que hacer es conectar la batería, los cables y los electrodos."
 
+# auto-translated: please review
 msgid "Connect the 9V battery to its terminals on the Muscle SpikerBox"
-msgstr ""
+msgstr "Conecta la pila de 9 V a los terminales correspondientes del Muscle SpikerBox."
 
+# auto-translated: please review
 msgid "Connect the black/blue or green cable to the corresponding computer, tablet, or phone port on the Muscle SpikerBox; note that the smartphone cable is directional and labeled, so make sure you have the correct end inserted into the device"
-msgstr ""
+msgstr "Conecta el cable negro/azul o verde al puerto correspondiente del ordenador, la tableta o el teléfono en el Muscle SpikerBox; ten en cuenta que el cable del smartphone es direccional y está etiquetado, así que asegúrate de introducir el extremo correcto en el dispositivo."
 
+# auto-translated: please review
 msgid "Connect the other end of the black/blue or green cable to your computer, tablet, or phone"
-msgstr ""
+msgstr "Conecta el otro extremo del cable negro/azul o verde a tu ordenador, tableta o teléfono"
 
+# auto-translated: please review
 msgid "Connect the orange cable to its corresponding port on the Muscle SpikerBox"
-msgstr ""
+msgstr "Conecta el cable naranja al puerto correspondiente del Muscle SpikerBox."
 
+# auto-translated: please review
 msgid "Place the surface electrodes over the muscle of interest, just a few centimeters apart and oriented parallel to the muscle fibers; remember that to record each lever type, you will have to change the electrode placement between experiments"
-msgstr ""
+msgstr "Coloca los electrodos de superficie sobre el músculo de interés, separados unos pocos centímetros entre sí y orientados en paralelo a las fibras musculares; recuerda que, para registrar cada tipo de palanca, tendrás que cambiar la colocación de los electrodos entre un experimento y otro."
 
+# auto-translated: please review
 msgid "Class 1 lever - example muscle of interest: splenius capitis"
-msgstr ""
+msgstr "Palanca de clase 1: ejemplo de músculo de interés: el esplenio de la cabeza"
 
+# auto-translated: please review
 msgid "Class 2 lever - example muscle of interest: gastrocnemius"
-msgstr ""
+msgstr "Palanca de clase 2: ejemplo de músculo de interés: el gastrocnemio"
 
+# auto-translated: please review
 msgid "Class 3 lever - example muscle of interest: biceps brachii"
-msgstr ""
+msgstr "Palanca de clase 3: ejemplo de músculo de interés: bíceps braquial"
 
+# auto-translated: please review
 msgid "Connect each of the red alligator clips on the end of the orange cable to one of the muscle surface electrodes; make sure the metal clips do not touch and try to avoid entangling the cables"
-msgstr ""
+msgstr "Conecta cada una de las pinzas cocodrilo rojas situadas en el extremo del cable naranja a uno de los electrodos musculares superficiales; asegúrate de que las pinzas metálicas no se toquen e intenta evitar que los cables se enreden."
 
+# auto-translated: please review
 msgid "Hold the black alligator clip (reference) in your hand, or connect it to another surface electrode on the back of your hand or some other area away from the recording site, e.g. over a bone"
-msgstr ""
+msgstr "Sujeta con la mano la pinza cocodrilo negra (referencia) o conéctala a otro electrodo de superficie situado en el dorso de la mano o en cualquier otra zona alejada del lugar de registro, por ejemplo, sobre un hueso."
 
+# auto-translated: please review
 msgid "To improve the EMG signal, the area where the electrodes will be placed can be cleaned with alcohol prior to placement; wait until the area is dry to place the electrode"
-msgstr ""
+msgstr "Para mejorar la señal EMG, se puede limpiar con alcohol la zona donde se colocarán los electrodos antes de su colocación; espera a que la zona esté seca para colocar el electrodo."
 
+# auto-translated: please review
 msgid "Electrode gel can be placed to improve conduction but is often not necessary, especially if the electrodes have strong glue to make good contact with the skin"
-msgstr ""
+msgstr "Se puede aplicar gel para electrodos con el fin de mejorar la conducción, pero a menudo no es necesario, sobre todo si los electrodos cuentan con un adhesivo potente que garantiza un buen contacto con la piel."
 
+# auto-translated: please review
 msgid "To avoid noise artifacts, ensure that no clothing is touching the electrodes or brushing"
-msgstr ""
+msgstr "Para evitar artefactos de ruido, asegúrate de que ninguna prenda de ropa toque los electrodos ni roce"
 
+# auto-translated: please review
 msgid "against the cables during recording"
-msgstr ""
+msgstr "contra los cables durante la grabación"
 
+# auto-translated: please review
 msgid "Left: EMG setup with electrodes connected to Muscle SpikerBox. (Connection to computer or smartphone not shown.) Image credit: Backyard Brains, CC BY NC. Retrieved from: <a href=\"https://backyardbrains.com/products/muscle-spikerbox\">https://backyardbrains.com/products/muscle-spikerbox</a>"
-msgstr ""
+msgstr "Izquierda: Montaje del EMG con electrodos conectados al Muscle SpikerBox. (No se muestra la conexión al ordenador o al smartphone.) Crédito de la imagen: Backyard Brains, CC BY NC. Obtenido de: <a href=\"https://backyardbrains.com/products/muscle-spikerbox\">https://backyardbrains.com/products/muscle-spikerbox</a>"
 
+# auto-translated: please review
 msgid "Test EMG recordings"
-msgstr ""
+msgstr "Registros de EMG de prueba"
 
+# auto-translated: please review
 msgid "Turn on the Muscle SpikerBox by rotating the black wheel switch on the side, a green light should turn on; note that electrodes should be connected before turning on the device and disconnected only after the device is turned off to avoid a nasty feedback noise!"
-msgstr ""
+msgstr "Enciende el Muscle SpikerBox girando el interruptor giratorio negro situado en el lateral; debería encenderse una luz verde. Ten en cuenta que debes conectar los electrodos antes de encender el dispositivo y desconectarlos solo después de haberlo apagado para evitar un molesto ruido de retroalimentación."
 
+# auto-translated: please review
 #, python-brace-format
 msgid "Open the Spiker Recorder software and explore the controls and settings; for more info on software use, see {cite}`spikeRecorder`"
-msgstr ""
+msgstr "Abre el programa Spiker Recorder y explora los controles y ajustes; para obtener más información sobre el uso del programa, consulta {cite}`spikeRecorder`"
 
+# auto-translated: please review
 msgid "Snap your fingers near the recording device; if you see a corresponding artifact on the screen, this means you are recording only audio; to begin recording muscle activity, adjust the settings by pressing the ‘Config’ button and connecting to the indicated port"
-msgstr ""
+msgstr "Chasquea los dedos cerca del dispositivo de grabación; si ves un artefacto correspondiente en la pantalla, significa que solo estás grabando audio; para empezar a grabar la actividad muscular, ajusta la configuración pulsando el botón «Config» y conectándote al puerto indicado."
 
+# auto-translated: please review
 msgid "Ask the subject to briefly contract and relax the muscle of interest, and verify that electric potentials are observed during the contraction"
-msgstr ""
+msgstr "Pide al sujeto que contraiga y relaje brevemente el músculo en cuestión, y comprueba si se observan potenciales eléctricos durante la contracción."
 
+# auto-translated: please review
 msgid "Check your signal to noise ratio; if the signal is too small, you can adjust the gain by turning the wheel switch to the right"
-msgstr ""
+msgstr "Comprueba la relación señal-ruido; si la señal es demasiado débil, puedes ajustar la ganancia girando el interruptor giratorio hacia la derecha."
 
+# auto-translated: please review
 msgid "Try saving a recording to your computer or smartphone; format will be .wav, and is usually saved to a music folder or other place where audio files are stored"
-msgstr ""
+msgstr "Prueba a guardar una grabación en tu ordenador o smartphone; el formato será .wav y, por lo general, se guarda en una carpeta de música o en cualquier otro lugar donde se almacenen archivos de audio."
 
+# auto-translated: please review
 msgid "Recording software interface. Image credit: Backyard Brains, CC BY NC. Retrieved from: <a href=\"https://help.backyardbrains.com/support/solutions/articles/43000607420-spike-recorder-for-pc-mac-linux\">https://help.backyardbrains.com/support/solutions/articles/43000607420-spike-recorder-for-pc-mac-linux</a>"
-msgstr ""
+msgstr "Interfaz del software de grabación. Crédito de la imagen: Backyard Brains, CC BY NC. Obtenido de: <a href=\"https://help.backyardbrains.com/support/solutions/articles/43000607420-spike-recorder-for-pc-mac-linux\">https://help.backyardbrains.com/support/solutions/articles/43000607420-spike-recorder-for-pc-mac-linux</a>"
 
+# auto-translated: please review
 msgid "Collect EMG data"
-msgstr ""
+msgstr "Recopilar datos de EMG"
 
+# auto-translated: please review
 msgid "Make sure device is ready to record and the volunteer is in a resting position"
-msgstr ""
+msgstr "Asegúrate de que el dispositivo esté listo para grabar y de que el voluntario se encuentre en posición de reposo."
 
+# auto-translated: please review
 msgid "Before the recording begins, have the volunteer think about the type of movement they need to make to activate the muscle of interest, e.g., for the gastrocnemius muscle, this will involved standing on tip toes, whereas for the splenius capitis, this will involve lifting the head"
-msgstr ""
+msgstr "Antes de comenzar la grabación, pide al voluntario que piense en el tipo de movimiento que debe realizar para activar el músculo en cuestión; por ejemplo, en el caso del músculo gastrocnemio, esto implicará ponerse de puntillas, mientras que, en el caso del músculo esplenio de la cabeza, implicará levantar la cabeza."
 
+# auto-translated: please review
 msgid "When the volunteer is ready, press record on the Spike Recorder interface"
-msgstr ""
+msgstr "Cuando el voluntario esté listo, pulsa el botón de grabación en la interfaz de Spike Recorder."
 
+# auto-translated: please review
 msgid "Instruct the volunteer to remain relaxed for a few seconds after the recording begins, then contract the muscle of interest for a few seconds, and then relax again for a few seconds"
-msgstr ""
+msgstr "Indica al voluntario que se mantenga relajado durante unos segundos después de que comience la grabación, que a continuación contraiga el músculo en cuestión durante unos segundos y que, después, vuelva a relajarse durante unos segundos."
 
+# auto-translated: please review
 msgid "Have the volunteer repeat the above sequence at least 3 times so you can get various measures"
-msgstr ""
+msgstr "Pide al voluntario que repita la secuencia anterior al menos tres veces para que puedas obtener varias mediciones."
 
+# auto-translated: please review
 msgid "Terminate the recording and save the data to your computer, tablet, or phone; recordings should be saved and exported in .wav format for analysis"
-msgstr ""
+msgstr "Finaliza la grabación y guarda los datos en tu ordenador, tableta o teléfono; las grabaciones deben guardarse y exportarse en formato .wav para su análisis."
 
+# auto-translated: please review
 msgid "Start a new recording to examine the effects of contraction force on the EMG signal"
-msgstr ""
+msgstr "Inicia una nueva grabación para analizar los efectos de la fuerza de contracción sobre la señal EMG"
 
+# auto-translated: please review
 msgid "Instruct the subject to perform the first contraction with very little force, then pause, then perform and second contraction with greater force, then pause, and finally perform a third contraction with maximal force"
-msgstr ""
+msgstr "Indica al sujeto que realice la primera contracción con muy poca fuerza, que luego haga una pausa, que a continuación realice una segunda contracción con mayor fuerza, que vuelva a hacer una pausa y, por último, que realice una tercera contracción con la máxima fuerza posible."
 
+# auto-translated: please review
 msgid "Terminate the recordings and save the data to your computer or smartphone"
-msgstr ""
+msgstr "Finaliza las grabaciones y guarda los datos en tu ordenador o smartphone"
 
+# auto-translated: please review
 msgid "Start a new recording to examine the effects of fatigue on the EMG signal"
-msgstr ""
+msgstr "Inicia un nuevo registro para analizar los efectos de la fatiga en la señal EMG"
 
+# auto-translated: please review
 msgid "Instruct the subject to contract the muscle of interest and maintain the contraction for as long as they can; how long can they hold it? what happens as they start to tire? what happens if they use minimal versus maximal force?"
-msgstr ""
+msgstr "Pide al participante que contraiga el músculo en cuestión y mantenga la contracción todo el tiempo que pueda; ¿cuánto tiempo es capaz de mantenerla? ¿Qué ocurre cuando empieza a cansarse? ¿Qué ocurre si aplica una fuerza mínima en lugar de una máxima?"
 
+# auto-translated: please review
 msgid "Terminate the recording and save the data to your computer, tablet, or phone"
-msgstr ""
+msgstr "Finaliza la grabación y guarda los datos en tu ordenador, tableta o teléfono"
 
+# auto-translated: please review
 msgid "Repeat the above for each muscle belonging to the three lever systems types; subjects should rest for a few minutes between recordings"
-msgstr ""
+msgstr "Repite lo anterior con cada músculo perteneciente a los tres tipos de sistemas de palanca; los participantes deben descansar unos minutos entre cada registro."
 
+# auto-translated: please review
 msgid "Remember to label your data so you know to which subject, muscle, and experiment type each recording belongs"
-msgstr ""
+msgstr "Recuerda etiquetar tus datos para saber a qué sujeto, músculo y tipo de experimento corresponde cada registro."
 
+# auto-translated: please review
 msgid "References"
-msgstr ""
+msgstr "Referencias"

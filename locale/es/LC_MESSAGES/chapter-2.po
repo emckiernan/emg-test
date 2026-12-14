@@ -20,27 +20,33 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.19.0\n"
 
+# auto-translated: please review
 msgid "<mark>Analysis practical</mark>"
-msgstr ""
+msgstr "<mark>Análisis práctico</mark>"
 
+# auto-translated: please review
 msgid "Ch. 2: Graphing and visually exploring EMG data"
-msgstr ""
+msgstr "Cap. 2: Representación gráfica y exploración visual de datos de EMG"
 
+# auto-translated: please review
 msgid "**Authors:** Erin McKiernan (1,2), Ana Daniela del Rio Pulido(1), Noel Isaias Plascencia Diaz(1), Mitsui Myrna Salgado Saito(1)        **Affiliation:** (1) Universidad Nacional Autónoma de México (UNAM), (2) Open Research Community Accelerator (ORCA)    **Date:** February 16, 2025"
-msgstr ""
+msgstr "**Autores:** Erin McKiernan (1,2), Ana Daniela del Río Pulido (1), Noel Isaias Plascencia Díaz (1), Mitsui Myrna Salgado Saito (1) **Afiliación:** (1) Universidad Nacional Autónoma de México (UNAM), (2) Open Research Community Accelerator (ORCA)    **Fecha:** 16 de febrero de 2025"
 
+# auto-translated: please review
 msgid "Overview"
-msgstr ""
+msgstr "Resumen"
 
 # auto-translated: please review
 msgid "The objective of this data analysis practical is to graph and explore EMG recordings made from different skeletal muscles during various physical activities. The recordings visualized below can be found in our GitHub repository (<https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data>), or new recordings can be obtained by performing the experimental practical in [Ch. 1: Muscle physiology and EMG basics](chapter-1.md). The duration of this practical could vary depending on the programming experience of students and the goals of the class. This practical could be carried out in multiple sessions, especially if students are asked to first record EMGs and then graph their own recordings. Or, since this is an analysis practical, it could be done asynchronously as an assigned homework."
-msgstr ""
+msgstr "El objetivo de esta práctica de análisis de datos es representar gráficamente y explorar los registros de EMG obtenidos de diferentes músculos esqueléticos durante diversas actividades físicas. Los registros que se muestran a continuación se pueden encontrar en nuestro repositorio de GitHub (<https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data>), o bien se pueden obtener nuevos registros realizando la práctica experimental del [Cap. 1: Fisiología muscular y conceptos básicos del EMG](chapter-1.md). La duración de esta práctica podría variar en función de la experiencia en programación de los alumnos y de los objetivos de la clase. Esta práctica podría llevarse a cabo en varias sesiones, especialmente si se pide a los alumnos que primero registren los EMG y luego representen gráficamente sus propios registros. O bien, dado que se trata de una práctica de análisis, podría realizarse de forma asíncrona como tarea asignada."
 
+# auto-translated: please review
 msgid "Setting up the notebook"
-msgstr ""
+msgstr "Configuración del portátil"
 
+# auto-translated: please review
 msgid "We begin by setting up the Jupyter notebook and importing the Python modules for plotting figures. We include commands to view plots in the notebook, and to create figures with good resolution and large labels."
-msgstr ""
+msgstr "Empezamos configurando el cuaderno de Jupyter e importando los módulos de Python necesarios para trazar gráficos. Incluimos comandos para visualizar los gráficos en el cuaderno y para crear figuras con buena resolución y etiquetas grandes."
 
 #, python-brace-format, python-format
 msgid ""
@@ -58,8 +64,9 @@ msgid ""
 "plt.rcParams['lines.linewidth'] = 1.6 # line width for plotting"
 msgstr ""
 
+# auto-translated: please review
 msgid "Next, we import various modules for extracting data and scientific computing."
-msgstr ""
+msgstr "A continuación, importamos varios módulos para la extracción de datos y el cálculo científico."
 
 msgid ""
 "import numpy as np\n"
@@ -67,8 +74,9 @@ msgid ""
 "import wave"
 msgstr ""
 
+# auto-translated: please review
 msgid "The following cell makes a copy of the necessary data files for this lesson from repository [https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data](https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data)"
-msgstr ""
+msgstr "La siguiente celda crea una copia de los archivos de datos necesarios para esta lección a partir del repositorio [https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data](https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data)"
 
 #, python-brace-format
 msgid ""
@@ -112,11 +120,13 @@ msgid ""
 "            print(f\"⚠️ Failed to download {name}: HTTP {response.status_code}\")\n"
 msgstr ""
 
+# auto-translated: please review
 msgid "Extracting and graphing the data"
-msgstr ""
+msgstr "Extracción y representación gráfica de los datos"
 
+# auto-translated: please review
 msgid "EMG recordings were obtained using the Backyard Brains Muscle SpikerBox, and are saved as audio files in .wav format. So, we first have to open the .wav files and extract the data. We can also extract the number of recording channels and sampling rate."
-msgstr ""
+msgstr "Los registros EMG se obtuvieron utilizando el Muscle SpikerBox de Backyard Brains y se guardaron como archivos de audio en formato .wav. Por lo tanto, primero tenemos que abrir los archivos .wav y extraer los datos. También podemos extraer el número de canales de grabación y la frecuencia de muestreo."
 
 #, python-format
 msgid ""
@@ -145,8 +155,9 @@ msgid ""
 "The sampling rate of the recording is 44100 Hz.\n"
 msgstr ""
 
+# auto-translated: please review
 msgid "Now, let's plot the EMG. The following recording was made from the calf muscle during repeated calf raises."
-msgstr ""
+msgstr "Ahora, tracemos el gráfico del EMG. El siguiente registro se obtuvo del músculo de la pantorrilla durante una serie de elevaciones repetidas de la pantorrilla."
 
 msgid ""
 "plt.figure(figsize=(18,6))\n"
@@ -159,8 +170,9 @@ msgstr ""
 msgid "<Figure size 1800x600 with 1 Axes>"
 msgstr ""
 
+# auto-translated: please review
 msgid "We can define a function to allow us to quickly extract and graph different EMG recordings. The input to the function is the name of the file we want to analyze."
-msgstr ""
+msgstr "Podemos definir una función que nos permita extraer y representar gráficamente con rapidez diferentes registros de EMG. La entrada de la función es el nombre del archivo que queremos analizar."
 
 #, python-format
 msgid ""
@@ -191,119 +203,151 @@ msgid ""
 "    return"
 msgstr ""
 
+# auto-translated: please review
 msgid "Exploring the activity of different muscles"
-msgstr ""
+msgstr "Análisis de la actividad de diferentes músculos"
 
+# auto-translated: please review
 msgid "Using our function, we can now dive into our repository of recordings and look at the EMGs of different muscles recorded during various physical activities."
-msgstr ""
+msgstr "Gracias a nuestra función, ahora podemos explorar nuestro repositorio de grabaciones y examinar los EMG de diferentes músculos registrados durante diversas actividades físicas."
 
+# auto-translated: please review
 msgid "Biceps muscle"
-msgstr ""
+msgstr "Músculo bíceps"
 
+# auto-translated: please review
 msgid "The following EMG was recorded from the biceps muscle during repeated (3) contractions with intermittent rest periods."
-msgstr ""
+msgstr "Se registró el siguiente electrograma muscular (EMG) del músculo bíceps durante tres (3) contracciones repetidas con períodos de descanso intermitentes."
 
 msgid "EMG(file='data/S10_EMG_calf_intermittent.wav')"
 msgstr ""
 
+# auto-translated: please review
 msgid "The following EMG was recorded from the biceps as the subject sustained a contraction and gradually increased the amount of force (i.e., recruitment)."
-msgstr ""
+msgstr "Se registró el siguiente EMG del bíceps mientras el sujeto mantenía una contracción y aumentaba gradualmente la fuerza ejercida (es decir, el reclutamiento)."
 
+# auto-translated: please review
 msgid "Study questions and exercises:"
-msgstr ""
+msgstr "Preguntas de repaso y ejercicios:"
 
+# auto-translated: please review
 msgid "How do the recordings differ when we look at intermittent versus sustained muscle contractions?"
-msgstr ""
+msgstr "¿En qué se diferencian los registros cuando comparamos las contracciones musculares intermitentes con las sostenidas?"
 
+# auto-translated: please review
 msgid "Which features of the EMG recording change as the subject increases the force of contraction, and how? In other words, how might we quantify motor unit recruitment?"
-msgstr ""
+msgstr "¿Qué características del registro electromiográfico cambian a medida que el sujeto aumenta la fuerza de contracción, y de qué manera? En otras palabras, ¿cómo podríamos cuantificar el reclutamiento de unidades motoras?"
 
+# auto-translated: please review
 msgid "What other exercises could you carry out while recording from the biceps muscle, and how would you expect the EMG recordings to look?"
-msgstr ""
+msgstr "¿Qué otros ejercicios se podrían realizar mientras se realiza un registro del músculo bíceps y cómo se espera que sean los registros EMG?"
 
+# auto-translated: please review
 msgid "If you have recording equipment available, record from your own biceps muscle and then extract and graph your data."
-msgstr ""
+msgstr "Si dispones de un equipo de registro, realiza una medición en tu propio bíceps y, a continuación, extrae los datos y representa gráficamente los resultados."
 
+# auto-translated: please review
 msgid "Triceps muscle"
-msgstr ""
+msgstr "Músculo tríceps"
 
+# auto-translated: please review
 msgid "The following recording was made from the triceps muscle while the subject performed triceps dips."
-msgstr ""
+msgstr "La siguiente grabación se realizó en el músculo tríceps mientras el sujeto realizaba fondos de tríceps."
 
 msgid "EMG(file='data/S1_EMG_tricep_dips.wav')"
 msgstr ""
 
+# auto-translated: please review
 msgid "This next recording is more complex. It was made from the triceps muscle and included the following sequence of activities: (1) for the first 10 seconds, the subject was at rest, (2) then for the following 10 seconds, the subject turned their arm to activate the triceps isometrically, (3) then the subject changed position, and (4) finally, during the last 20 seconds, the subject repeatedly lifted and lowered a bottle with water inside (i.e., similar to an overhead triceps extension)."
-msgstr ""
+msgstr "El siguiente registro es más complejo. Se realizó en el músculo tríceps e incluyó la siguiente secuencia de actividades: (1) durante los primeros 10 segundos, el sujeto permaneció en reposo; (2) a continuación, durante los siguientes 10 segundos, el sujeto giró el brazo para activar el tríceps de forma isométrica; (3) después, el sujeto cambió de posición, y (4) por último, durante los últimos 20 segundos, el sujeto levantó y bajó repetidamente una botella llena de agua (es decir, de forma similar a una extensión de tríceps por encima de la cabeza)."
 
 msgid "EMG(file='data/S1_EMG_tricep_twistWeight.wav')"
 msgstr ""
 
+# auto-translated: please review
 msgid "Why do you think the triceps dip recording shows a high level of continuous activity despite the fact that the dips involve an up-and-down movement?"
-msgstr ""
+msgstr "¿Por qué crees que el registro de las flexiones de tríceps muestra un alto nivel de actividad continua a pesar de que estas implican un movimiento de subida y bajada?"
 
+# auto-translated: please review
 msgid "How is the triceps dip activity different from the repeated triceps extension at the end of the second recording, and why?"
-msgstr ""
+msgstr "¿En qué se diferencia el ejercicio de fondos de tríceps de la extensión repetida de tríceps que aparece al final de la segunda grabación, y por qué?"
 
+# auto-translated: please review
 msgid "What other exercises could you carry out while recording from the triceps muscle, and how would you expect the EMG recordings to look?"
-msgstr ""
+msgstr "¿Qué otros ejercicios se podrían realizar mientras se realiza un registro del músculo tríceps y cómo se esperarían que fueran los registros EMG?"
 
+# auto-translated: please review
 msgid "If you have recording equipment available, record from your own triceps muscle and then extract and graph your data."
-msgstr ""
+msgstr "Si dispones de un equipo de registro, realiza un registro de tu propio tríceps y, a continuación, extrae los datos y representa gráficamente los resultados."
 
+# auto-translated: please review
 msgid "Forearm muscles"
-msgstr ""
+msgstr "Músculos del antebrazo"
 
+# auto-translated: please review
 msgid "The following recording was made from the forearm while the subject repeatedly pressed a hand gripper exercise device. It shows five contractions in total, with the last one sustained for a longer period of time than the previous four."
-msgstr ""
+msgstr "La siguiente grabación se realizó en el antebrazo mientras el sujeto apretaba repetidamente un dispositivo de ejercicio de tipo «hand gripper». Muestra un total de cinco contracciones, siendo la última más prolongada que las cuatro anteriores."
 
 msgid "EMG(file='data/S2_EMG_forearm_grip.wav')"
 msgstr ""
 
+# auto-translated: please review
 msgid "The next recording was made from the forearm while the subject participated in an arm wrestling match. Around second 14, the subject lost the match."
-msgstr ""
+msgstr "La siguiente grabación se realizó desde el antebrazo mientras el sujeto participaba en un pulso. Alrededor del segundo 14, el sujeto perdió el pulso."
 
 msgid "EMG(file='data/S2_EMG_forearm_wrestle.wav')"
 msgstr ""
 
+# auto-translated: please review
 msgid "What muscles are found in the forearm, and which could be contributing to the EMG signal?"
-msgstr ""
+msgstr "¿Qué músculos hay en el antebrazo y cuáles podrían estar contribuyendo a la señal del EMG?"
 
+# auto-translated: please review
 msgid "What other muscles, besides those in the forearm, might be activated during an arm wrestling match? Would you expect to see differences in their EMGs during this activity?"
-msgstr ""
+msgstr "¿Qué otros músculos, además de los del antebrazo, podrían activarse durante un pulso? ¿Esperarías observar diferencias en sus EMG durante esta actividad?"
 
+# auto-translated: please review
 msgid "What other exercises could you carry out while recording from the forearm muscles, and how would you expect the EMG recordings to look?"
-msgstr ""
+msgstr "¿Qué otros ejercicios se podrían realizar mientras se registran los músculos del antebrazo y cómo se espera que sean los registros EMG?"
 
+# auto-translated: please review
 msgid "If you have recording equipment available, record from your own forearm and then extract and graph your data."
-msgstr ""
+msgstr "Si dispones de un equipo de registro, realiza la medición en tu propio antebrazo y, a continuación, extrae los datos y representa gráficamente los resultados."
 
+# auto-translated: please review
 msgid "Jaw muscles"
-msgstr ""
+msgstr "Músculos de la mandíbula"
 
+# auto-translated: please review
 msgid "The following EMG was recorded from the jaw muscles. For the first 50 seconds, the subject  chewed a soft, gummy candy. Then there were 10 seconds of rest. And finally, for the last ten seconds the subject made a forced smile."
-msgstr ""
+msgstr "Se registró el siguiente electrograma muscular (EMG) de los músculos de la mandíbula. Durante los primeros 50 segundos, el sujeto masticó un caramelo blando y gomoso. A continuación, hubo 10 segundos de descanso. Y, por último, durante los últimos diez segundos, el sujeto esbozó una sonrisa forzada."
 
 msgid "EMG(file='data/S3_EMG_jawMuscle_chewSmile.wav')"
 msgstr ""
 
+# auto-translated: please review
 msgid "Which muscles control chewing and smiling, and which could be contributing to the EMG signal?"
-msgstr ""
+msgstr "¿Qué músculos controlan la masticación y la sonrisa, y cuáles podrían estar contribuyendo a la señal EMG?"
 
+# auto-translated: please review
 msgid "What differences do you see in the EMGs recorded when the subject is chewing versus smiling, and what do you think causes these differences?"
-msgstr ""
+msgstr "¿Qué diferencias observas en los electromiogramas registrados cuando el sujeto mastica en comparación con cuando sonríe, y qué crees que provoca estas diferencias?"
 
+# auto-translated: please review
 msgid "What other activities could you carry out while recording from the jaw or other facial muscles, and how would you expect the EMG recordings to look?"
-msgstr ""
+msgstr "¿Qué otras actividades podrías realizar mientras registras la actividad de la mandíbula u otros músculos faciales, y cómo crees que serían los registros EMG?"
 
+# auto-translated: please review
 msgid "If you have recording equipment available, record from your own jaw muscles; try experimenting with different electrode placements on the face, and then extract and graph your data"
-msgstr ""
+msgstr "Si dispones de equipo de grabación, graba la actividad de tus propios músculos mandibulares; prueba a experimentar con diferentes ubicaciones de los electrodos en la cara y, a continuación, extrae los datos y representa gráficamente los resultados."
 
+# auto-translated: please review
 msgid "Abdominal muscles"
-msgstr ""
+msgstr "Músculos abdominales"
 
+# auto-translated: please review
 msgid "The following EMG recording was made from the abdominal muscles, specifically rectus abdominis, during lying leg raises."
-msgstr ""
+msgstr "El siguiente registro electromiográfico se realizó en los músculos abdominales, concretamente en el recto abdominal, durante la ejecución de elevaciones de piernas en decúbito supino."
 
 msgid "EMG(file='data/S5_EMG_abs_legLift3.wav')"
 msgstr ""
@@ -313,50 +357,63 @@ msgid ""
 "The sampling rate of the recording is 10000 Hz.\n"
 msgstr ""
 
+# auto-translated: please review
 msgid "During the next recording, the subject performed a sustained plank."
-msgstr ""
+msgstr "Durante la siguiente sesión de grabación, el sujeto realizó una plancha prolongada."
 
 msgid "EMG(file='data/S5_EMG_abs_plank.wav')"
 msgstr ""
 
+# auto-translated: please review
 msgid "What do you think would happen to the EMG recordings if the subject performed more lying leg raises, or tried to hold the plank for longer? In other words, how might fatigue show up on the two recordings?"
-msgstr ""
+msgstr "¿Qué crees que pasaría con los registros EMG si el sujeto realizara más elevaciones de piernas tumbado o intentara mantener la postura de plancha durante más tiempo? En otras palabras, ¿cómo se manifestaría la fatiga en los dos registros?"
 
+# auto-translated: please review
 msgid "How could we quantify fatigue, and how might the quantification be different for the two types of exercise?"
-msgstr ""
+msgstr "¿Cómo podríamos cuantificar la fatiga y en qué se diferenciaría dicha cuantificación entre los dos tipos de ejercicio?"
 
+# auto-translated: please review
 msgid "What other exercises could you do to activate the abdominal muscles, or which other ab muscles could you record from, and how would you expect the EMG recordings to look?"
-msgstr ""
+msgstr "¿Qué otros ejercicios podrías hacer para activar los músculos abdominales, o de qué otros músculos abdominales podrías obtener registros, y cómo esperarías que fueran los registros EMG?"
 
+# auto-translated: please review
 msgid "If you have recording equipment available, record from your own abdominal muscles, try experimenting with different electrode placements and exercises, and then extract and graph your data."
-msgstr ""
+msgstr "Si dispones de equipo de registro, realiza la medición a partir de tus propios músculos abdominales, prueba a experimentar con diferentes ubicaciones de los electrodos y diferentes ejercicios, y, a continuación, extrae los datos y representa gráficamente los resultados."
 
+# auto-translated: please review
 msgid "Quadriceps muscles"
-msgstr ""
+msgstr "Músculos cuádriceps"
 
+# auto-translated: please review
 msgid "The following EMG was recorded from the quadriceps muscles while the subject performed a one-legged squat, also known as a Bulgarian squat. The subject also had a backpack filled with books on during the exercise for added weight."
-msgstr ""
+msgstr "Se registró el siguiente electrograma muscular (EMG) de los cuádriceps mientras el sujeto realizaba una sentadilla sobre una sola pierna, también conocida como «sentadilla búlgara». Además, durante el ejercicio, el sujeto llevaba una mochila llena de libros para aumentar el peso."
 
 msgid "EMG(file='data/S9_EMG_quadricep_oneLegSquat1.wav')"
 msgstr ""
 
+# auto-translated: please review
 msgid "In the next recording, the subject sustained a wall squat, maintaining the backpack on top of the legs for added weight."
-msgstr ""
+msgstr "En la siguiente grabación, el participante realizó una sentadilla contra la pared, manteniendo la mochila sobre las piernas para añadir peso."
 
 msgid "EMG(file='data/S9_EMG_quadricep_squatSustained.wav')"
 msgstr ""
 
+# auto-translated: please review
 msgid "What muscles make up the quadriceps group, and which could be contributing to the EMG signal?"
-msgstr ""
+msgstr "¿Qué músculos forman el grupo de los cuádriceps y cuáles podrían estar contribuyendo a la señal EMG?"
 
+# auto-translated: please review
 msgid "What factors could explain the fluctuations seen in the two recordings? What might have caused the increased amplitude at the end of the wall squat recording?"
-msgstr ""
+msgstr "¿Qué factores podrían explicar las fluctuaciones observadas en los dos registros? ¿Qué podría haber provocado el aumento de la amplitud al final del registro de la sentadilla contra la pared?"
 
+# auto-translated: please review
 msgid "What other exercises could you perform while recording from the quadriceps muscles, and how would you expect the EMG recordings to look?"
-msgstr ""
+msgstr "¿Qué otros ejercicios se podrían realizar mientras se realizan registros de los músculos cuádriceps y cómo se espera que sean los registros EMG?"
 
+# auto-translated: please review
 msgid "If you have recording equipment available, record from your own quadriceps, try experimenting with different electrode placements, and then extract and graph your data."
-msgstr ""
+msgstr "Si dispones de equipo de registro, realiza un registro de tus propios cuádriceps, prueba a experimentar con diferentes ubicaciones de los electrodos y, a continuación, extrae los datos y representa gráficamente los resultados."
 
+# auto-translated: please review
 msgid "You can explore more recordings from [our repository](https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data). Or, record your own EMGs and experiment with electrode placement and different exercises to see how it affects the signal."
-msgstr ""
+msgstr "Puedes explorar más grabaciones de [nuestro repositorio](https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data)]. O bien, graba tus propias EMG y experimenta con la colocación de los electrodos y con diferentes ejercicios para ver cómo influye esto en la señal."
