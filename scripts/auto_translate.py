@@ -34,6 +34,7 @@ import polib
 LANG = sys.argv[1] if len(sys.argv) > 1 else "es"
 PO_GLOB = f"locale/{LANG}/LC_MESSAGES/*.po"
 MARK = "auto-translated: please review"
+MAX_FAILURE_STREAK = 10  # give up early if the translation service is refusing us
 
 # --- what to protect from the translator -------------------------------------------------
 PROTECT = re.compile(
@@ -122,6 +123,7 @@ def translate_one(tr, text, retries=3):
 
 def main():
     tr = None
+    streak = 0
     totals = {"done": 0, "failed": 0, "skipped": 0}
     for path in sorted(glob.glob(PO_GLOB)):
         po = polib.pofile(path, wrapwidth=0)
@@ -143,8 +145,14 @@ def main():
             result = unmask(out, saved) if out else None
             if result is None:
                 totals["failed"] += 1
+                streak += 1
                 print(f"    kept English: {e.msgid[:70]!r}")
+                if streak >= MAX_FAILURE_STREAK:
+                    print(f"::warning::{streak} translations failed in a row; stopping. "
+                          "Untranslated text stays in English and is retried on the next run.")
+                    break
                 continue
+            streak = 0
             e.msgstr = lead + result.strip() + trail
             if "fuzzy" in e.flags:
                 e.flags.remove("fuzzy")
@@ -157,6 +165,8 @@ def main():
             time.sleep(0.2)
         if changed:
             po.save(path)
+        if streak >= MAX_FAILURE_STREAK:
+            break
     print(f"Translated {totals['done']}, kept in English {totals['skipped']} (code/metadata), "
           f"failed {totals['failed']}")
 
