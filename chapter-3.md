@@ -1,3 +1,5 @@
+<mark>Analysis practical</mark>
+
 # Ch. 3: Filtering, processing, and analyzing EMG data
 
 ## Overview

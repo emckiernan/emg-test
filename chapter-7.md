@@ -40,6 +40,8 @@ oxa: oxa:EPpXta8zJdzN048lz8AR/ezirbKT2x8fYE4rCdOgB
 keywords: []
 ---
 
+<mark>Experimental practical</mark>
+
 # Ch. 7: Forearm EMG with dynamometry
 
 

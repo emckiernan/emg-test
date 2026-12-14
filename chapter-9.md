@@ -22,6 +22,8 @@ oxa: oxa:EPpXta8zJdzN048lz8AR/DIygfLcJx0B6YlWQvuBE
 keywords: []
 ---
 
+<mark>Experimental practical</mark>
+
 # Ch. 9: Recording respiration with EMG and spirometry
 
 

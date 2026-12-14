@@ -50,7 +50,7 @@ html_title = 'Open-source course in muscle physiology & EMG'
 # so a file named "default.css" will overwrite the builtin "default.css".
 html_static_path = ['_static']
 html_css_files = ['custom.css']
-html_js_files = [('suggest.js', {'defer': 'defer'})]  # 'Sugerir corrección' button (Spanish pages only)
+html_js_files = [('suggest.js', {'defer': 'defer'}), ('sidebar-toggle-fix.js', {'defer': 'defer'})]  # 'Sugerir corrección' button (Spanish pages only)
 
 html_theme_options = {
     'repository_url': 'https://github.com/thessaly/emg-test',

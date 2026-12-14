@@ -32,6 +32,8 @@ oxa: oxa:EPpXta8zJdzN048lz8AR/oZzZ9YkLDYhuIWC3d5Sk
 keywords: []
 ---
 
+<mark>Experimental practical</mark>
+
 # Ch. 4: Using EMG to measure muscle fatigue
 
 

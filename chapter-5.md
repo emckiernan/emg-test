@@ -1,3 +1,5 @@
+<mark>Analysis practical</mark>
+
 # Ch. 5: Quantifying muscle fatigue from EMG data
 
 ## Overview

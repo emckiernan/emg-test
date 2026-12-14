@@ -31,6 +31,8 @@ oxa: oxa:EPpXta8zJdzN048lz8AR/Fwnarvyq1j9AlkJ1JWeF
 keywords: []
 ---
 
+<mark>Experimental practical</mark>
+
 # Ch. 10: Instrumentation of a simple myoelectric prosthetic
 
 

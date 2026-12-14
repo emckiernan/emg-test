@@ -31,6 +31,8 @@ oxa: oxa:EPpXta8zJdzN048lz8AR/pIDHVE4gOQaQL1y9Os3r
 keywords: []
 ---
 
+<mark>Experimental practical</mark>
+
 # Ch. 6: Dual EMG recordings of muscle pairs
 
 
