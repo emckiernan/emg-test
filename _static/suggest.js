@@ -9,6 +9,9 @@
   var owner = host ? host[1] : "emckiernan";
   var repo = host ? location.pathname.split("/")[1] : "emg-test";
   var MAX_URL = 7500; // GitHub refuses much longer "new issue" links
+  // Google Form for people without a GitHub account (scripts/google-form-relay.gs logs this
+  // value when its setup() runs). Leave empty to hide the option.
+  var FORM_PREFILL = "";
 
   var entries = null;
   fetch(new URL("_translations/" + page + ".json", location.href))
@@ -31,7 +34,7 @@
     "#sc-box h3{margin:.2rem 0 .6rem;font-size:1.1rem}#sc-box label{display:block;font-weight:600;margin:.7rem 0 .2rem}" +
     "#sc-box .sc-ro{background:#f4f4f4;padding:.5rem;border-radius:.3rem;white-space:pre-wrap}" +
     "#sc-box textarea{width:100%;box-sizing:border-box;font:inherit;padding:.4rem}" +
-    "#sc-box .sc-note{font-size:13px;color:#555}#sc-box .sc-row{margin-top:1rem;display:flex;gap:.5rem;justify-content:flex-end}" +
+    "#sc-box .sc-note{font-size:13px;color:#555}#sc-box .sc-row{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:flex-end}" +
     "#sc-box button{padding:.45rem .9rem;font:inherit;cursor:pointer}#sc-box select{max-width:100%}";
   document.head.appendChild(css);
 
@@ -164,8 +167,23 @@
       window.open(url, "_blank", "noopener");
       closeBox();
     };
+    var viaForm = null;
+    if (FORM_PREFILL) {
+      viaForm = el("button", { type: "button" }, "Sin cuenta de GitHub: enviar por formulario");
+      viaForm.onclick = function () {
+        var c = cands[pick ? +pick.value : 0].e;
+        var fixed = ta.value.trim();
+        if (!fixed || fixed === c.es.trim()) { alert("Todavía no cambiaste la traducción."); return; }
+        var fill = { __PAGE__: page, __ORIGINAL__: c.en, __FIXED__: fixed, __COMMENT__: note.value.trim() };
+        var url = FORM_PREFILL.replace(/__(PAGE|ORIGINAL|FIXED|COMMENT)__/g, function (m) {
+          return encodeURIComponent(fill[m]);
+        });
+        window.open(url, "_blank", "noopener");
+        closeBox();
+      };
+    }
     var r = el("div", { className: "sc-row" });
-    r.appendChild(cancel); r.appendChild(send);
+    r.appendChild(cancel); if (viaForm) r.appendChild(viaForm); r.appendChild(send);
     inner.appendChild(r);
     ta.focus();
   }

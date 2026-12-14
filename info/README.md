@@ -14,6 +14,7 @@ The sections follow this order: how the setup works and what to know beforehand,
     - [Where the files are](#where-the-files-are)
 - [Fixing errors or suggesting improvements to the translation](#fixing-errors-or-suggesting-improvements-to-the-translation)
     - [Accepting or rejecting a suggestion](#accepting-or-rejecting-a-suggestion)
+    - [Suggestions from people without a GitHub account](#suggestions-from-people-without-a-github-account)
     - [Troubleshooting: The site does not show accepted suggestions](#troubleshooting-the-site-does-not-show-accepted-suggestions)
 
 ## Before you start: One-time setup
@@ -58,7 +59,7 @@ Machine translations are a first draft. The way to improve them is the **Sugerir
 
 ### Relevant information
 
-- **Readers need a free GitHub account** to send a suggestion. Without one, they can email you the correction and you send it through the button yourself.
+- **Readers without a GitHub account** can send suggestions through a Google Form once it is set up (see [Suggestions from people without a GitHub account](#suggestions-from-people-without-a-github-account)). Until then, they need a free GitHub account.
 - **You need your own DeepL key** (step 4 of the setup). The free plan is enough for this book and its everyday edits.
 - **Without the DeepL key, new text stays in English** on the Spanish site. The backup translator (Google) refuses requests from GitHub.
 - **Code, charts, figure labels and program output stay in English** on the Spanish site. Only the text of the chapters is translated.
@@ -170,6 +171,23 @@ Only you and people you have added to the repository can accept or reject. If so
 To fix a suggestion before accepting it, click the **···** menu on the suggestion, choose **Edit**, change the text under "Traducción corregida" and save. The bot checks it again.
 
 An accepted correction is marked as reviewed. The machine translation never replaces it later.
+
+### Suggestions from people without a GitHub account
+
+A Google Form lets anyone send a suggestion without a GitHub account. In the suggestion box, the reader clicks **Sin cuenta de GitHub: enviar por formulario**; the form opens already filled in, and they only press **Submit**. A small script turns each answer into a suggestion on GitHub, posted by a bot account, so you review it with `/aceptar` or `/rechazar` exactly as above. The button only appears once the form is set up.
+
+**One-time setup** (about 20 minutes; the form belongs to erin@orcaopen.org, with julieta@orcaopen.org as an editor):
+
+1. **Create the bot account.** Sign up for a new GitHub account for the bot (for example `emg-book-bot`), using an email address you control. Signed in as the bot, open **Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token (classic)**, tick only **public_repo**, and copy the token.
+2. **Create the script.** Signed in to Google as erin@orcaopen.org, open https://script.google.com and click **New project**. Delete what is there and paste the whole file [scripts/google-form-relay.gs](https://github.com/emckiernan/emg-test/blob/main/scripts/google-form-relay.gs). Save.
+3. **Store the token.** In the script, open **Project Settings** (gear icon) → **Script properties** → **Add script property**. Name: `GITHUB_TOKEN`. Value: the bot's token. Save.
+4. **Create the form.** Back in the editor, choose `setup` in the function menu at the top and click **Run**. Google asks for permissions: allow them. When it finishes, the **Execution log** shows three lines: the form's public link, its editor link, and a line starting with `FORM_PREFILL`.
+5. **Check the form opens without signing in.** Open the editor link. Make sure the form is published and that anyone with the link can respond, not only people at orcaopen.org. Under **Settings**, sign-in, email collection and "limit to 1 response" must all be off.
+6. **Add Juli as an editor.** In the form, click **Share** (or the three-dot menu → **Add collaborators**) and add julieta@orcaopen.org.
+7. **Switch the button on.** Send the `FORM_PREFILL` line to Juli. It goes into `_static/suggest.js`, after which the button appears on the Spanish site.
+8. **Test it.** Open the form's public link in a private browser window (not signed in to Google), submit a test suggestion, and check that it appears under **Issues** within a minute.
+
+Suggestions sent this way appear as written by the bot account, and the person who sent them gets no notification of your decision.
 
 ### Troubleshooting: The site does not show accepted suggestions
 
