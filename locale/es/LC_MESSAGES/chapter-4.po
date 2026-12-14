@@ -100,9 +100,9 @@ msgstr "Equipos y materiales"
 msgid "[Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) (Backyard Brains)"
 msgstr "[Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) (Backyard Brains)"
 
-# auto-translated: please review
+# reviewed
 msgid "9V battery to power SpikerBox"
-msgstr "Pila de 9 V para alimentar el SpikerBox"
+msgstr "Batería de 9 V para alimentar el SpikerBox"
 
 # auto-translated: please review
 msgid "Round surface electrodes (any medical supply provider)"
