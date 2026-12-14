@@ -2,6 +2,20 @@
 
 *Guide for the book's owner. Last updated 14 December 2026.*
 
+This guide explains how to run the website of the EMG book, *An interactive open-source course in muscle physiology and electromyography for undergraduates*. The book is published in English and Spanish: you write it in English, the Spanish version is produced automatically by machine translation, and readers can suggest better translations that you approve with one comment.
+
+The sections follow this order: how the setup works and what to know beforehand, how to update the English text, where the files are, how to fix the Spanish with suggestions, and troubleshooting if the site does not update.
+
+- [Before you start: One-time setup](#before-you-start-one-time-setup)
+- [Access the book](#access-the-book)
+- [How does the book work?](#how-does-the-book-work)
+    - [Relevant information](#relevant-information)
+- [Updating the English text](#updating-the-english-text)
+    - [Where the files are](#where-the-files-are)
+- [Fixing errors or suggesting improvements to the translation](#fixing-errors-or-suggesting-improvements-to-the-translation)
+    - [Accepting or rejecting a suggestion](#accepting-or-rejecting-a-suggestion)
+    - [Troubleshooting: The site does not show accepted suggestions](#troubleshooting-the-site-does-not-show-accepted-suggestions)
+
 ## Before you start: One-time setup
 
 > **Try it before merging.** A complete working copy runs at https://thessaly.github.io/emg-test/ : both languages, the language menu, the **Sugerir corrección** button and this guide (at https://thessaly.github.io/emg-test/info/). Look around there first; nothing you do on it affects your repository. Suggestions sent from that copy go to Juli's repository, not yours, so you won't be able to accept them or see what happens when one is accepted.
@@ -32,21 +46,7 @@ Generate a DeepL key and add it to the repository:
 >
 > Every page has a language menu at the top that switches between **English** and **Español** on the same page. The main address, https://emckiernan.github.io/emg-test/, opens the Spanish site for readers whose browser is set to Spanish, and the English site for everyone else.
 
-This guide explains how to run the website of the EMG book, *An interactive open-source course in muscle physiology and electromyography for undergraduates*. The book is published in English and Spanish: you write it in English, the Spanish version is produced automatically by machine translation, and readers can suggest better translations that you approve with one comment.
-
-The sections follow this order: how the setup works and what to know beforehand, how to update the English text, where the files are, how to fix the Spanish with suggestions, and troubleshooting if the site does not update.
-
-- [Before you start: One-time setup](#before-you-start-one-time-setup)
-- [Access the book](#access-the-book)
-- [What the setup does](#what-the-setup-does)
-  - [Relevant information](#relevant-information)
-- [Updating the English text](#updating-the-english-text)
-  - [Where the files are](#where-the-files-are)
-- [Fixing errors in the Spanish translation](#fixing-errors-in-the-spanish-translation)
-  - [Accepting or rejecting a suggestion](#accepting-or-rejecting-a-suggestion)
-  - [Troubleshooting: The site does not show accepted changes](#troubleshooting-the-site-does-not-show-accepted-changes)
-
-## What the setup does
+## How does the book work?
 
 The English files are the starting point of the book: you only write and edit English, and both sites are built from those files.
 
@@ -117,7 +117,7 @@ emg-test/
 
 To add a new chapter, create its file next to the others and add its name to `_toc.yml` in the place it should appear.
 
-## Fixing errors in the Spanish translation
+## Fixing errors or suggesting improvements to the translation
 
 Anyone reading the Spanish site, including you, can suggest a better translation. Whoever suggests a correction must be signed in to GitHub.
 
@@ -169,7 +169,7 @@ To fix a suggestion before accepting it, click the **···** menu on the sugges
 
 An accepted correction is marked as reviewed. The machine translation never replaces it later.
 
-### Troubleshooting: The site does not show accepted changes
+### Troubleshooting: The site does not show accepted suggestions
 
 If a suggested and accepted change is not online 15 minutes after you accepted it or committed it, the publishing step probably failed. This sometimes happens because of a temporary GitHub problem.
 
