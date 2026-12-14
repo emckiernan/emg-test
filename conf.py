@@ -53,12 +53,18 @@ html_css_files = ['custom.css']
 html_js_files = [('suggest.js', {'defer': 'defer'}), ('sidebar-toggle-fix.js', {'defer': 'defer'})]  # 'Sugerir corrección' button (Spanish pages only)
 
 html_theme_options = {
-    'repository_url': 'https://github.com/thessaly/emg-test',
-    'repository_branch': 'master',
+    'repository_url': 'https://github.com/emckiernan/emg-test',
+    'repository_branch': 'main',
     'use_repository_button': True,
     'use_issues_button': True,
     'home_page_in_navbar': False,
+    'footer_content_items': ['extra-footer.html'],  # credits below replace the theme's "By <author>" line
     'extra_footer': '''
+        <style>html[lang^="es"] .credit-en, html:not([lang^="es"]) .credit-es {display: none;}</style>
+        <p class="credits">
+          <span class="credit-en">Content: Erin McKiernan · Bilingual web edition: Julieta Arancio, built with the help of Claude (Anthropic) · Spanish text machine-translated with DeepL and corrected by readers</span>
+          <span class="credit-es">Contenido: Erin McKiernan · Edición web bilingüe: Julieta Arancio, desarrollada con ayuda de Claude (Anthropic) · Texto en español traducido automáticamente con DeepL y corregido por los lectores</span>
+        </p>
         <div class="copyright-license">
         <br>
         <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://licensebuttons.net/l/by/4.0/88x31.png"></a>

@@ -5,6 +5,7 @@
 
 **Authors:** Erin McKiernan    
 **Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)   
+**Bilingual web edition:** Julieta Arancio (ORCA)   
 **Date:** February 16, 2025
 ```
 
@@ -107,6 +108,8 @@ prosthetic](chapter-10.md)
 - **Recommended prerequisites**: Molecular & Cellular Biology
 
 ## Licensing
+
+This bilingual web edition is built with Jupyter Book from the book's original Markdown and Jupyter notebook files. The Spanish version is machine-translated (DeepL) and improved through reader suggestions. Web edition by Julieta Arancio, developed with the help of Claude (Anthropic).
 
 This e-book is licensed under the [Creative Commons Attribution 4.0
 International (CC BY 4.0)
