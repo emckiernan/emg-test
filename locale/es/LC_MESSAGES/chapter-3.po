@@ -116,9 +116,9 @@ msgid ""
 "    return xx\n"
 msgstr ""
 
-# auto-translated: please review
+# reviewed
 msgid "Using our function, we can now dive into our repository of recordings. The following recording was made from the calf muscle during repeated calf raises."
-msgstr "Gracias a nuestra función, ahora podemos explorar nuestro repositorio de grabaciones. La siguiente grabación se realizó en el músculo de la pantorrilla durante una serie de elevaciones repetidas de pantorrillas."
+msgstr "Gracias a nuestra función, ahora podemos explorar nuestro repositorio de grabaciones. La siguiente grabación se realizó en el músculo de la pantorrilla durante una serie de ejercicios repetidos de pantorrillas."
 
 msgid "xx = EMG(file='../data/S10_EMG_calf_intermittent.wav')\n"
 msgstr ""
