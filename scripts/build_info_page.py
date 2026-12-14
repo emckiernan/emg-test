@@ -32,7 +32,7 @@ page = f"""<!DOCTYPE html>
 <style>
 body {{ font: 16px/1.6 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color: #1f2328;
        max-width: 46rem; margin: 2rem auto; padding: 0 1.2rem; }}
-h1 {{ font-size: 2rem; margin-bottom: .2rem; }} h2 {{ margin-top: 2.4rem; border-bottom: 1px solid #d1d9e0; padding-bottom: .3rem; }}
+h1 {{ font-size: 2rem; margin-bottom: .2rem; }} h2 {{ margin-top: 3rem; padding-top: 1.8rem; border-top: 2px solid #d1d9e0; }}  /* separator line between sections */
 h3 {{ margin-top: 1.8rem; }} a {{ color: #0969da; }}
 blockquote {{ margin: 1rem 0; padding: .6rem 1rem; border-left: 4px solid #d1d9e0; background: #f6f8fa; }}
 code {{ background: #eff1f3; border-radius: 4px; padding: .1em .35em; font-size: 88%; }}
