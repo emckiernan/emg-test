@@ -59,7 +59,7 @@ Machine translations are a first draft. The way to improve them is the **Sugerir
 ### Relevant information
 
 - **Readers need a free GitHub account** to send a suggestion. Without one, they can email you the correction and you send it through the button yourself.
-- **DeepL's free plan covers 500,000 characters a month.** Translating the whole book took about 124,000, and everyday edits use far less.
+- **You need your own DeepL key** (step 4 of the setup). The free plan is enough for this book and its everyday edits.
 - **Without the DeepL key, new text stays in English** on the Spanish site. The backup translator (Google) refuses requests from GitHub.
 - **Code, charts, figure labels and program output stay in English** on the Spanish site. Only the text of the chapters is translated.
 - **The machine translation is Spain Spanish**, for example "ordenador" rather than "computadora". Suggestions are the way to adjust wording for Latin American readers.
