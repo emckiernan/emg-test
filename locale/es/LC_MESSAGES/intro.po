@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Project name not set\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 14:19+0000\n"
+"POT-Creation-Date: 2026-12-14 14:23+0000\n"
 "PO-Revision-Date: 2025-07-28 12:00+0100\n"
 "Last-Translator: Claude Assistant <claude@anthropic.com>\n"
 "Language-Team: es <LL@li.org>\n"
@@ -19,8 +19,20 @@ msgid "An interactive open-source course in muscle physiology and electromyograp
 msgstr "Un curso interactivo de código abierto sobre fisiología muscular y electromiografía para estudiantes universitarios"
 
 # auto-translated: please review
-msgid "**Authors:** Erin McKiernan     **Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)    **Bilingual web edition:** Julieta Arancio (ORCA)    **Date:** February 16, 2025"
-msgstr "**Autores:** Erin McKiernan     **Afiliación:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)    **Edición web bilingüe:** Julieta Arancio (ORCA)    **Fecha:** 16 de febrero de 2025"
+msgid "**Authors:** Erin McKiernan"
+msgstr "**Autores:** Erin McKiernan"
+
+# auto-translated: please review
+msgid "**Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)"
+msgstr "**Afiliación:** Universidad Nacional Autónoma de México (UNAM), Acelerador de la Comunidad de Investigación Abierta (ORCA)"
+
+# auto-translated: please review
+msgid "**Bilingual web edition:** Julieta Arancio (ORCA)"
+msgstr "**Edición web bilingüe:** Julieta Arancio (ORCA)"
+
+# auto-translated: please review
+msgid "**Date:** February 16, 2025"
+msgstr "**Fecha:** 16 de febrero de 2025"
 
 # auto-translated: please review
 msgid "Introduction"
