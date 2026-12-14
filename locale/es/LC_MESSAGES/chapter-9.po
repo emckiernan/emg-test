@@ -7,824 +7,635 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Open-source course in muscle physiology & EMG \n"
+"Project-Id-Version: Open-source course in muscle physiology & EMG\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 10:30+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: es\n"
 "Language-Team: es <LL@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0"
-" ? 1 : 2);\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
 "Generated-By: Babel 2.19.0\n"
 
+# auto-translated: please review
 msgid "Ch. 9: Recording respiration with EMG and spirometry"
-msgstr ""
+msgstr "Cap. 9: Registro de la respiración mediante EMG y espirometría"
 
+# auto-translated: please review
 msgid "Overview"
-msgstr ""
+msgstr "Resumen"
 
-msgid ""
-"In this experimental practical, students use a spirometer to record the "
-"volume of air inhaled and exhaled during normal and forced respiration "
-"while simultaneously recording EMGs from respiratory muscles. Overall, "
-"this practical helps students to understand the mechanics of respiration,"
-" and comprehend the relationship between electrical activation of "
-"respiratory muscles and the volume of air inhaled or exhaled. The "
-"duration of this practical can vary from 1-2 hours, depending on the "
-"complexity of the breathing sequences studied and the number of different"
-" respiratory muscles recorded. While not necessary, it is recommended "
-"that students carry out the experimental practical in [Ch. 1: Muscle "
-"physiology and EMG basics ](chapter-1.md)prior to this practical."
-msgstr ""
+# auto-translated: please review
+msgid "In this experimental practical, students use a spirometer to record the volume of air inhaled and exhaled during normal and forced respiration while simultaneously recording EMGs from respiratory muscles. Overall, this practical helps students to understand the mechanics of respiration, and comprehend the relationship between electrical activation of respiratory muscles and the volume of air inhaled or exhaled. The duration of this practical can vary from 1-2 hours, depending on the complexity of the breathing sequences studied and the number of different respiratory muscles recorded. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)prior to this practical."
+msgstr "En esta práctica experimental, los alumnos utilizan un espirómetro para registrar el volumen de aire inhalado y exhalado durante la respiración normal y forzada, al tiempo que registran simultáneamente los electromiogramas (EMG) de los músculos respiratorios. En general, esta práctica ayuda a los alumnos a comprender la mecánica de la respiración y a entender la relación entre la activación eléctrica de los músculos respiratorios y el volumen de aire inhalado o exhalado. La duración de esta práctica puede variar entre 1 y 2 horas, dependiendo de la complejidad de las secuencias respiratorias estudiadas y del número de músculos respiratorios diferentes que se registren. Aunque no es obligatorio, se recomienda que los alumnos realicen la práctica experimental del [Cap. 1: Fisiología muscular y conceptos básicos del EMG ](chapter-1.md) antes de esta práctica."
 
+# auto-translated: please review
 msgid "Learning objectives"
-msgstr ""
+msgstr "Objetivos de aprendizaje"
 
+# auto-translated: please review
 msgid "**Before** doing this lab, students should be able to:"
-msgstr ""
+msgstr "**Antes** de realizar este trabajo de laboratorio, los alumnos deberían ser capaces de:"
 
+# auto-translated: please review
 msgid "describe the anatomy of the lungs and respiratory system"
-msgstr ""
+msgstr "describir la anatomía de los pulmones y del sistema respiratorio"
 
+# auto-translated: please review
 msgid "identify and locate the primary and accessory respiratory muscles"
-msgstr ""
+msgstr "identificar y localizar los músculos respiratorios principales y accesorios"
 
+# auto-translated: please review
 msgid "explain how muscles contract and relax"
-msgstr ""
+msgstr "Explica cómo se contraen y se relajan los músculos."
 
+# auto-translated: please review
 msgid "**During** this practical, students will:"
-msgstr ""
+msgstr "**Durante** esta actividad práctica, los alumnos:"
 
+# auto-translated: please review
 msgid "learn how to use a spirometer"
-msgstr ""
+msgstr "aprender a utilizar un espirómetro"
 
+# auto-translated: please review
 msgid "learn how to record electromyograms (EMGs) of respiratory muscles"
-msgstr ""
+msgstr "aprender a registrar electromiogramas (EMG) de los músculos respiratorios"
 
+# auto-translated: please review
 msgid "observe and record changes in air volume when inhaling and exhaling"
-msgstr ""
+msgstr "observar y registrar los cambios en el volumen de aire al inhalar y exhalar"
 
-msgid ""
-"observe and record the activation of different muscls during inhalation "
-"and exhalation"
-msgstr ""
+# auto-translated: please review
+msgid "observe and record the activation of different muscls during inhalation and exhalation"
+msgstr "observar y registrar la activación de los distintos músculos durante la inhalación y la exhalación"
 
-msgid ""
-"investigate how air volumes and muscle activations differ between normal "
-"and forced respiration"
-msgstr ""
+# auto-translated: please review
+msgid "investigate how air volumes and muscle activations differ between normal and forced respiration"
+msgstr "investigar en qué se diferencian los volúmenes de aire y la activación muscular entre la respiración normal y la respiración forzada"
 
+# auto-translated: please review
 msgid "**After** doing this lab, students should be able to:"
-msgstr ""
+msgstr "**Tras** realizar este trabajo práctico, los alumnos deberán ser capaces de:"
 
+# auto-translated: please review
 msgid "understand the basic mechanics of respiration"
-msgstr ""
+msgstr "comprender los mecanismos básicos de la respiración"
 
+# auto-translated: please review
 msgid "describe the role of primary versus accessory muscles in respiration"
-msgstr ""
+msgstr "Describe la función de los músculos primarios frente a los accesorios en la respiración."
 
+# auto-translated: please review
 msgid "explain how normal and forced respiration differ"
-msgstr ""
+msgstr "Explica en qué se diferencian la respiración normal y la respiración forzada."
 
-msgid ""
-"explain the relationship between contraction of respiratory muscles and "
-"volume changes"
-msgstr ""
+# auto-translated: please review
+msgid "explain the relationship between contraction of respiratory muscles and volume changes"
+msgstr "Explica la relación entre la contracción de los músculos respiratorios y los cambios de volumen."
 
-msgid ""
-"design additional experiments to investigate how respiration changes "
-"under different conditions"
-msgstr ""
+# auto-translated: please review
+msgid "design additional experiments to investigate how respiration changes under different conditions"
+msgstr "diseñar experimentos adicionales para estudiar cómo varía la respiración en diferentes condiciones"
 
+# auto-translated: please review
 msgid "Equipment"
-msgstr ""
+msgstr "Equipamiento"
 
+# auto-translated: please review
 msgid "**For spirometry:**"
-msgstr ""
+msgstr "**Para la espirometría:**"
 
-msgid ""
-"[Spirometer](https://www.vernier.com/product/spirometer/) (e.g. Vernier "
-"model SPR-BTA)"
-msgstr ""
+# auto-translated: please review
+msgid "[Spirometer](https://www.vernier.com/product/spirometer/) (e.g. Vernier model SPR-BTA)"
+msgstr "[Espirómetro ](https://www.vernier.com/product/spirometer/) (por ejemplo, modelo SPR-BTA de Vernier)"
 
+# auto-translated: please review
 msgid "Disposable bacterial filters (Vernier)"
-msgstr ""
+msgstr "Filtros bacterianos desechables (Vernier)"
 
+# auto-translated: please review
 msgid "Disposable mouthpieces (Vernier)"
-msgstr ""
+msgstr "Boquillas desechables (Vernier)"
 
+# auto-translated: please review
 msgid "Nose clip (Vernier)"
-msgstr ""
+msgstr "Pinza nasal (Vernier)"
 
-msgid ""
-"[LabQuest 2](https://www.vernier.com/product/labquest-2/) standalone "
-"interface (Vernier)"
-msgstr ""
+# auto-translated: please review
+msgid "[LabQuest 2](https://www.vernier.com/product/labquest-2/) standalone interface (Vernier)"
+msgstr "[Interfaz independiente LabQuest 2](https://www.vernier.com/product/labquest-2/) (Vernier)]"
 
-msgid ""
-"Computer with [Logger Pro software](https://www.vernier.com/product"
-"/logger-pro-3/) (Vernier) installed to analyze data (optional), or"
-msgstr ""
+# auto-translated: please review
+msgid "Computer with [Logger Pro software](https://www.vernier.com/product/logger-pro-3/) (Vernier) installed to analyze data (optional), or"
+msgstr "Ordenador con el software [Logger Pro ](https://www.vernier.com/product/logger-pro-3/) (Vernier)] instalado para analizar datos (opcional), o"
 
+# auto-translated: please review
 msgid "Computer with Python installed to analyze data (optional)"
-msgstr ""
+msgstr "Ordenador con Python instalado para analizar datos (opcional)"
 
+# auto-translated: please review
 msgid "Cleaning solution (i.e. disinfectant spray or wipes)"
-msgstr ""
+msgstr "Solución de limpieza (por ejemplo, spray desinfectante o toallitas desinfectantes)"
 
-msgid ""
-"Other indications: Have chairs available for participants to sit in case "
-"repeated and forced breathing causes lightheadedness; Use disposable "
-"filters and mouthpieces, and disinfect spirometer between subjects to "
-"avoid contamination"
-msgstr ""
+# auto-translated: please review
+msgid "Other indications: Have chairs available for participants to sit in case repeated and forced breathing causes lightheadedness; Use disposable filters and mouthpieces, and disinfect spirometer between subjects to avoid contamination"
+msgstr "Otras indicaciones: Disponer de sillas para que los participantes puedan sentarse en caso de que la respiración repetida y forzada les provoque mareos; utilizar filtros y boquillas desechables, y desinfectar el espirómetro entre un sujeto y otro para evitar la contaminación."
 
+# auto-translated: please review
 msgid "**For electromyography:**"
-msgstr ""
+msgstr "**Para la electromiografía:**"
 
-msgid ""
-"[Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) "
-"(Backyard Brains)"
-msgstr ""
+# auto-translated: please review
+msgid "[Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) (Backyard Brains)"
+msgstr "[Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) (Backyard Brains)"
 
+# auto-translated: please review
 msgid "9V battery to power SpikerBox"
-msgstr ""
+msgstr "Pila de 9 V para alimentar el SpikerBox"
 
+# auto-translated: please review
 msgid "Round surface electrodes (any medical supply provider)"
+msgstr "Electrodos de superficie redondos (cualquier proveedor de material sanitario)"
+
+# auto-translated: please review
+msgid "Cable with alligator clips to connect electrodes to SpikerBox (Backyard Brains)"
+msgstr "Cable con pinzas cocodrilo para conectar los electrodos al SpikerBox (Backyard Brains)"
+
+# auto-translated: please review
+msgid "Cable to connect SpikerBox to a computer, tablet, or smartphone (Backyard Brains)"
+msgstr "Cable para conectar el SpikerBox a un ordenador, una tableta o un smartphone (Backyard Brains)"
+
+msgid "Computer, tablet, or phone with free Backyard Brains [Spike Recorder software](https://backyardbrains.com/products/byb-spike-recorder) installed"
 msgstr ""
 
-msgid ""
-"Cable with alligator clips to connect electrodes to SpikerBox (Backyard "
-"Brains)"
-msgstr ""
+# auto-translated: please review
+msgid "Phone or tablet adaptor, 3.5mm aux to USB-C (if no aux port on devices; any provider)"
+msgstr "Adaptador para teléfono o tableta, de auxiliar de 3,5 mm a USB-C (si los dispositivos no tienen puerto auxiliar; de cualquier marca)"
 
-msgid ""
-"Cable to connect SpikerBox to a computer, tablet, or smartphone (Backyard"
-" Brains)"
-msgstr ""
+# auto-translated: please review
+msgid "Alcohol and cotton swabs to help remove electrodes after recording (optional)"
+msgstr "Alcohol y bastoncillos de algodón para ayudar a retirar los electrodos tras el registro (opcional)"
 
-msgid ""
-"Computer, tablet, or phone with free Backyard Brains [Spike Recorder "
-"software](https://backyardbrains.com/products/byb-spike-recorder) "
-"installed"
-msgstr ""
-
-msgid ""
-"Phone or tablet adaptor, 3.5mm aux to USB-C (if no aux port on devices; "
-"any provider)"
-msgstr ""
-
-msgid ""
-"Alcohol and cotton swabs to help remove electrodes after recording "
-"(optional)"
-msgstr ""
-
+# auto-translated: please review
 msgid "Other indications: Wear loose clothing to permit electrode placement."
-msgstr ""
+msgstr "Otras indicaciones: Lleva ropa holgada para facilitar la colocación de los electrodos."
 
+# auto-translated: please review
 msgid "Background"
-msgstr ""
+msgstr "Antecedentes"
 
+# auto-translated: please review
 msgid "Types of respiration"
-msgstr ""
+msgstr "Tipos de respiración"
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"Respiration can be divided into two types depending on the effort exerted"
-" and the muscles involved: (1) normal respiration (eupnea), which is "
-"carried out under resting conditions, and (2) forced respiration "
-"(hyperpnea), which occurs when the oxygen demand of the body increases, "
-"for example, during exercise {cite:p}`openStax_breathing, "
-"whited2023respir` . Normal inhalation is an active process during which "
-"primary inspiratory muscles (see below) activate. Normal exhalation is a "
-"passive process during which the lungs return to their resting position "
-"due to elastic recoil. Forced inhalation involves extra effort to bring "
-"more than the normal volume of air into the lungs, and requires the "
-"activation of additional muscle groups. Forced exhalation, unlike normal "
-"exhalation, is an active process which requires the activation of select "
-"muscles to compress the thoracic cavity and lungs beyond the point of "
-"normal elastic recoil and push additional air out of the lungs "
-"{cite:p}`openStax_breathing`."
-msgstr ""
+msgid "Respiration can be divided into two types depending on the effort exerted and the muscles involved: (1) normal respiration (eupnea), which is carried out under resting conditions, and (2) forced respiration (hyperpnea), which occurs when the oxygen demand of the body increases, for example, during exercise {cite:p}`openStax_breathing, whited2023respir` . Normal inhalation is an active process during which primary inspiratory muscles (see below) activate. Normal exhalation is a passive process during which the lungs return to their resting position due to elastic recoil. Forced inhalation involves extra effort to bring more than the normal volume of air into the lungs, and requires the activation of additional muscle groups. Forced exhalation, unlike normal exhalation, is an active process which requires the activation of select muscles to compress the thoracic cavity and lungs beyond the point of normal elastic recoil and push additional air out of the lungs {cite:p}`openStax_breathing`."
+msgstr "La respiración se puede dividir en dos tipos en función del esfuerzo realizado y de los músculos implicados: (1) la respiración normal (eupnea), que se produce en condiciones de reposo, y (2) la respiración forzada (hiperpnea), que se produce cuando aumenta la demanda de oxígeno del organismo, por ejemplo, durante el ejercicio {cite:p}`openStax_breathing, whited2023respir`. La inhalación normal es un proceso activo durante el cual se activan los músculos inspiratorios primarios (véase más adelante). La exhalación normal es un proceso pasivo durante el cual los pulmones vuelven a su posición de reposo gracias al retroceso elástico. La inhalación forzada implica un esfuerzo adicional para introducir en los pulmones un volumen de aire superior al normal y requiere la activación de grupos musculares adicionales. La exhalación forzada, a diferencia de la exhalación normal, es un proceso activo que requiere la activación de determinados músculos para comprimir la cavidad torácica y los pulmones más allá del punto de retroceso elástico normal y expulsar aire adicional de los pulmones {cite:p}`openStax_breathing`."
 
+# auto-translated: please review
 msgid "Respiratory muscles and the mechanics of respiration"
-msgstr ""
+msgstr "Los músculos respiratorios y la mecánica de la respiración"
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"The muscles involved in respiration can be classified as either primary "
-"or accessory, depending on whether they are activated during normal or "
-"forced respiration, respectively {cite:p}`sieck2013mechanical`."
-msgstr ""
+msgid "The muscles involved in respiration can be classified as either primary or accessory, depending on whether they are activated during normal or forced respiration, respectively {cite:p}`sieck2013mechanical`."
+msgstr "Los músculos implicados en la respiración pueden clasificarse como primarios o accesorios, dependiendo de si se activan durante la respiración normal o forzada, respectivamente {cite:p}`sieck2013mechanical`."
 
+# auto-translated: please review
 msgid "Primary respiratory muscles"
-msgstr ""
+msgstr "Músculos respiratorios primarios"
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"The primary inspiratory muscles are the diaphragm and the external "
-"intercostals (Fig 1) {cite:p}`sieck2013mechanical, openStax_breathing`. "
-"The diaphragm contracts, moving downward to increase the volume of the "
-"thoracic cavity in the vertical axis. The external intercostals contract,"
-" pulling the rib cage up and out to expand the thoracic cavity in the "
-"anterior to posterior axis. During exhalation, the diaphragm and the "
-"external intercostals simply relax, returning to their resting positions "
-"due to the elastic recoil properties of the lungs and decreasing the "
-"volume of the thoracic cavity. Thus, normal inhalation is an active "
-"process that requires the activation of the diaphragm and external "
-"intercostals, while normal exhalation is a passive process that involves "
-"muscle relaxation and elastic recoil of the lungs "
-"{cite:p}`sieck2013mechanical, openStax_breathing`."
-msgstr ""
+msgid "The primary inspiratory muscles are the diaphragm and the external intercostals (Fig 1) {cite:p}`sieck2013mechanical, openStax_breathing`. The diaphragm contracts, moving downward to increase the volume of the thoracic cavity in the vertical axis. The external intercostals contract, pulling the rib cage up and out to expand the thoracic cavity in the anterior to posterior axis. During exhalation, the diaphragm and the external intercostals simply relax, returning to their resting positions due to the elastic recoil properties of the lungs and decreasing the volume of the thoracic cavity. Thus, normal inhalation is an active process that requires the activation of the diaphragm and external intercostals, while normal exhalation is a passive process that involves muscle relaxation and elastic recoil of the lungs {cite:p}`sieck2013mechanical, openStax_breathing`."
+msgstr "Los principales músculos inspiratorios son el diafragma y los intercostales externos (Fig. 1) {cite:p}`sieck2013mechanical, openStax_breathing`. El diafragma se contrae y se desplaza hacia abajo para aumentar el volumen de la cavidad torácica en el eje vertical. Los músculos intercostales externos se contraen, tirando de la caja torácica hacia arriba y hacia fuera para expandir la cavidad torácica en el eje anterior-posterior. Durante la exhalación, el diafragma y los músculos intercostales externos simplemente se relajan, volviendo a sus posiciones de reposo debido a las propiedades de retroceso elástico de los pulmones y reduciendo el volumen de la cavidad torácica. Por lo tanto, la inhalación normal es un proceso activo que requiere la activación del diafragma y de los músculos intercostales externos, mientras que la exhalación normal es un proceso pasivo que implica la relajación muscular y el retroceso elástico de los pulmones {cite:p}`sieck2013mechanical, openStax_breathing`."
 
-msgid ""
-"Movement of the diaphragm and external intercostal muscles during normal "
-"inspiration and expiration. Image credit: OpenStax College, CC BY 3.0, "
-"via Wikimedia Commons, "
-"<https://upload.wikimedia.org/wikipedia/commons/8/8c/2316_Inspiration_and_Expiration.jpg>"
-msgstr ""
+# auto-translated: please review
+msgid "Movement of the diaphragm and external intercostal muscles during normal inspiration and expiration. Image credit: OpenStax College, CC BY 3.0, via Wikimedia Commons, <https://upload.wikimedia.org/wikipedia/commons/8/8c/2316_Inspiration_and_Expiration.jpg>"
+msgstr "Movimiento del diafragma y de los músculos intercostales externos durante la inspiración y la espiración normales. Crédito de la imagen: OpenStax College, CC BY 3.0, a través de Wikimedia Commons, <https://upload.wikimedia.org/wikipedia/commons/8/8c/2316_Inspiration_and_Expiration.jpg>"
 
+# auto-translated: please review
 msgid "Accessory respiratory muscles"
-msgstr ""
+msgstr "Músculos respiratorios accesorios"
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"The accessory muscles are those that only activate during forced "
-"respiration, when extra effort is required to pull more air in or push "
-"more air out of the lungs {cite:p}`sieck2013mechanical, "
-"openStax_breathing`. The accessory muscles involved in forced inhalation "
-"are shown in Fig. 2 and include the sternocleidomastoid, the scalenes, "
-"the serratus anterior, and the pectoralis minor, among others "
-"{cite:p}`troyer1986action, ratnovsky2008mechanics`. These muscles, found "
-"in the neck and chest areas, act to expand the volume of the thoracic "
-"cavity beyond what can be achieved by the primary inspiratory muscles "
-"alone and bring more air in. The accessory muscles involved in forced "
-"expiration are shown in Fig. 3 and include the internal intercostals, "
-"traversus thoracis, external oblique, internal oblique, and the rectus "
-"abdominus {cite:p}`troyer1986action, ratnovsky2008mechanics`. These "
-"muscles, located in the chest and abdominal areas, act to further reduce "
-"the volume of the thoracic cavity and push more air out of the lungs than"
-" what can be achieved by simple elastic recoil."
-msgstr ""
+msgid "The accessory muscles are those that only activate during forced respiration, when extra effort is required to pull more air in or push more air out of the lungs {cite:p}`sieck2013mechanical, openStax_breathing`. The accessory muscles involved in forced inhalation are shown in Fig. 2 and include the sternocleidomastoid, the scalenes, the serratus anterior, and the pectoralis minor, among others {cite:p}`troyer1986action, ratnovsky2008mechanics`. These muscles, found in the neck and chest areas, act to expand the volume of the thoracic cavity beyond what can be achieved by the primary inspiratory muscles alone and bring more air in. The accessory muscles involved in forced expiration are shown in Fig. 3 and include the internal intercostals, traversus thoracis, external oblique, internal oblique, and the rectus abdominus {cite:p}`troyer1986action, ratnovsky2008mechanics`. These muscles, located in the chest and abdominal areas, act to further reduce the volume of the thoracic cavity and push more air out of the lungs than what can be achieved by simple elastic recoil."
+msgstr "Los músculos accesorios son aquellos que solo se activan durante la respiración forzada, cuando se requiere un esfuerzo adicional para inspirar más aire o expulsar más aire de los pulmones {cite:p}`sieck2013mechanical, openStax_breathing`. Los músculos accesorios que intervienen en la inhalación forzada se muestran en la fig. 2 e incluyen el esternocleidomastoideo, los escalenos, el serrato anterior y el pectoral menor, entre otros {cite:p}`troyer1986action, ratnovsky2008mechanics`. Estos músculos, situados en las zonas del cuello y el tórax, actúan para ampliar el volumen de la cavidad torácica más allá de lo que pueden lograr por sí solos los músculos inspiratorios primarios y permitir la entrada de más aire. Los músculos accesorios implicados en la espiración forzada se muestran en la fig. 3 e incluyen los intercostales internos, el transverso del tórax, el oblicuo externo, el oblicuo interno y el recto abdominal {cite:p}`troyer1986action, ratnovsky2008mechanics`. Estos músculos, situados en las zonas torácica y abdominal, actúan para reducir aún más el volumen de la cavidad torácica y expulsar más aire de los pulmones del que se puede lograr mediante el simple retroceso elástico."
 
-msgid ""
-"Accessory inspiratory muscles. Image credits: A.,B. highlighted images "
-"from Gray’s Anatomy (1858), public domain via Wikimedia Commons. C.,D. "
-"Chrizz, CC BY-SA 3.0, via Wikimedia Commons "
-"<https://upload.wikimedia.org/wikipedia/commons/c/c6/Serratus_anterior.png>"
-" y "
-"<https://upload.wikimedia.org/wikipedia/commons/5/5d/Pectoralis_minor.png>."
-msgstr ""
+# auto-translated: please review
+msgid "Accessory inspiratory muscles. Image credits: A.,B. highlighted images from Gray’s Anatomy (1858), public domain via Wikimedia Commons. C.,D. Chrizz, CC BY-SA 3.0, via Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/c/c6/Serratus_anterior.png> y <https://upload.wikimedia.org/wikipedia/commons/5/5d/Pectoralis_minor.png>."
+msgstr "Músculos inspiratorios accesorios. Créditos de las imágenes: A. y B., imágenes resaltadas de «Anatomía de Gray» (1858), de dominio público a través de Wikimedia Commons. C. y D., Chrizz, CC BY-SA 3.0, a través de Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/c/c6/Serratus_anterior.png> y <https://upload.wikimedia.org/wikipedia/commons/5/5d/Pectoralis_minor.png>."
 
-msgid ""
-"Accessory expiratory muscles. Image credits: A-D. highlighted images from"
-" Gray’s Anatomy (1858), public domain. E. Chrizz via Wikimedia Commons, "
-"CC BY-SA, "
-"<https://en.wikipedia.org/wiki/Rectus_abdominis_muscle#/media/File:Rectus_abdominis.png>."
-msgstr ""
+# auto-translated: please review
+msgid "Accessory expiratory muscles. Image credits: A-D. highlighted images from Gray’s Anatomy (1858), public domain. E. Chrizz via Wikimedia Commons, CC BY-SA, <https://en.wikipedia.org/wiki/Rectus_abdominis_muscle#/media/File:Rectus_abdominis.png>."
+msgstr "Músculos espiratorios accesorios. Créditos de las imágenes: A-D. Imágenes destacadas de «Anatomía de Gray» (1858), de dominio público. E. Chrizz a través de Wikimedia Commons, CC BY-SA, <https://en.wikipedia.org/wiki/Rectus_abdominis_muscle#/media/File:Rectus_abdominis.png>."
 
+# auto-translated: please review
 msgid "Measuring the activity of respiratory muscles with EMG"
-msgstr ""
+msgstr "Medición de la actividad de los músculos respiratorios mediante EMG"
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"Muscles are composed of excitable cells which generate electrical "
-"impulses, called action potentials (APs). AP firing initiates cascades of"
-" cellular signaling events that eventually lead to muscle contraction. "
-"(For review of muscle physiology and excitation-contraction coupling, see"
-" {cite:t}`calderon2014excitation`.) Thus, electrical activity in muscles "
-"is coupled to contractile activity."
-msgstr ""
+msgid "Muscles are composed of excitable cells which generate electrical impulses, called action potentials (APs). AP firing initiates cascades of cellular signaling events that eventually lead to muscle contraction. (For review of muscle physiology and excitation-contraction coupling, see {cite:t}`calderon2014excitation`.) Thus, electrical activity in muscles is coupled to contractile activity."
+msgstr "Los músculos están compuestos por células excitables que generan impulsos eléctricos, denominados potenciales de acción (PA). La generación de los PA desencadena cascadas de eventos de señalización celular que, en última instancia, dan lugar a la contracción muscular. (Para una revisión de la fisiología muscular y el acoplamiento excitación-contracción, véase {cite:t}`calderon2014excitation`.) Por lo tanto, la actividad eléctrica de los músculos está acoplada a la actividad contráctil."
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"To record the electrical activity of muscles we use a technique called "
-"electromyography, and the recordings we obtain are called electromyograms"
-" (EMGs) {cite:p}`garcia2011surface`. EMG recording can be done invasively"
-" by inserting electrodes into the muscle of interest, or non-invasively "
-"by using surface electrodes placed on the skin above the muscle (Fig. 4)."
-" Electrode insertion has the advantage of giving ‘cleaner’ EMG recordings"
-" in which the activity of separate motor units can be distinguished. "
-"However, electrode insertion can be painful and requires sterile "
-"conditions to prevent infection, making this type of recording not ideal "
-"for classroom settings. Surface electrodes, in contrast, can be easily "
-"applied to and removed from the skin without injury. The limitations of "
-"this type of extracellular recording include only being able to record "
-"from superficial muscles, and recordings which often do not allow for the"
-" separation of individual motor units. These limitations are not "
-"prohibitive and are typically outweighed by the benefits of non-"
-"invasiveness, but should be kept in mind when thinking about electrode "
-"placement and data analysis."
-msgstr ""
+msgid "To record the electrical activity of muscles we use a technique called electromyography, and the recordings we obtain are called electromyograms (EMGs) {cite:p}`garcia2011surface`. EMG recording can be done invasively by inserting electrodes into the muscle of interest, or non-invasively by using surface electrodes placed on the skin above the muscle (Fig. 4). Electrode insertion has the advantage of giving ‘cleaner’ EMG recordings in which the activity of separate motor units can be distinguished. However, electrode insertion can be painful and requires sterile conditions to prevent infection, making this type of recording not ideal for classroom settings. Surface electrodes, in contrast, can be easily applied to and removed from the skin without injury. The limitations of this type of extracellular recording include only being able to record from superficial muscles, and recordings which often do not allow for the separation of individual motor units. These limitations are not prohibitive and are typically outweighed by the benefits of non-invasiveness, but should be kept in mind when thinking about electrode placement and data analysis."
+msgstr "Para registrar la actividad eléctrica de los músculos utilizamos una técnica denominada electromiografía, y los registros que obtenemos se denominan electromiogramas (EMG) {cite:p}`garcia2011surface`. El registro del EMG puede realizarse de forma invasiva, insertando electrodos en el músculo de interés, o de forma no invasiva, utilizando electrodos de superficie colocados sobre la piel, por encima del músculo (fig. 4). La inserción de electrodos tiene la ventaja de proporcionar registros EMG «más nítidos», en los que se puede distinguir la actividad de unidades motoras individuales. Sin embargo, la inserción de electrodos puede resultar dolorosa y requiere condiciones estériles para prevenir infecciones, lo que hace que este tipo de registro no sea ideal para entornos educativos. Los electrodos de superficie, por el contrario, se pueden colocar y retirar fácilmente de la piel sin causar lesiones. Las limitaciones de este tipo de registro extracelular incluyen el hecho de que solo permite registrar la actividad de los músculos superficiales y que, a menudo, los registros no permiten la separación de las unidades motoras individuales. Estas limitaciones no son insuperables y suelen verse compensadas por las ventajas de ser un método no invasivo, pero deben tenerse en cuenta a la hora de planificar la colocación de los electrodos y el análisis de los datos."
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"One of the most common recording configurations is known as a bipolar "
-"EMG, or a single differential EMG {cite:p}`garcia2011surface`. Two "
-"surface electrodes are placed on the skin above the muscle just a few "
-"centimeters apart (Fig. 4). By subtracting the signals recorded at the "
-"two points and then amplifying the difference, common signals that may "
-"result from muscles outside the recording site are largely excluded, and "
-"predominantly local changes in activity are recorded. Thus, this "
-"configuration decreases muscle cross-talk."
-msgstr ""
+msgid "One of the most common recording configurations is known as a bipolar EMG, or a single differential EMG {cite:p}`garcia2011surface`. Two surface electrodes are placed on the skin above the muscle just a few centimeters apart (Fig. 4). By subtracting the signals recorded at the two points and then amplifying the difference, common signals that may result from muscles outside the recording site are largely excluded, and predominantly local changes in activity are recorded. Thus, this configuration decreases muscle cross-talk."
+msgstr "Una de las configuraciones de registro más habituales se conoce como EMG bipolar o EMG diferencial simple {cite:p}`garcia2011surface`. Se colocan dos electrodos de superficie sobre la piel, por encima del músculo, a solo unos centímetros de distancia entre sí (fig. 4). Al restar las señales registradas en los dos puntos y amplificar posteriormente la diferencia, se excluyen en gran medida las señales comunes que puedan provenir de músculos ajenos a la zona de registro, y se registran principalmente los cambios locales en la actividad. De este modo, esta configuración reduce la interferencia entre músculos."
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"Bipolar EMG recording setup. For simplicity, not all body or recording "
-"components are shown. Image credit: Erin C. McKiernan, CC BY. Based on "
-"image from {cite:t}`garcia2011surface`."
-msgstr ""
+msgid "Bipolar EMG recording setup. For simplicity, not all body or recording components are shown. Image credit: Erin C. McKiernan, CC BY. Based on image from {cite:t}`garcia2011surface`."
+msgstr "Configuración para el registro de EMG bipolar. Para simplificar, no se muestran todas las partes del cuerpo ni todos los componentes de registro. Crédito de la imagen: Erin C. McKiernan, CC BY. Basado en una imagen de {cite:t}`garcia2011surface`."
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"Bipolar surface EMGs can tell us several things about muscle activity "
-"{cite:p}`garcia2011surface`. One is the timing of muscle activation and "
-"relaxation. Most muscles show very little activity at rest. When "
-"activated, we see a noticeable increase in the occurrence of electrical "
-"impulses, as shown in Fig. 4 (right-hand side). When the muscle relaxes, "
-"these impulses disappear and we record only the baseline noise. The "
-"timing of muscle activity can then be correlated with other measures; for"
-" example, in the case of this practical, with the volume of air inhaled "
-"and exhaled. We can also, to some extent, estimate the force or effort "
-"exerted during a contraction. As the subject increases the force of "
-"contraction, we see an increase in both the frequency of electrical "
-"impulses and the signal amplitude. These changes result from two factors:"
-" (1) a higher frequency of firing in already active motor units, and (2) "
-"the recruitment of additional motor units. Remember, we are recording the"
-" activity of multiple motor units. With increasing contraction force, "
-"more motor units are recruited and begin to fire, their activity sums, "
-"and contributes to the frequency and amplitude increases."
-msgstr ""
+msgid "Bipolar surface EMGs can tell us several things about muscle activity {cite:p}`garcia2011surface`. One is the timing of muscle activation and relaxation. Most muscles show very little activity at rest. When activated, we see a noticeable increase in the occurrence of electrical impulses, as shown in Fig. 4 (right-hand side). When the muscle relaxes, these impulses disappear and we record only the baseline noise. The timing of muscle activity can then be correlated with other measures; for example, in the case of this practical, with the volume of air inhaled and exhaled. We can also, to some extent, estimate the force or effort exerted during a contraction. As the subject increases the force of contraction, we see an increase in both the frequency of electrical impulses and the signal amplitude. These changes result from two factors: (1) a higher frequency of firing in already active motor units, and (2) the recruitment of additional motor units. Remember, we are recording the activity of multiple motor units. With increasing contraction force, more motor units are recruited and begin to fire, their activity sums, and contributes to the frequency and amplitude increases."
+msgstr "Los EMG de superficie bipolares pueden proporcionarnos diversa información sobre la actividad muscular {cite:p}`garcia2011surface`. Una de ellas es la sincronización de la activación y la relajación muscular. La mayoría de los músculos muestran muy poca actividad en reposo. Cuando se activan, observamos un aumento notable en la frecuencia de los impulsos eléctricos, tal y como se muestra en la fig. 4 (parte derecha). Cuando el músculo se relaja, estos impulsos desaparecen y solo registramos el ruido de fondo. El momento en que se produce la actividad muscular puede correlacionarse con otras medidas; por ejemplo, en el caso de este ejercicio práctico, con el volumen de aire inhalado y exhalado. También podemos, hasta cierto punto, estimar la fuerza o el esfuerzo ejercido durante una contracción. A medida que el sujeto aumenta la fuerza de contracción, observamos un incremento tanto en la frecuencia de los impulsos eléctricos como en la amplitud de la señal. Estos cambios se deben a dos factores: (1) una mayor frecuencia de disparo en las unidades motoras ya activas, y (2) el reclutamiento de unidades motoras adicionales. Recuerda que estamos registrando la actividad de múltiples unidades motoras. A medida que aumenta la fuerza de contracción, se reclutan más unidades motoras que comienzan a dispararse; su actividad se suma y contribuye al aumento de la frecuencia y la amplitud."
 
+# auto-translated: please review
 msgid "Study questions"
-msgstr ""
+msgstr "Preguntas del estudio"
 
-msgid ""
-"Where will you need to place the electrodes to record EMGs from the "
-"primary inspiratory"
-msgstr ""
+# auto-translated: please review
+msgid "Where will you need to place the electrodes to record EMGs from the primary inspiratory"
+msgstr "¿Dónde hay que colocar los electrodos para registrar los EMG de la fase inspiratoria primaria?"
 
+# auto-translated: please review
 msgid "muscles? Draw the location of the muscles and the electrode placement."
-msgstr ""
+msgstr "¿Músculos? Dibuja la ubicación de los músculos y la colocación de los electrodos."
 
-msgid ""
-"Where will you need to place the electrodes to record EMGs from accessory"
-" inspiratory or"
-msgstr ""
+# auto-translated: please review
+msgid "Where will you need to place the electrodes to record EMGs from accessory inspiratory or"
+msgstr "¿Dónde tendrás que colocar los electrodos para registrar los EMG de los músculos accesorios de la inspiración o"
 
-msgid ""
-"expiratory muscles? Draw the location of the muscles and the electrode "
-"placement."
-msgstr ""
+# auto-translated: please review
+msgid "expiratory muscles? Draw the location of the muscles and the electrode placement."
+msgstr "¿Músculos espiratorios? Dibuja la ubicación de los músculos y la colocación de los electrodos."
 
+# auto-translated: please review
 msgid "Will you be able to record from all muscles groups? Why, or why not?"
-msgstr ""
+msgstr "¿Podrás registrar datos de todos los grupos musculares? ¿Por qué sí o por qué no?"
 
-msgid ""
-"Which muscles will likely give you the best recordings for each type of "
-"respiration? Why?"
-msgstr ""
+# auto-translated: please review
+msgid "Which muscles will likely give you the best recordings for each type of respiration? Why?"
+msgstr "¿Qué músculos te permitirán obtener probablemente los mejores resultados para cada tipo de respiración? ¿Por qué?"
 
+# auto-translated: please review
 msgid "How will you know if you have correctly placed the electrodes?"
-msgstr ""
+msgstr "¿Cómo sabrás si has colocado correctamente los electrodos?"
 
+# auto-translated: please review
 msgid "Pressure-volume relationships during respiration"
-msgstr ""
+msgstr "Relaciones presión-volumen durante la respiración"
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"The activation and relaxation of the respiratory muscles causes the "
-"volume of the lungs to increase or decrease, as described above. These "
-"volume changes, in turn, cause pressure changes according to Boyle’s Law,"
-" which states that the pressure of a gas is inversely proportional to its"
-" volume in a closed system {cite:p}`openStax_breathing`. In other words, "
-"as the volume increases, the pressure decreases, and vice versa (Fig. 5)."
-msgstr ""
+msgid "The activation and relaxation of the respiratory muscles causes the volume of the lungs to increase or decrease, as described above. These volume changes, in turn, cause pressure changes according to Boyle’s Law, which states that the pressure of a gas is inversely proportional to its volume in a closed system {cite:p}`openStax_breathing`. In other words, as the volume increases, the pressure decreases, and vice versa (Fig. 5)."
+msgstr "La activación y la relajación de los músculos respiratorios provocan que el volumen de los pulmones aumente o disminuya, tal y como se ha descrito anteriormente. Estos cambios de volumen, a su vez, provocan cambios de presión según la ley de Boyle, que establece que la presión de un gas es inversamente proporcional a su volumen en un sistema cerrado {cite:p}`openStax_breathing`. En otras palabras, a medida que aumenta el volumen, la presión disminuye, y viceversa (fig. 5)."
 
-msgid ""
-"Schematic representation of Boyle's Law, where p is pressure, v is "
-"volume, and k is a constant. Image credit: OpenStax College, CC BY 3.0, "
-"via Wikimedia Commons "
-"<https://upload.wikimedia.org/wikipedia/commons/2/25/2314_Boyles_Law.jpg>."
-msgstr ""
+# auto-translated: please review
+msgid "Schematic representation of Boyle's Law, where p is pressure, v is volume, and k is a constant. Image credit: OpenStax College, CC BY 3.0, via Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/2/25/2314_Boyles_Law.jpg>."
+msgstr "Representación esquemática de la ley de Boyle, donde p es la presión, v es el volumen y k es una constante. Crédito de la imagen: OpenStax College, CC BY 3.0, a través de Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/2/25/2314_Boyles_Law.jpg>."
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"Analogous to Ohm’s Law for current flow, airflow is proportional to the "
-"pressure gradient {cite:p}`sanchez2010respiratory`:"
-msgstr ""
+msgid "Analogous to Ohm’s Law for current flow, airflow is proportional to the pressure gradient {cite:p}`sanchez2010respiratory`:"
+msgstr "De forma análoga a la ley de Ohm para el flujo de corriente, el flujo de aire es proporcional al gradiente de presión {cite:p}`sanchez2010respiratory`:"
 
 #, python-brace-format
 msgid "Q = \\frac{P_1-P_2}{R}"
 msgstr ""
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"where Q is the flow rate, P1 and P2 are the pressures at the beginning "
-"and end points of a pathway, and R is the resistance of the path. In the "
-"respiratory system, the pressures of interest are the atmospheric "
-"(P{sub}`atm`) and the alveolar (P{sub}`alv`) pressures, and the "
-"resistance is that of the airways (R{sub}`aw`) "
-"{cite:p}`sanchez2010respiratory`. Thus, we can rewrite Equation 1 as,"
-msgstr ""
+msgid "where Q is the flow rate, P1 and P2 are the pressures at the beginning and end points of a pathway, and R is the resistance of the path. In the respiratory system, the pressures of interest are the atmospheric (P{sub}`atm`) and the alveolar (P{sub}`alv`) pressures, and the resistance is that of the airways (R{sub}`aw`) {cite:p}`sanchez2010respiratory`. Thus, we can rewrite Equation 1 as,"
+msgstr "donde Q es el caudal, P1 y P2 son las presiones en los puntos inicial y final de un recorrido, y R es la resistencia del recorrido. En el sistema respiratorio, las presiones de interés son la atmosférica (P{sub}`atm`) y la alveolar (P{sub}`alv`), y la resistencia es la de las vías respiratorias (R{sub}`aw`) {cite:p}`sanchez2010respiratory`. Por lo tanto, podemos reescribir la ecuación 1 como:"
 
 msgid "Q = \\frac{P_{atm-P{alv}}}{R_{aw}}"
 msgstr ""
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"Air flows down a pressure gradient from an area of high to low pressure. "
-"Therefore, during inspiration, the diaphragm and the external "
-"intercostals act to increase the volume of the lungs, P{sub}`alv` drops "
-"below P{sub}`atm`, and air flows into the lungs (Fig. 6a). During "
-"exhalation, the elastic recoil of the thoracic cavity and lungs causes "
-"their volume to decrease, the P{sub}`alv` rises above P{sub}`atm`, and "
-"air flows out of the lungs (Fig. 6b)."
-msgstr ""
+msgid "Air flows down a pressure gradient from an area of high to low pressure. Therefore, during inspiration, the diaphragm and the external intercostals act to increase the volume of the lungs, P{sub}`alv` drops below P{sub}`atm`, and air flows into the lungs (Fig. 6a). During exhalation, the elastic recoil of the thoracic cavity and lungs causes their volume to decrease, the P{sub}`alv` rises above P{sub}`atm`, and air flows out of the lungs (Fig. 6b)."
+msgstr "El aire fluye siguiendo un gradiente de presión, desde una zona de alta presión hacia otra de baja presión. Por lo tanto, durante la inspiración, el diafragma y los músculos intercostales externos actúan para aumentar el volumen de los pulmones, P{sub}`alv` desciende por debajo de P{sub}`atm` y el aire fluye hacia los pulmones (fig. 6a). Durante la espiración, el retroceso elástico de la cavidad torácica y los pulmones hace que su volumen disminuya, la presión P{sub}`alv` se eleva por encima de P{sub}`atm` y el aire sale de los pulmones (fig. 6b)."
 
-msgid ""
-"Relative pressures during phases of respiration. During inspiration, "
-"intrapulmonary pressure drops below atmospheric (negative versus positive"
-" sign). During exhalation, intrapulmonary pressure rises above "
-"atmospheric (signs reversed). Image credit: LadyofHats, Public domain, "
-"via Wikimedia Commons "
-"<https://upload.wikimedia.org/wikipedia/commons/8/8e/Inhalation_diagram.svg>"
-" y "
-"<https://upload.wikimedia.org/wikipedia/commons/3/33/Expiration_diagram.svg>."
-msgstr ""
+# auto-translated: please review
+msgid "Relative pressures during phases of respiration. During inspiration, intrapulmonary pressure drops below atmospheric (negative versus positive sign). During exhalation, intrapulmonary pressure rises above atmospheric (signs reversed). Image credit: LadyofHats, Public domain, via Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/8/8e/Inhalation_diagram.svg> y <https://upload.wikimedia.org/wikipedia/commons/3/33/Expiration_diagram.svg>."
+msgstr "Presiones relativas durante las fases de la respiración. Durante la inspiración, la presión intrapulmonar desciende por debajo de la atmosférica (signo negativo frente a positivo). Durante la espiración, la presión intrapulmonar se eleva por encima de la atmosférica (signos invertidos). Crédito de la imagen: LadyofHats, dominio público, a través de Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/8/8e/Inhalation_diagram.svg> y <https://upload.wikimedia.org/wikipedia/commons/3/33/Expiration_diagram.svg>."
 
+# auto-translated: please review
 msgid "Measuring changes in air volume during respiration with spirometry"
-msgstr ""
+msgstr "Medición de los cambios en el volumen de aire durante la respiración mediante espirometría"
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"We can measure the volume of air inhaled or exhaled during respiration "
-"with the use of a spirometer. There are several different types of "
-"spirometer (for review see {cite:t}`Schlegelmilch2011Pulmonary`). The "
-"kind we will use in this practical has a built-in pressure transducer. "
-"The subject breathes into a tube and the air then passes through a "
-"filter, both of which help to ensure the air flow is laminar. In the "
-"center of the device there is a thin mesh screen called a pneumotach that"
-" acts as a resistor. Under laminar flow conditions, the pressure drop "
-"across a resistor is proportional to the flow rate of a fluid (gas or "
-"liquid), as described by Poiseuille’s law:"
-msgstr ""
+msgid "We can measure the volume of air inhaled or exhaled during respiration with the use of a spirometer. There are several different types of spirometer (for review see {cite:t}`Schlegelmilch2011Pulmonary`). The kind we will use in this practical has a built-in pressure transducer. The subject breathes into a tube and the air then passes through a filter, both of which help to ensure the air flow is laminar. In the center of the device there is a thin mesh screen called a pneumotach that acts as a resistor. Under laminar flow conditions, the pressure drop across a resistor is proportional to the flow rate of a fluid (gas or liquid), as described by Poiseuille’s law:"
+msgstr "Podemos medir el volumen de aire inhalado o exhalado durante la respiración mediante un espirómetro. Existen varios tipos diferentes de espirómetros (para más información, véase {cite:t}`Schlegelmilch2011Pulmonary`). El modelo que utilizaremos en esta práctica cuenta con un transductor de presión integrado. El sujeto respira en un tubo y el aire pasa a continuación a través de un filtro; ambos elementos contribuyen a garantizar que el flujo de aire sea laminar. En el centro del dispositivo hay una fina malla denominada neumotaco que actúa como resistencia. En condiciones de flujo laminar, la caída de presión a través de una resistencia es proporcional al caudal de un fluido (gas o líquido), tal y como describe la ley de Poiseuille:"
 
 #, python-brace-format
 msgid "Q = \\frac{\\Delta P \\pi r^4}{8l\\eta}"
 msgstr ""
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"where Q is the flow rate,  P is the pressure difference between two "
-"points,   is the fluid viscosity, and r and l are the radius and length "
-"of the tube through which flow occurs "
-"{cite:p}`Schlegelmilch2011Pulmonary`."
-msgstr ""
+msgid "where Q is the flow rate,  P is the pressure difference between two points,   is the fluid viscosity, and r and l are the radius and length of the tube through which flow occurs {cite:p}`Schlegelmilch2011Pulmonary`."
+msgstr "donde Q es el caudal, P es la diferencia de presión entre dos puntos,   es la viscosidad del fluido, y r y l son el radio y la longitud del tubo por el que discurre el flujo {cite:p}`Schlegelmilch2011Pulmonary`."
 
-msgid ""
-"Thus, as the subject breathes and air moves across the screen, there is a"
-" pressure drop that is proportional to the air flow rate. Tubes on either"
-" side of the screen transmit these pressures to a transducer, which takes"
-" the difference in pressure between the two points (P1-P2), giving us the"
-" flow rate. Note that the pressure difference will be positive or "
-"negative depending on whether the subject is exhaling or inhaling, "
-"respectively. Integrating the flow rate over time then gives us the "
-"volume of air exhaled or inhaled."
-msgstr ""
+# auto-translated: please review
+msgid "Thus, as the subject breathes and air moves across the screen, there is a pressure drop that is proportional to the air flow rate. Tubes on either side of the screen transmit these pressures to a transducer, which takes the difference in pressure between the two points (P1-P2), giving us the flow rate. Note that the pressure difference will be positive or negative depending on whether the subject is exhaling or inhaling, respectively. Integrating the flow rate over time then gives us the volume of air exhaled or inhaled."
+msgstr "Así, a medida que el sujeto respira y el aire se desplaza a través de la rejilla, se produce una caída de presión proporcional al caudal de aire. Unos tubos situados a ambos lados de la rejilla transmiten estas presiones a un transductor, que calcula la diferencia de presión entre los dos puntos (P1-P2), lo que nos da el caudal. Cabe señalar que la diferencia de presión será positiva o negativa dependiendo de si el sujeto está exhalando o inhalando, respectivamente. Al integrar el caudal a lo largo del tiempo, se obtiene el volumen de aire exhalado o inhalado."
 
-msgid ""
-"Schematic of a spirometer that uses a differential pressure transducer. "
-"Image credit: Erin C. McKiernan, CC BY."
-msgstr ""
+# auto-translated: please review
+msgid "Schematic of a spirometer that uses a differential pressure transducer. Image credit: Erin C. McKiernan, CC BY."
+msgstr "Esquema de un espirómetro que utiliza un transductor de presión diferencial. Crédito de la imagen: Erin C. McKiernan, CC BY."
 
+# auto-translated: please review
 msgid "Pulmonary volumes and capacities"
-msgstr ""
+msgstr "Volúmenes y capacidades pulmonares"
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"By analyzing the spirogram we can estimate different pulmonary volumes "
-"and capacities (Fig. 8) {cite:p}`guyton2016book, openStax_breathing`. The"
-" 3 volumes and 2 capacities that can be measured with spirometry are:"
-msgstr ""
+msgid "By analyzing the spirogram we can estimate different pulmonary volumes and capacities (Fig. 8) {cite:p}`guyton2016book, openStax_breathing`. The 3 volumes and 2 capacities that can be measured with spirometry are:"
+msgstr "Mediante el análisis del espirograma podemos estimar diferentes volúmenes y capacidades pulmonares (fig. 8) {cite:p}`guyton2016book, openStax_breathing`. Los tres volúmenes y las dos capacidades que se pueden medir con la espirometría son:"
 
-msgid ""
-"**tidal volume (TV)**: volume of air inhaled and exhaled under normal, "
-"resting conditions"
-msgstr ""
+# auto-translated: please review
+msgid "**tidal volume (TV)**: volume of air inhaled and exhaled under normal, resting conditions"
+msgstr "**volumen corriente (VC)**: volumen de aire inhalado y exhalado en condiciones normales de reposo"
 
-msgid ""
-"**inspiratory reserve volume (IRV)**: additional volume of air that can "
-"be inhaled beyond tidal"
-msgstr ""
+# auto-translated: please review
+msgid "**inspiratory reserve volume (IRV)**: additional volume of air that can be inhaled beyond tidal"
+msgstr "**volumen de reserva inspiratoria (VRI)**: volumen adicional de aire que se puede inhalar más allá del volumen corriente"
 
+# auto-translated: please review
 msgid "volume when maximum inspiratory force is made"
-msgstr ""
+msgstr "volumen cuando se ejerce la máxima fuerza inspiratoria"
 
-msgid ""
-"**expiratory reserve volume (ERV)**: additional volume of air that can be"
-" exhaled beyond"
-msgstr ""
+# auto-translated: please review
+msgid "**expiratory reserve volume (ERV)**: additional volume of air that can be exhaled beyond"
+msgstr "**volumen de reserva espiratoria (VRE)**: volumen adicional de aire que se puede exhalar más allá de"
 
+# auto-translated: please review
 msgid "tidal volume when maximum expiratory force is made"
-msgstr ""
+msgstr "volumen corriente al ejercer la máxima fuerza espiratoria"
 
-msgid ""
-"**inspiratory capacity (IC)**: the sum of IRV and TV, i.e the total "
-"amount of air a person can"
-msgstr ""
+# auto-translated: please review
+msgid "**inspiratory capacity (IC)**: the sum of IRV and TV, i.e the total amount of air a person can"
+msgstr "**capacidad inspiratoria (CI)**: la suma del IRV y el TV, es decir, la cantidad total de aire que una persona puede"
 
+# auto-translated: please review
 msgid "breathe in"
-msgstr ""
+msgstr "inspirar"
 
-msgid ""
-"**vital capacity (VC)**: the sum of IRV, TV, and ERV; or, the sum of IC "
-"and ERV, i.e. the"
-msgstr ""
+# auto-translated: please review
+msgid "**vital capacity (VC)**: the sum of IRV, TV, and ERV; or, the sum of IC and ERV, i.e. the"
+msgstr "**capacidad vital (CV)**: la suma del IRV, el TV y el ERV; o bien, la suma del IC y el ERV, es decir, el"
 
-msgid ""
-"maximum volume of air that can be forcefully exhaled and inhaling with "
-"maximum force"
-msgstr ""
+# auto-translated: please review
+msgid "maximum volume of air that can be forcefully exhaled and inhaling with maximum force"
+msgstr "volumen máximo de aire que se puede exhalar a la fuerza e inhalar con la máxima fuerza"
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"The volume of air remaining in the lungs after maximum exhalation, called"
-" the residual volume, cannot be measured with spirometry "
-"{cite:p}`guyton2016book`. Because of the contribution of this volume to "
-"the functional residual capacity (FRC) and the total lung capacity (TLC),"
-" these capacities are also not measurable with this technique."
-msgstr ""
+msgid "The volume of air remaining in the lungs after maximum exhalation, called the residual volume, cannot be measured with spirometry {cite:p}`guyton2016book`. Because of the contribution of this volume to the functional residual capacity (FRC) and the total lung capacity (TLC), these capacities are also not measurable with this technique."
+msgstr "El volumen de aire que queda en los pulmones tras una exhalación máxima, denominado «volumen residual», no puede medirse mediante espirometría {cite:p}`guyton2016book`. Debido a que este volumen forma parte de la capacidad residual funcional (CRF) y de la capacidad pulmonar total (CPT), estas capacidades tampoco pueden medirse con esta técnica."
 
+# auto-translated: please review
 #, python-brace-format
-msgid ""
-"The measurable volumes and capacities can vary up to 25% between men and "
-"women {cite:p}`guyton2016book`. These values also vary with age, athletic"
-" status, and certain respiratory diseases."
-msgstr ""
+msgid "The measurable volumes and capacities can vary up to 25% between men and women {cite:p}`guyton2016book`. These values also vary with age, athletic status, and certain respiratory diseases."
+msgstr "Los volúmenes y capacidades medibles pueden variar hasta un 25 % entre hombres y mujeres {cite:p}`guyton2016book`. Estos valores también varían en función de la edad, el estado físico y determinadas enfermedades respiratorias."
 
-msgid ""
-"Inspiratory volumes and capacities. Graph shows two normal breaths in and"
-" out, followed by normal inspiration then maximum expiration, then two "
-"normal breaths in again, followed by a maximum inspiration, and finally a"
-" normal breath. Image credit: Michal Komorniczak, CC BY-SA, via Wikimedia"
-" Commons "
-"<https://upload.wikimedia.org/wikipedia/commons/e/ec/Lung_Volumes_And_Capacities_en.svg>."
-msgstr ""
+# auto-translated: please review
+msgid "Inspiratory volumes and capacities. Graph shows two normal breaths in and out, followed by normal inspiration then maximum expiration, then two normal breaths in again, followed by a maximum inspiration, and finally a normal breath. Image credit: Michal Komorniczak, CC BY-SA, via Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/e/ec/Lung_Volumes_And_Capacities_en.svg>."
+msgstr "Volúmenes y capacidades inspiratorias. El gráfico muestra dos respiraciones normales (inspiración y espiración), seguidas de una inspiración normal, luego una espiración máxima, a continuación otras dos respiraciones normales (inspiración y espiración), seguidas de una inspiración máxima y, por último, una respiración normal. Crédito de la imagen: Michal Komorniczak, CC BY-SA, a través de Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/e/ec/Lung_Volumes_And_Capacities_en.svg>."
 
+# auto-translated: please review
 msgid "Procedure"
-msgstr ""
+msgstr "Procedimiento"
 
-msgid ""
-"Before beginning, make sure you have all the necessary equipment and have"
-" installed the recording software on your computer or smartphone. The "
-"following steps will guide you in assembling the equipment and carrying "
-"out recordings."
-msgstr ""
+# auto-translated: please review
+msgid "Before beginning, make sure you have all the necessary equipment and have installed the recording software on your computer or smartphone. The following steps will guide you in assembling the equipment and carrying out recordings."
+msgstr "Antes de empezar, asegúrate de que dispones de todo el equipo necesario y de que has instalado el software de grabación en tu ordenador o smartphone. Los siguientes pasos te guiarán a la hora de montar el equipo y realizar las grabaciones."
 
+# auto-translated: please review
 msgid "Assemble the spirometer"
-msgstr ""
+msgstr "Montar el espirómetro"
 
-msgid ""
-"If your spirometer is newly purchased, you will need to perform all the "
-"following steps to assemble the device. If you have used the device "
-"previously, only steps ? and ? are necessary."
-msgstr ""
+# auto-translated: please review
+msgid "If your spirometer is newly purchased, you will need to perform all the following steps to assemble the device. If you have used the device previously, only steps ? and ? are necessary."
+msgstr "Si acabas de comprar el espirómetro, tendrás que seguir todos los pasos que se indican a continuación para montarlo. Si ya has utilizado el dispositivo anteriormente, solo es necesario seguir los pasos ? y ?."
 
-msgid ""
-"Push in the two latches at the top of the handle so that they move "
-"outwards"
-msgstr ""
+# auto-translated: please review
+msgid "Push in the two latches at the top of the handle so that they move outwards"
+msgstr "Presiona los dos pestillos situados en la parte superior del tirador para que se desplacen hacia fuera."
 
-msgid ""
-"Insert the flow head into the handle and push the latches in to lock in "
-"place"
-msgstr ""
+# auto-translated: please review
+msgid "Insert the flow head into the handle and push the latches in to lock in place"
+msgstr "Introduce el cabezal de flujo en el mango y presiona los pestillos para fijarlo en su sitio."
 
+# auto-translated: please review
 msgid "Attach the bacterial filter to the side of the flow head marked ‘inlet’"
-msgstr ""
+msgstr "Coloca el filtro bacteriano en el lateral del cabezal de flujo marcado como «entrada»."
 
+# auto-translated: please review
 msgid "Attached the disposable mouthpiece to the end of the filter"
-msgstr ""
+msgstr "Coloca la boquilla desechable en el extremo del filtro"
 
+# auto-translated: please review
 msgid "When your spirometer is correctly assembled, it should look like this:"
-msgstr ""
+msgstr "Cuando el espirómetro esté correctamente montado, debería tener este aspecto:"
 
-msgid ""
-"Left: Fully assembled spirometer, showing disposable breathing tube (A.),"
-" bacterial filter (B.), plastic encasing containing screen (C.), plastic "
-"encasing containing differential pressure transducer (D.), and LabQuest "
-"interface (E.). Right: Student using spirometer during practical. Image "
-"credit: ?, CC BY"
-msgstr ""
+# auto-translated: please review
+msgid "Left: Fully assembled spirometer, showing disposable breathing tube (A.), bacterial filter (B.), plastic encasing containing screen (C.), plastic encasing containing differential pressure transducer (D.), and LabQuest interface (E.). Right: Student using spirometer during practical. Image credit: ?, CC BY"
+msgstr "Izquierda: Espirómetro completamente montado, en el que se aprecian el tubo de respiración desechable (A.), el filtro bacteriano (B.), la carcasa de plástico que contiene la pantalla (C.), la carcasa de plástico que contiene el transductor de presión diferencial (D.) y la interfaz LabQuest (E.). Derecha: Alumno utilizando el espirómetro durante una sesión práctica. Crédito de la imagen: ?, CC BY"
 
+# auto-translated: please review
 msgid "Test the spirometer"
-msgstr ""
+msgstr "Comprueba el espirómetro"
 
-msgid ""
-"Connect the spirometer to the interface (computer or LabQuest 2 portable "
-"device)"
-msgstr ""
+# auto-translated: please review
+msgid "Connect the spirometer to the interface (computer or LabQuest 2 portable device)"
+msgstr "Conecta el espirómetro a la interfaz (ordenador o dispositivo portátil LabQuest 2)"
 
+# auto-translated: please review
 msgid "Open the LabQuest software and explore the different functions"
-msgstr ""
+msgstr "Abre el software LabQuest y explora las diferentes funciones"
 
+# auto-translated: please review
 msgid "Tell the subject to inhale and exhale into the spirometer mouthpiece"
-msgstr ""
+msgstr "Indica al paciente que inhale y exhale por la boquilla del espirómetro."
 
-msgid ""
-"Verify that the interface is showing the corresponding changes in volume "
-"as subject breathes"
-msgstr ""
+# auto-translated: please review
+msgid "Verify that the interface is showing the corresponding changes in volume as subject breathes"
+msgstr "Comprueba que la interfaz muestre los cambios correspondientes en el volumen a medida que el sujeto respira."
 
+# auto-translated: please review
 msgid "Try saving and exporting a data file (use txt format)"
-msgstr ""
+msgstr "Intenta guardar y exportar un archivo de datos (utiliza el formato txt)"
 
+# auto-translated: please review
 msgid "Set up EMG recordings"
-msgstr ""
+msgstr "Configurar los registros de EMG"
 
-msgid ""
-"The Backyard Brains Muscle SpikerBox comes fully assembled and ready to "
-"record. All you have to do is connect the battery, cables, and "
-"electrodes."
-msgstr ""
+# auto-translated: please review
+msgid "The Backyard Brains Muscle SpikerBox comes fully assembled and ready to record. All you have to do is connect the battery, cables, and electrodes."
+msgstr "El Muscle SpikerBox de Backyard Brains viene completamente montado y listo para registrar datos. Lo único que tienes que hacer es conectar la batería, los cables y los electrodos."
 
+# auto-translated: please review
 msgid "Connect the 9V battery to its terminals on the Muscle SpikerBox"
-msgstr ""
+msgstr "Conecta la pila de 9 V a los terminales correspondientes del Muscle SpikerBox."
 
-msgid ""
-"Connect the black/blue or green cable to the corresponding computer or "
-"smartphone port on the Muscle SpikerBox; note that the smartphone cable "
-"is directional, make sure you have the correct end inserted into the "
-"device"
-msgstr ""
+# auto-translated: please review
+msgid "Connect the black/blue or green cable to the corresponding computer or smartphone port on the Muscle SpikerBox; note that the smartphone cable is directional, make sure you have the correct end inserted into the device"
+msgstr "Conecta el cable negro/azul o verde al puerto correspondiente del ordenador o del smartphone en el Muscle SpikerBox; ten en cuenta que el cable del smartphone es direccional, así que asegúrate de que has insertado el extremo correcto en el dispositivo."
 
-msgid ""
-"Connect the other end of the black/blue or green cable to your computer "
-"or smartphone"
-msgstr ""
+# auto-translated: please review
+msgid "Connect the other end of the black/blue or green cable to your computer or smartphone"
+msgstr "Conecta el otro extremo del cable negro/azul o verde a tu ordenador o smartphone"
 
+# auto-translated: please review
 msgid "Connect the orange cable to its corresponding port on the Muscle SpikerBox"
-msgstr ""
+msgstr "Conecta el cable naranja al puerto correspondiente del Muscle SpikerBox."
 
-msgid ""
-"Place the surface electrodes over the muscle of interest approximately ? "
-"cm apart and oriented parallel to the muscle fibers"
-msgstr ""
+# auto-translated: please review
+msgid "Place the surface electrodes over the muscle of interest approximately ? cm apart and oriented parallel to the muscle fibers"
+msgstr "Coloca los electrodos de superficie sobre el músculo de interés, separados entre sí aproximadamente ? cm y orientados en paralelo a las fibras musculares."
 
-msgid ""
-"Connect each of the red aligator clips on the end of the orange cable to "
-"one of the surface electrodes; make sure the metal clips do not touch and"
-" try to avoid entangling the cables"
-msgstr ""
+# auto-translated: please review
+msgid "Connect each of the red aligator clips on the end of the orange cable to one of the surface electrodes; make sure the metal clips do not touch and try to avoid entangling the cables"
+msgstr "Conecta cada una de las pinzas cocodrilo rojas situadas en el extremo del cable naranja a uno de los electrodos de superficie; asegúrate de que las pinzas metálicas no se toquen e intenta evitar que los cables se enreden."
 
-msgid ""
-"Hold the black aligator clip (reference) in your hand, or connect it to "
-"another surface electrode on the back of your hand or some other area "
-"away from the recording site"
-msgstr ""
+# auto-translated: please review
+msgid "Hold the black aligator clip (reference) in your hand, or connect it to another surface electrode on the back of your hand or some other area away from the recording site"
+msgstr "Sujeta con la mano la pinza cocodrilo negra (referencia) o conéctala a otro electrodo de superficie situado en el dorso de la mano o en cualquier otra zona alejada del lugar de registro."
 
-msgid ""
-"To improve the EMG signal, the area where the electrodes will be placed "
-"can be cleaned with alcohol prior to placement; wait until the area is "
-"dry to place the electrodes"
-msgstr ""
+# auto-translated: please review
+msgid "To improve the EMG signal, the area where the electrodes will be placed can be cleaned with alcohol prior to placement; wait until the area is dry to place the electrodes"
+msgstr "Para mejorar la señal EMG, se puede limpiar con alcohol la zona donde se colocarán los electrodos antes de su colocación; espera a que la zona esté seca para colocar los electrodos."
 
-msgid ""
-"Electrode gel can be placed to improve conduction but is often not "
-"necessary"
-msgstr ""
+# auto-translated: please review
+msgid "Electrode gel can be placed to improve conduction but is often not necessary"
+msgstr "Se puede aplicar gel para electrodos con el fin de mejorar la conducción, aunque a menudo no es necesario."
 
-msgid ""
-"To avoid noise artifacts, ensure that no clothing is touching the "
-"electrodes or brushing against the cables during recording"
-msgstr ""
+# auto-translated: please review
+msgid "To avoid noise artifacts, ensure that no clothing is touching the electrodes or brushing against the cables during recording"
+msgstr "Para evitar artefactos de ruido, asegúrate de que ninguna prenda de ropa toque los electrodos ni roce los cables durante el registro."
 
-msgid ""
-"Left: EMG setup with electrodes connected to Muscle SpikerBox. "
-"(Connection to computer or smartphone not shown.) Image credit: Backyard "
-"Brains, CC BY SA. Right: Surface electrodes placed to record from the "
-"rectus abdominus muscle during forced expiration. Image credit: ?, CC BY"
-msgstr ""
+# auto-translated: please review
+msgid "Left: EMG setup with electrodes connected to Muscle SpikerBox. (Connection to computer or smartphone not shown.) Image credit: Backyard Brains, CC BY SA. Right: Surface electrodes placed to record from the rectus abdominus muscle during forced expiration. Image credit: ?, CC BY"
+msgstr "Izquierda: Configuración del EMG con electrodos conectados al Muscle SpikerBox. (No se muestra la conexión al ordenador o al smartphone.) Crédito de la imagen: Backyard Brains, CC BY SA. Derecha: Electrodos de superficie colocados para registrar la actividad del músculo recto abdominal durante una espiración forzada. Crédito de la imagen: ?, CC BY"
 
+# auto-translated: please review
 msgid "Test EMG recordings"
-msgstr ""
+msgstr "Registros de EMG de prueba"
 
-msgid ""
-"Turn on the Muscle SpikerBox by rotating the black wheel switch on the "
-"side, a green light should turn on; note that electrodes should be "
-"connected before turning on the device and disconnected only after the "
-"device is turned off to avoid a nasty noise!"
-msgstr ""
+# auto-translated: please review
+msgid "Turn on the Muscle SpikerBox by rotating the black wheel switch on the side, a green light should turn on; note that electrodes should be connected before turning on the device and disconnected only after the device is turned off to avoid a nasty noise!"
+msgstr "Enciende el Muscle SpikerBox girando el interruptor giratorio negro situado en el lateral; debería encenderse una luz verde. ¡Ten en cuenta que los electrodos deben conectarse antes de encender el dispositivo y desconectarse solo después de apagarlo para evitar un ruido molesto!"
 
-msgid ""
-"Open the Backyard Brains recording software and explore the controls and "
-"settings (for more info on software use, see \\[9\\])"
-msgstr ""
+# auto-translated: please review
+msgid "Open the Backyard Brains recording software and explore the controls and settings (for more info on software use, see \\[9\\])"
+msgstr "Abre el programa de grabación Backyard Brains y explora los controles y ajustes (para obtener más información sobre el uso del programa, consulta \\[9\\])"
 
-msgid ""
-"Snap your fingers near the recording device; if you see a corresponding "
-"artifact on the screen, this means you are recording only audio; to begin"
-" recording muscle activity, adjust the settings by pressing the ‘Config’ "
-"button (Fig. 11) (see \\[9\\] for more details)"
-msgstr ""
+# auto-translated: please review
+msgid "Snap your fingers near the recording device; if you see a corresponding artifact on the screen, this means you are recording only audio; to begin recording muscle activity, adjust the settings by pressing the ‘Config’ button (Fig. 11) (see \\[9\\] for more details)"
+msgstr "Chasquea los dedos cerca del dispositivo de grabación; si ves un artefacto correspondiente en la pantalla, significa que solo estás grabando audio; para empezar a grabar la actividad muscular, ajusta la configuración pulsando el botón «Config» (Fig. 11) (consulta \\[9\\] para obtener más detalles)."
 
+# auto-translated: please review
 msgid "Ask the subject to briefly contract and relax the muscle of interest"
-msgstr ""
+msgstr "Pide al sujeto que contraiga y relaje brevemente el músculo en cuestión."
 
-msgid ""
-"Verify that electric potentials are observed during the contraction; "
-"check your signal to noise ratio; if the signal is too small, you can "
-"adjust the gain by turning the wheel switch to the right"
-msgstr ""
+# auto-translated: please review
+msgid "Verify that electric potentials are observed during the contraction; check your signal to noise ratio; if the signal is too small, you can adjust the gain by turning the wheel switch to the right"
+msgstr "Comprueba que se observen potenciales eléctricos durante la contracción; comprueba la relación señal-ruido; si la señal es demasiado débil, puedes ajustar la ganancia girando el interruptor giratorio hacia la derecha."
 
-msgid ""
-"Try saving a recording to your computer or smartphone (format will be "
-".wav)"
-msgstr ""
+# auto-translated: please review
+msgid "Try saving a recording to your computer or smartphone (format will be .wav)"
+msgstr "Prueba a guardar una grabación en tu ordenador o smartphone (el formato será .wav)"
 
+# auto-translated: please review
 msgid "Recording software interface. Image credit: Backyard Brains, CC BY-SA"
-msgstr ""
+msgstr "Interfaz del software de grabación. Crédito de la imagen: Backyard Brains, CC BY-SA"
 
+# auto-translated: please review
 msgid "Collect your data"
-msgstr ""
+msgstr "Recopila tus datos"
 
-msgid ""
-"Make sure EMG is ready to record, and the subject has the spirometer in "
-"hand"
-msgstr ""
+# auto-translated: please review
+msgid "Make sure EMG is ready to record, and the subject has the spirometer in hand"
+msgstr "Asegúrate de que el EMG esté listo para grabar y de que el paciente tenga el espirómetro en la mano."
 
-msgid ""
-"Place the blue clip over the nose of the subject; if they find it "
-"uncomfortable, simply ask them"
-msgstr ""
+# auto-translated: please review
+msgid "Place the blue clip over the nose of the subject; if they find it uncomfortable, simply ask them"
+msgstr "Coloca el clip azul sobre la nariz del sujeto; si le resulta incómodo, simplemente pregúntale"
 
+# auto-translated: please review
 msgid "to hold their nose during the exercise"
-msgstr ""
+msgstr "taparse la nariz durante el ejercicio"
 
-msgid ""
-"Instruct the subject that when the recording begins, they will perform "
-"the following sequence:"
-msgstr ""
+# auto-translated: please review
+msgid "Instruct the subject that when the recording begins, they will perform the following sequence:"
+msgstr "Explica al participante que, cuando comience la grabación, deberá realizar la siguiente secuencia:"
 
+# auto-translated: please review
 msgid "two normal breaths"
-msgstr ""
+msgstr "dos respiraciones normales"
 
+# auto-translated: please review
 msgid "normal inhalation followed by a maximal forced exhalation"
-msgstr ""
+msgstr "inhalación normal seguida de una exhalación forzada máxima"
 
+# auto-translated: please review
 msgid "maximal forced inhalation followed by normal exhalation"
-msgstr ""
+msgstr "inhalación forzada máxima seguida de una exhalación normal"
 
+# auto-translated: please review
 msgid "maximal forced inhalation followed by maximal forced exhalation"
-msgstr ""
+msgstr "inhalación forzada máxima seguida de una exhalación forzada máxima"
 
-msgid ""
-"You can put an image like that seen in Fig. 8 in front of the subject and"
-" instruct them verbally to help them remember the sequence"
-msgstr ""
+# auto-translated: please review
+msgid "You can put an image like that seen in Fig. 8 in front of the subject and instruct them verbally to help them remember the sequence"
+msgstr "Puedes colocar una imagen como la que se ve en la fig. 8 delante del sujeto e indicarle verbalmente cómo hacerlo para ayudarle a recordar la secuencia."
 
-msgid ""
-"Since you are recording on two different devices, you must do your best "
-"to manually synchronize"
-msgstr ""
+# auto-translated: please review
+msgid "Since you are recording on two different devices, you must do your best to manually synchronize"
+msgstr "Dado que estás grabando en dos dispositivos diferentes, debes hacer todo lo posible por sincronizarlos manualmente"
 
-msgid ""
-"the recordings; have one person in charge of pressing record on the EMG "
-"and another in charge of the spirometer recording"
-msgstr ""
+# auto-translated: please review
+msgid "the recordings; have one person in charge of pressing record on the EMG and another in charge of the spirometer recording"
+msgstr "las grabaciones; que una persona se encargue de pulsar el botón de grabación del EMG y otra de la grabación del espirómetro"
 
-msgid ""
-"Count to 3 and have the two people press ‘record’ on the different "
-"devices at the same time"
-msgstr ""
+# auto-translated: please review
+msgid "Count to 3 and have the two people press ‘record’ on the different devices at the same time"
+msgstr "Cuenta hasta 3 y haz que las dos personas pulsen «grabar» en los distintos dispositivos al mismo tiempo."
 
-msgid ""
-"At the end of the sequence, count to 3 again and have the two people end "
-"the recordings at the same time"
-msgstr ""
+# auto-translated: please review
+msgid "At the end of the sequence, count to 3 again and have the two people end the recordings at the same time"
+msgstr "Al final de la secuencia, vuelve a contar hasta 3 y haz que las dos personas detengan la grabación al mismo tiempo."
 
-msgid ""
-"Save the data to your computer or smartphone; if working on the "
-"LabQuest2, you can save the data to a USB memory stick"
-msgstr ""
+# auto-translated: please review
+msgid "Save the data to your computer or smartphone; if working on the LabQuest2, you can save the data to a USB memory stick"
+msgstr "Guarda los datos en tu ordenador o smartphone; si estás trabajando con el LabQuest2, puedes guardar los datos en una memoria USB."
 
-msgid ""
-"EMGs should be saved and exported in .wav and spirograms in .txt formats "
-"for analysis"
-msgstr ""
+# auto-translated: please review
+msgid "EMGs should be saved and exported in .wav and spirograms in .txt formats for analysis"
+msgstr "Los EMG deben guardarse y exportarse en formato .wav, y los espirogramas en formato .txt, para su análisis."
 
-msgid ""
-"If gathering data from additional subjects, clean out the spirometer with"
-" alcohol wipes and replace the disposable mouthpiece with a new one "
-"before proceeding"
-msgstr ""
+# auto-translated: please review
+msgid "If gathering data from additional subjects, clean out the spirometer with alcohol wipes and replace the disposable mouthpiece with a new one before proceeding"
+msgstr "Si se van a recopilar datos de más sujetos, limpia el espirómetro con toallitas con alcohol y sustituye la boquilla desechable por una nueva antes de continuar."
 
+# auto-translated: please review
 msgid "References"
-msgstr ""
-
+msgstr "Referencias"
