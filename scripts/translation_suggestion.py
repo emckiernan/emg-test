@@ -139,7 +139,11 @@ def accept(issue, actor):
         comment(n, "⚠️ No se pudo guardar el cambio (conflicto con otro cambio). Vuelve a comentar `/aceptar`.")
         sys.exit(1)
     gh("workflow", "run", "deploy-production.yml", "--ref", os.environ["BRANCH"])
-    comment(n, f"Aceptada por @{actor}. El sitio se está reconstruyendo; el cambio estará visible en unos minutos.")
+    run_url = f"https://github.com/{os.environ['GH_REPO']}/actions/workflows/deploy-production.yml"
+    comment(n, f"Aceptada por @{actor}. El sitio se está reconstruyendo; el cambio estará visible en unos minutos.\n\n"
+               f"Si en 15 minutos no aparece, la publicación pudo fallar por un problema temporal de GitHub. "
+               f"Abre {run_url}, pulsa **Run workflow** y luego el botón verde **Run workflow**. "
+               f"(No uses \"Re-run failed jobs\" en la ejecución fallida: no funciona en este caso.)")
     gh("issue", "close", str(n), "--reason", "completed")
 
 
