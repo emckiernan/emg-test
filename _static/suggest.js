@@ -11,7 +11,7 @@
   var MAX_URL = 7500; // GitHub refuses much longer "new issue" links
   // Google Form for people without a GitHub account (scripts/google-form-relay.gs logs this
   // value when its setup() runs). Leave empty to hide the option.
-  var FORM_PREFILL = "";
+  var FORM_PREFILL = "https://docs.google.com/forms/d/e/1FAIpQLSdqy07K3QHIlHtdK7wFcKDyLieO4e3X3ypaLepzZ6jtOFgwQg/viewform?usp=pp_url&entry.1520499827=__PAGE__&entry.379010954=__ORIGINAL__&entry.1957415203=__FIXED__&entry.1213437414=__COMMENT__";  // TEST form (Juli's Google account, sends to thessaly/emg-test): replace with the real form before merging
 
   var entries = null;
   fetch(new URL("_translations/" + page + ".json", location.href))
