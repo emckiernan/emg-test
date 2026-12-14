@@ -36,9 +36,9 @@ msgstr "El objetivo de esta práctica de análisis de datos es aprender a filtra
 msgid "Setting up the notebook"
 msgstr "Configuración del portátil"
 
-# auto-translated: please review
+# reviewed
 msgid "We begin by setting up the Jupyter notebook and importing the Python modules for plotting figures. We include commands to view plots in the notebook, and to create figures with good resolution and large labels."
-msgstr "Empezamos configurando el cuaderno de Jupyter e importando los módulos de Python necesarios para trazar gráficos. Incluimos comandos para visualizar los gráficos en el cuaderno y para crear figuras con buena resolución y etiquetas grandes."
+msgstr "Empezamos configurando el cuaderno de Jupyter e importando los módulos de Python necesarios para trazar gráficos. Incluimos comandos para visualizar los gráficos en el cuaderno y para crear figuras con buena resolución y etiquetas legibles."
 
 #, python-brace-format, python-format
 msgid ""
