@@ -90,7 +90,7 @@ myst_enable_extensions = [
 
 # -- Notebook execution ------------------------------------------------------
 
-nb_execution_mode = 'force'
+nb_execution_mode = 'off'  # show the outputs saved in the notebooks; the data files are not in this repository
 nb_execution_timeout = 30
 
 # -- BibTeX configuration ----------------------------------------------------
