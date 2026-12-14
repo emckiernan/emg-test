@@ -14,148 +14,180 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.19.0\n"
 
+# auto-translated: please review
 msgid "An interactive open-source course in muscle physiology and electromyography for undergraduates"
-msgstr ""
+msgstr "Un curso interactivo de código abierto sobre fisiología muscular y electromiografía para estudiantes universitarios"
 
+# auto-translated: please review
 msgid "**Authors:** Erin McKiernan     **Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)    **Date:** February 16, 2025"
-msgstr ""
+msgstr "**Autores:** Erin McKiernan     **Afiliación:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)    **Fecha:** 16 de febrero de 2025"
 
+# auto-translated: please review
 msgid "Introduction"
-msgstr ""
+msgstr "Introducción"
 
+# auto-translated: please review
 msgid "An important part of undergraduate education in physiology is understanding the musculoskeletal system. This e-book and course is designed to teach students about muscle structure and function in an interactive way that combines theory and practice. Classes with information about muscle anatomy, mechanisms of contraction, and generation of electrical activity in muscle cells are accompanied by experimental practicals that introduce students to the technique of electromyogram (EMG) recording. Through these activities, students learn how to record the electrical activity of their muscles using EMG, and how EMG can be used to investigate aspects of muscle activation, biomechanics, force generation, motor unit recruitment, and muscle fatigue. In addition, computational practicals teach students how to analyze EMG recordings to quantify different elements of muscle activity, introducing and reinforcing important data science skills."
-msgstr ""
+msgstr "Una parte importante de la formación de grado en fisiología consiste en comprender el sistema musculoesquelético. Este libro electrónico y este curso están diseñados para enseñar a los estudiantes la estructura y la función de los músculos de una forma interactiva que combina teoría y práctica. Las clases, que incluyen información sobre la anatomía muscular, los mecanismos de contracción y la generación de actividad eléctrica en las células musculares, van acompañadas de prácticas experimentales que introducen a los estudiantes en la técnica de registro del electromiograma (EMG). A través de estas actividades, los estudiantes aprenden a registrar la actividad eléctrica de sus músculos mediante el EMG, y cómo este puede utilizarse para investigar aspectos relacionados con la activación muscular, la biomecánica, la generación de fuerza, el reclutamiento de unidades motoras y la fatiga muscular. Además, las prácticas computacionales enseñan a los estudiantes a analizar los registros de EMG para cuantificar diferentes elementos de la actividad muscular, introduciendo y reforzando importantes habilidades en ciencia de datos."
 
+# auto-translated: please review
 msgid "The chapters in this e-book each cover a different experimental or computational practical, complete with complementary theoretical lesson plans (including supplementary slide decks), experimental protocols, analysis code written in Python, and sample data sets for exploration. All materials are publicly available and openly licensed for reuse, both herein and at the following links:"
-msgstr ""
+msgstr "Cada uno de los capítulos de este libro electrónico aborda una práctica experimental o computacional diferente, y se completa con planes de clase teóricos complementarios (que incluyen presentaciones de diapositivas complementarias), protocolos experimentales, código de análisis escrito en Python y conjuntos de datos de ejemplo para su exploración. Todos los materiales están a disposición del público y cuentan con una licencia abierta que permite su reutilización, tanto en este libro como en los siguientes enlaces:"
 
+# auto-translated: please review
 msgid "**GitHub repository**: <https://github.com/emckiernan/electrophys>"
-msgstr ""
+msgstr "**Repositorio de GitHub**: <https://github.com/emckiernan/electrophys>"
 
+# auto-translated: please review
 #, python-brace-format
 msgid "**Repo archive via Zenodo**: {cite}`McKiernan_Zenodo_2021`"
-msgstr ""
+msgstr "**Archivo del repositorio en Zenodo**: {cite}`McKiernan_Zenodo_2021`"
 
+# auto-translated: please review
 #, python-brace-format
 msgid "**Prior published work**: {cite}`McKiernan_Medina_2021`"
-msgstr ""
+msgstr "**Trabajos publicados anteriormente**: {cite}`McKiernan_Medina_2021`"
 
+# auto-translated: please review
 #, python-brace-format
 msgid "**Related work**: {cite}`McKiernan_Arancio_2025`"
-msgstr ""
+msgstr "**Trabajos relacionados**: {cite}`McKiernan_Arancio_2025`"
 
+# auto-translated: please review
 msgid "How to use this e-book"
-msgstr ""
+msgstr "Cómo utilizar este libro electrónico"
 
 # auto-translated: please review
 msgid "This e-book and its contents are designed to be modular in nature such that they can be reused and remixed in a variety of ways. The full suite of materials can be used sequentially to run a complete stand-alone course in muscle physiology and EMG. However, educators could instead use only some of the materials to supplement other course activities, depending on their needs. For example, an educator teaching a physiology course could run just the ‘EMG Basics’ practical (Ch. 1) to reinforce concepts seen in their class regarding electrical activity in muscle. Or, an educator teaching a data science course could use our sample EMG recordings and the ‘EMG Analysis’ practical (Ch. 3) to have their students apply analysis techniques to physiologically relevant data sets. Open licensing of all the materials also means that the materials can be modified as educators see fit. The lesson plans were originally designed with a Biomedical Physics curriculum in mind, but can be adapted to have more of a biological or physiological focus, depending on the intended audience."
-msgstr ""
+msgstr "Este libro electrónico y sus contenidos están diseñados con un carácter modular, de modo que puedan reutilizarse y combinarse de diversas formas. El conjunto completo de materiales puede utilizarse de forma secuencial para impartir un curso completo e independiente sobre fisiología muscular y EMG. No obstante, los docentes también podrían utilizar solo algunos de los materiales para complementar otras actividades del curso, en función de sus necesidades. Por ejemplo, un docente que imparta un curso de fisiología podría impartir únicamente la sesión práctica «Conceptos básicos del EMG» (cap. 1) para reforzar los conceptos tratados en clase sobre la actividad eléctrica muscular. O bien, un docente que imparta un curso de ciencia de datos podría utilizar nuestras grabaciones de EMG de muestra y la actividad práctica «Análisis de EMG» (cap. 3) para que sus alumnos apliquen técnicas de análisis a conjuntos de datos relevantes desde el punto de vista fisiológico. La licencia abierta de todos los materiales también significa que estos pueden modificarse según lo consideren oportuno los docentes. Los planes de clase se diseñaron originalmente pensando en un plan de estudios de Física Biomédica, pero pueden adaptarse para que tengan un enfoque más biológico o fisiológico, en función del público al que vayan dirigidos."
 
+# auto-translated: please review
 msgid "The contents of this book (and sequence of activities if a full course), are as follows:"
-msgstr ""
+msgstr "El contenido de este libro (y la secuencia de actividades, en el caso de un curso completo) es el siguiente:"
 
+# auto-translated: please review
 msgid "[Ch. 1: Muscle physiology and EMG basics](chapter-1.md)"
-msgstr ""
+msgstr "[Cap. 1: Fisiología muscular y conceptos básicos del EMG](chapter-1.md)"
 
+# auto-translated: please review
 msgid "[Ch. 2: Graphing and visually exploring EMG data](chapter-2.ipynb)"
-msgstr ""
+msgstr "[Cap. 2: Representación gráfica y exploración visual de los datos de EMG](chapter-2.ipynb)"
 
 # auto-translated: please review
 msgid "[Ch. 3: Filtering, processing, and analyzing EMG data](chapter-3.md)"
-msgstr ""
+msgstr "[Cap. 3: Filtrado, procesamiento y análisis de datos EMG](chapter-3.md)"
 
 # auto-translated: please review
 msgid "[Ch. 4: Using EMG to measure muscle fatigue](chapter-4.md)"
-msgstr ""
+msgstr "[Cap. 4: Uso del EMG para medir la fatiga muscular](chapter-4.md)"
 
 # auto-translated: please review
 msgid "[Ch. 5: Quantifying muscle fatigue from EMG data](chapter-5.md)"
-msgstr ""
+msgstr "[Cap. 5: Cuantificación de la fatiga muscular a partir de datos de EMG](chapter-5.md)"
 
 # auto-translated: please review
 msgid "[Ch. 6: Dual EMG recordings of muscle pairs](chapter-6.md)"
-msgstr ""
+msgstr "[Cap. 6: Registros EMG duales de pares musculares](chapter-6.md)"
 
 # auto-translated: please review
 msgid "[Ch. 7: Forearm EMG with dynamometry](chapter-7.md)"
-msgstr ""
+msgstr "[Cap. 7: EMG del antebrazo con dinamometría](chapter-7.md)"
 
 # auto-translated: please review
 msgid "[Ch. 8: Analyzing forearm EMG and dynamometry](chapter-8.ipynb)"
-msgstr ""
+msgstr "[Cap. 8: Análisis del EMG y la dinamometría del antebrazo](chapter-8.ipynb)"
 
 # auto-translated: please review
 msgid "[Ch. 9: Recording respiration with EMG and spirometry](chapter-9.md)"
-msgstr ""
+msgstr "[Cap. 9: Registro de la respiración mediante EMG y espirometría](chapter-9.md)"
 
 # auto-translated: please review
 msgid "[Ch. 10: Instrumentation of a simple myoelectric prosthetic](chapter-10.md)"
-msgstr ""
+msgstr "[Cap. 10: Instrumentación de una prótesis mioeléctrica sencilla](chapter-10.md)"
 
+# auto-translated: please review
 msgid "Educational specifications"
-msgstr ""
+msgstr "Requisitos educativos"
 
+# auto-translated: please review
 msgid "**Level of study**: Undergraduate"
-msgstr ""
+msgstr "**Nivel de estudios**: Grado"
 
+# auto-translated: please review
 msgid "**Degree programs**: Biology, Biomedical Engineering or Physics, Medicine, Physiology, other applied or interdisciplinary programs (e.g. Applied Mathematics)"
-msgstr ""
+msgstr "**Grados**: Biología, Ingeniería Biomédica o Física, Medicina, Fisiología y otros programas aplicados o interdisciplinares (por ejemplo, Matemáticas Aplicadas)"
 
+# auto-translated: please review
 msgid "**Semester or year**: 4th semester, i.e. 2nd-year undergraduate"
-msgstr ""
+msgstr "**Semestre o curso**: 4.º semestre, es decir, 2.º curso de grado"
 
+# auto-translated: please review
 msgid "**Courses**: Human Physiology, or other related courses"
-msgstr ""
+msgstr "**Asignaturas**: Fisiología humana u otras asignaturas relacionadas"
 
+# auto-translated: please review
 msgid "**Recommended prerequisites**: Molecular & Cellular Biology"
-msgstr ""
+msgstr "**Requisitos previos recomendados**: Biología molecular y celular"
 
+# auto-translated: please review
 msgid "Licensing"
-msgstr ""
+msgstr "Licencias"
 
+# auto-translated: please review
 msgid "This e-book is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) license](https://creativecommons.org/licenses/by/4.0/deed.en). The following is a human-readable summary of the license."
-msgstr ""
+msgstr "Este libro electrónico está sujeto a la licencia [Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.en). A continuación se incluye un resumen de la licencia en un lenguaje comprensible para los usuarios."
 
+# auto-translated: please review
 msgid "You are free to:   **Share** — copy and redistribute the material in any medium or format   **Adapt** — remix, transform, and build upon the material for any purpose, even commercially."
-msgstr ""
+msgstr "Tienes libertad para:   **Compartir**: copiar y redistribuir el material en cualquier medio o formato.   **Adaptar**: remezclar, transformar y crear obras derivadas del material para cualquier fin, incluso con fines comerciales."
 
+# auto-translated: please review
 msgid "Under the following terms:   **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use."
-msgstr ""
+msgstr "Bajo las siguientes condiciones:   **Atribución** — Debes citar adecuadamente la fuente, incluir un enlace a la licencia e indicar si se han realizado modificaciones. Puedes hacerlo de cualquier forma razonable, pero no de manera que sugiera que el licenciante te respalda a ti o a tu uso."
 
 # auto-translated: please review
 msgid "**Please cite**:   McKiernan, E.C. & Project abreLA. \\[Insert chapter name.\\] In “*An interactive open-source course in muscle physiology and electromyography for undergraduates”*. \\[Insert DOI\\]. Retrieved \\[Insert date\\]."
-msgstr ""
+msgstr "**Por favor, cita**:   McKiernan, E.C. y Project abreLA. \\[Inserta el nombre del capítulo.\\] En «*Un curso interactivo de código abierto sobre fisiología muscular y electromiografía para estudiantes universitarios*». \\[Inserta el DOI\\]. Consultado el \\[Inserta la fecha\\]."
 
+# auto-translated: please review
 msgid "Any *code* shared as part of this project is licensed under [The MIT License](https://opensource.org/license/mit)."
-msgstr ""
+msgstr "Cualquier *código* compartido como parte de este proyecto está sujeto a la licencia [Licencia MIT](https://opensource.org/license/mit)]."
 
 # auto-translated: please review
 msgid "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:"
-msgstr ""
+msgstr "Por la presente se concede, de forma gratuita, a cualquier persona que obtenga una copia de este software y de los archivos de documentación asociados (en adelante, el «Software»), la autorización para disponer del Software sin restricciones, incluyendo, entre otros, los derechos a utilizar, copiar, modificar, fusionar, publicar, distribuir, sublicenciar y/o vender copias del Software, así como a permitir que las personas a las que se les facilite el Software hagan lo mismo, con sujeción a las siguientes condiciones:"
 
+# auto-translated: please review
 msgid "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software."
-msgstr ""
+msgstr "El aviso de derechos de autor anterior y el presente aviso de autorización deberán incluirse en todas las copias o partes sustanciales del software."
 
+# auto-translated: please review
 msgid "Any *data* (e.g., EMG recordings) shared as part of this project are licensed under the [Creative Commons CC0 1.0 Universal license](https://creativecommons.org/publicdomain/zero/1.0/deed.en). The following is a human-readable summary of the license."
-msgstr ""
+msgstr "Cualquier *dato* (por ejemplo, registros de EMG) que se comparta como parte de este proyecto está sujeto a la licencia [Creative Commons CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/deed.en). A continuación se ofrece un resumen de la licencia en lenguaje sencillo."
 
+# auto-translated: please review
 msgid "*No Copyright*:"
-msgstr ""
+msgstr "*Sin derechos de autor*:"
 
+# auto-translated: please review
 msgid "The person who associated a work with this deed has dedicated the work to the public domain by waiving all of his or her rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission."
-msgstr ""
+msgstr "La persona que ha vinculado una obra a este documento la ha cedido al dominio público, renunciando a todos sus derechos sobre la misma en todo el mundo en virtud de la legislación sobre derechos de autor, incluidos todos los derechos afines y conexos, en la medida en que lo permita la ley. Puedes copiar, modificar, distribuir y ejecutar la obra, incluso con fines comerciales, sin necesidad de pedir permiso."
 
+# auto-translated: please review
 msgid "Funding"
-msgstr ""
+msgstr "Financiación"
 
+# auto-translated: please review
 msgid "This work is a product of Project abreLA, Advancing Biomedical Research & Education in Latin America, organized by the [Open Research Community Accelerator (ORCA)](https://www.orcaopen.org/). This project has been made possible in part by grant 2024-347841 from the Chan Zuckerberg Initiative DAF, an advised fund of the Silicon Valley Community Foundation, awarded to ORCA. Earlier foundational work was supported by UNAM-DGAPA-PAPIME PE213817 and PE213219 awarded to ECM."
-msgstr ""
+msgstr "Este trabajo es fruto del proyecto «abreLA» (Advancing Biomedical Research & Education in Latin America), organizado por la [Open Research Community Accelerator (ORCA)](https://www.orcaopen.org/). Este proyecto ha sido posible, en parte, gracias a la subvención n.º 2024-347841 de la Iniciativa Chan Zuckerberg DAF, un fondo asesorado de la Fundación Comunitaria de Silicon Valley, concedida a ORCA. Los trabajos preliminares contaron con el apoyo de las subvenciones PE213817 y PE213219 de la UNAM-DGAPA-PAPIME, concedidas a ECM."
 
+# auto-translated: please review
 msgid "AbreLA and ORCA logos"
-msgstr ""
+msgstr "Logotipos de AbreLA y ORCA"
 
+# auto-translated: please review
 msgid "References"
-msgstr ""
+msgstr "Referencias"
 
 #~ msgid "[Ch. 7: Forearm EMG with dynamometry](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/ezirbKT2x8fYE4rCdOgB)"
 #~ msgstr "[Cap. 7: EMG del antebrazo con dinamometría](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/ezirbKT2x8fYE4rCdOgB)"
