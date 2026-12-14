@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Project name not set\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 10:11+0000\n"
+"POT-Creation-Date: 2026-12-14 14:19+0000\n"
 "PO-Revision-Date: 2025-07-28 12:00+0100\n"
 "Last-Translator: Claude Assistant <claude@anthropic.com>\n"
 "Language-Team: es <LL@li.org>\n"
@@ -19,8 +19,8 @@ msgid "An interactive open-source course in muscle physiology and electromyograp
 msgstr "Un curso interactivo de código abierto sobre fisiología muscular y electromiografía para estudiantes universitarios"
 
 # auto-translated: please review
-msgid "**Authors:** Erin McKiernan     **Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)    **Date:** February 16, 2025"
-msgstr "**Autores:** Erin McKiernan     **Afiliación:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)    **Fecha:** 16 de febrero de 2025"
+msgid "**Authors:** Erin McKiernan     **Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)    **Bilingual web edition:** Julieta Arancio (ORCA)    **Date:** February 16, 2025"
+msgstr "**Autores:** Erin McKiernan     **Afiliación:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)    **Edición web bilingüe:** Julieta Arancio (ORCA)    **Fecha:** 16 de febrero de 2025"
 
 # auto-translated: please review
 msgid "Introduction"
@@ -132,6 +132,10 @@ msgstr "**Requisitos previos recomendados**: Biología molecular y celular"
 # auto-translated: please review
 msgid "Licensing"
 msgstr "Licencias"
+
+# auto-translated: please review
+msgid "This bilingual web edition is built with Jupyter Book from the book's original Markdown and Jupyter notebook files. The Spanish version is machine-translated (DeepL) and improved through reader suggestions. Web edition by Julieta Arancio, developed with the help of Claude (Anthropic)."
+msgstr "Esta edición web bilingüe se ha creado con Jupyter Book a partir de los archivos originales en Markdown y Jupyter Notebook del libro. La versión en español se ha traducido automáticamente (DeepL) y se ha mejorado gracias a las sugerencias de los lectores. Edición web a cargo de Julieta Arancio, desarrollada con la ayuda de Claude (Anthropic)."
 
 # auto-translated: please review
 msgid "This e-book is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) license](https://creativecommons.org/licenses/by/4.0/deed.en). The following is a human-readable summary of the license."
