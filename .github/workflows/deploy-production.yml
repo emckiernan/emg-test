@@ -142,7 +142,7 @@ jobs:
           <head>
             <meta charset="utf-8">
             <title>EMG - Multilingual Documentation</title>
-            <meta http-equiv="refresh" content="0; url=./en/">
+            <noscript><meta http-equiv="refresh" content="0; url=./en/"></noscript>
             <link rel="canonical" href="./en/">
           </head>
           <body>
@@ -153,7 +153,10 @@ jobs:
               <li><a href="./es/">Español</a></li>
             </ul>
             <script>
-              window.location.href = './en/';
+              // Spanish for visitors whose browser prefers Spanish, English for everyone else
+              var langs = navigator.languages || [navigator.language || ''];
+              var es = langs.length && String(langs[0]).toLowerCase().indexOf('es') === 0;
+              window.location.replace(es ? './es/' : './en/');
             </script>
           </body>
           </html>
