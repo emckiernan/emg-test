@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Open-source course in muscle physiology & EMG\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 10:30+0000\n"
+"POT-Creation-Date: 2026-12-14 14:03+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: es <LL@li.org>\n"
@@ -19,6 +19,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
 "Generated-By: Babel 2.19.0\n"
+
+# auto-translated: please review
+msgid "<mark>Analysis practical</mark>"
+msgstr "<mark>Análisis práctico</mark>"
 
 # auto-translated: please review
 msgid "Ch. 5: Quantifying muscle fatigue from EMG data"

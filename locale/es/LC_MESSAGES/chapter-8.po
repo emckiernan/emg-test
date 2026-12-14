@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Open-source course in muscle physiology & EMG\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 10:30+0000\n"
+"POT-Creation-Date: 2026-12-14 14:03+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: es <LL@li.org>\n"
@@ -20,22 +20,9 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
 "Generated-By: Babel 2.19.0\n"
 
-msgid "title: 'Ch. 8: Analyzing forearm EMG and dynamometry' description: '' short_title: '' tags: [] github: https://github.com/Javi-ciencias/Servicio_social authors:"
-msgstr ""
-
-msgid "userId: AveFLGkEOqajeha9zsJhQ8i6yrb2 nameParsed:   literal: Erin McKiernan   given: Erin   family: McKiernan name: Erin McKiernan orcid: 0000-0002-9430-5221 corresponding: false roles: [] affiliations:"
-msgstr ""
-
 # auto-translated: please review
-msgid "Universidad Nacional Autónoma de México (UNAM)"
-msgstr "Universidad Nacional Autónoma de México (UNAM)"
-
-# auto-translated: please review
-msgid "Open Research Community Accelerator (ORCA) id: contributors-generated-uid-0"
-msgstr "Acelerador de la Comunidad de Investigación Abierta (ORCA), id: contributors-generated-uid-0"
-
-msgid "nameParsed:   literal: Javier Serrano Molina   given: Javier Serrano   family: Molina name: Javier Serrano Molina corresponding: false roles: [] affiliations: [] id: contributors-generated-uid-1 date: '2025-07-16' subject: Analysis practical oxa: oxa:EPpXta8zJdzN048lz8AR/4HDSwlVRwXzMWgmIsfLO keywords: []"
-msgstr ""
+msgid "<mark>Analysis practical</mark>"
+msgstr "<mark>Análisis práctico</mark>"
 
 # auto-translated: please review
 msgid "Ch. 8: Analyzing forearm EMG and dynamometry"
@@ -1372,3 +1359,20 @@ msgid ""
 "plt.ylabel(\"Force max (N)\")\n"
 "plt.show;"
 msgstr ""
+
+#~ msgid "title: 'Ch. 8: Analyzing forearm EMG and dynamometry' description: '' short_title: '' tags: [] github: https://github.com/Javi-ciencias/Servicio_social authors:"
+#~ msgstr ""
+
+#~ msgid "userId: AveFLGkEOqajeha9zsJhQ8i6yrb2 nameParsed:   literal: Erin McKiernan   given: Erin   family: McKiernan name: Erin McKiernan orcid: 0000-0002-9430-5221 corresponding: false roles: [] affiliations:"
+#~ msgstr ""
+
+# auto-translated: please review
+#~ msgid "Universidad Nacional Autónoma de México (UNAM)"
+#~ msgstr "Universidad Nacional Autónoma de México (UNAM)"
+
+# auto-translated: please review
+#~ msgid "Open Research Community Accelerator (ORCA) id: contributors-generated-uid-0"
+#~ msgstr "Acelerador de la Comunidad de Investigación Abierta (ORCA), id: contributors-generated-uid-0"
+
+#~ msgid "nameParsed:   literal: Javier Serrano Molina   given: Javier Serrano   family: Molina name: Javier Serrano Molina corresponding: false roles: [] affiliations: [] id: contributors-generated-uid-1 date: '2025-07-16' subject: Analysis practical oxa: oxa:EPpXta8zJdzN048lz8AR/4HDSwlVRwXzMWgmIsfLO keywords: []"
+#~ msgstr ""
