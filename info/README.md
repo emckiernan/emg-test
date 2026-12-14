@@ -1,0 +1,182 @@
+# How to run the EMG book
+
+*Guide for the book's owner. Last updated 14 December 2026.*
+
+## Before you start: One-time setup
+
+Do these steps once, in order, at https://github.com/emckiernan/emg-test.
+
+- [ ] Merge the pull request that adds the translation setup.
+
+All the settings are under the Settings tab at the top of the repository:
+
+- [ ] **Settings → Pages:** under "Source", choose **GitHub Actions**.
+- [ ] **Settings → General → Features:** tick **Issues**. Suggestions arrive as issues.
+
+Generate a DeepL key and add it to the repository:
+
+- [ ] Create a free DeepL account at https://www.deepl.com/en/pro#developer (choose the free API plan) and copy the key from the "API Keys & Limits" page. It ends in `:fx`.
+- [ ] **Settings → Secrets and variables → Actions → New repository secret:** name it `DEEPL_API_KEY` and paste the key.
+- [ ] Open the **Actions** tab, choose **Deploy to GitHub Pages (Production)**, then **Run workflow**. After about 5 minutes the site is online.
+- [ ] To get an email for each new suggestion: click **Watch** at the top of the repository, then **Custom** and tick **Issues**.
+
+## Access the book
+
+> The book has an English site, a Spanish site and one set of files behind both:
+>
+> - **English site:** https://emckiernan.github.io/emg-test/en/intro.html
+> - **Spanish site:** https://emckiernan.github.io/emg-test/es/intro.html
+> - **The book's files:** https://github.com/emckiernan/emg-test
+>
+> Every page has a language menu at the top that switches between **English** and **Español** on the same page. The main address, https://emckiernan.github.io/emg-test/, opens the Spanish site for readers whose browser is set to Spanish, and the English site for everyone else.
+
+This guide explains how to run the website of the EMG book, *An interactive open-source course in muscle physiology and electromyography for undergraduates*. The book is published in English and Spanish: you write it in English, the Spanish version is produced automatically by machine translation, and readers can suggest better translations that you approve with one comment.
+
+The sections follow this order: how the setup works and what to know beforehand, how to update the English text, where the files are, how to fix the Spanish with suggestions, and troubleshooting if the site does not update.
+
+- [Before you start: One-time setup](#before-you-start-one-time-setup)
+- [Access the book](#access-the-book)
+- [What the setup does](#what-the-setup-does)
+  - [Relevant information](#relevant-information)
+- [Updating the English text](#updating-the-english-text)
+  - [Where the files are](#where-the-files-are)
+- [Fixing errors in the Spanish translation](#fixing-errors-in-the-spanish-translation)
+  - [Accepting or rejecting a suggestion](#accepting-or-rejecting-a-suggestion)
+  - [Troubleshooting: The site does not show accepted changes](#troubleshooting-the-site-does-not-show-accepted-changes)
+
+## What the setup does
+
+The English files are the starting point of the book: you only write and edit English, and both sites are built from those files.
+
+Every time the English text changes, the site rebuilds itself in about 5 minutes. Any new or changed English paragraph is machine-translated into Spanish (with DeepL) and published. You do not need to run anything.
+
+Machine translations are a first draft. The way to improve them is the **Sugerir corrección** button described next.
+
+### Relevant information
+
+- **Readers need a free GitHub account** to send a suggestion. Without one, they can email you the correction and you send it through the button yourself.
+- **DeepL's free plan covers 500,000 characters a month.** Translating the whole book took about 124,000, and everyday edits use far less.
+- **Without the DeepL key, new text stays in English** on the Spanish site. The backup translator (Google) refuses requests from GitHub.
+- **Code, charts, figure labels and program output stay in English** on the Spanish site. Only the text of the chapters is translated.
+- **The machine translation is Spain Spanish**, for example "ordenador" rather than "computadora". Suggestions are the way to adjust wording for Latin American readers.
+- **The licence text on the intro page is machine-translated.** The English version is the official one.
+
+## Updating the English text
+
+Edit the English chapters by opening the chapter file on GitHub (for example `chapter-4.md`), clicking the pencil icon, making the change and clicking **Commit changes**. The English and Spanish sites rebuild by themselves.
+
+What happens to the Spanish of a paragraph you changed:
+
+| The Spanish of that paragraph was… | After your change |
+| --- | --- |
+| Machine-translated | Translated again automatically |
+| Corrected through a suggestion | Kept as it was, even if it no longer matches the new English |
+
+So after rewriting a paragraph whose Spanish someone corrected, look at it on the Spanish site and use **Sugerir corrección** if it needs updating.
+
+> **⚠️ Important**
+>
+> Only change the English files. Do not edit the files in the `locale` folder by hand; they hold the Spanish and are managed by the bot.
+
+### Where the files are
+
+Everything lives in the repository at https://github.com/emckiernan/emg-test.
+
+The files marked **✏️** are the ones you edit. These are the source markdown files in English.
+
+Don't modify the other files, as they keep the site and the translations running.
+
+```text
+emg-test/
+├── intro.md               ✏️ Home page of the book
+├── chapter-1.md           ✏️ Chapters, in English
+├── chapter-2.ipynb        ✏️ (chapters 2 and 8 are Jupyter notebooks)
+├── chapter-3.md … chapter-10.md  ✏️ The other chapters (chapter 8 is chapter-8.ipynb)
+├── images/                ✏️ Figures used in the chapters
+├── references.bib         ✏️ Bibliography (citations)
+├── _toc.yml               ✏️ Order of chapters in the menu
+│
+├── locale/es/LC_MESSAGES/    Spanish translations, one file per page (managed by the bot)
+├── chapter-3_files/          Figures generated from chapter 3's code
+├── chapter-5_files/          Figures generated from chapter 5's code
+│
+├── .github/
+│   ├── workflows/            Automatic jobs: build and publish the site, handle suggestions
+│   └── ISSUE_TEMPLATE/       The form readers fill in to suggest a correction
+├── scripts/                  Machine translation and the suggestion bot
+├── _static/                  Site style and the Sugerir corrección button
+├── _addons/, decorate.bash   The EN/ES language switcher
+├── _config.yml, conf.py      Book settings
+├── requirements.txt          Software the build installs
+├── logo.png                  Logo in the menu
+├── info/                     This guide (also online at https://emckiernan.github.io/emg-test/info/)
+└── README.md                 Notes for developers
+```
+
+To add a new chapter, create its file next to the others and add its name to `_toc.yml` in the place it should appear.
+
+## Fixing errors in the Spanish translation
+
+Anyone reading the Spanish site, including you, can suggest a better translation. Whoever suggests a correction must be signed in to GitHub.
+
+1. Open any page of the Spanish site.
+2. Click **✎ Sugerir corrección** in the bottom-right corner.
+3. Click the paragraph or heading that is wrong. A box opens with the English original and the current Spanish.
+4. Correct the Spanish in the box. Add a comment if you want to explain why.
+5. Click **Continuar en GitHub**. A form opens with everything already filled in.
+6. Click **Create** (or **Submit new issue**) at the bottom of that form.
+
+Within a minute a bot replies under the suggestion, showing the current and proposed Spanish side by side.
+
+> **⚠️ Important**
+>
+> **Leave the following items exactly as they are** when you correct a sentence. They are links, citations, code and formulas:
+>
+> - text between backticks
+> - text in curly brackets, such as `{cite:p}`
+> - formulas between dollar signs, such as `$x$`
+> - link addresses in round brackets after a link, such as `(chapter-1.md)`
+>
+> If one is changed or missing, the bot does not accept the suggestion and says what to fix. Edit the suggestion to fix it and the bot checks it again.
+
+Code, program output and reference titles stay in English on purpose and cannot be selected.
+
+### Accepting or rejecting a suggestion
+
+Nothing on the site changes until you accept a suggestion. GitHub emails you when one arrives, if notifications are on for the repository.
+
+1. Open the suggestion: the link in the email, or the **Issues** tab at https://github.com/emckiernan/emg-test/issues. Suggestions start with **\[Traducción\]**.
+2. Read the bot's reply. It shows the current Spanish and the proposed Spanish.
+
+    ![The bot's reply to a new suggestion: current Spanish, proposed Spanish, and how to accept or reject](bot-check-reply.png)
+
+    *Example: the bot's reply to a real suggestion (illustration recreated from its text).*
+
+3. In the comment box at the bottom, type one word and click **Comment**:
+
+    - `/aceptar` to accept it. The bot saves the change, rebuilds the site, replies and closes the suggestion. The new text is online in about 5 minutes.
+    - `/rechazar` to turn it down. The bot thanks the person and closes the suggestion. Nothing changes.
+
+    ![You comment /aceptar and the bot confirms the change](bot-accept-reply.png)
+
+    *Example: accepting with /aceptar and the bot's confirmation (illustration recreated from its text).*
+
+Only you and people you have added to the repository can accept or reject. If someone else types `/aceptar`, the bot refuses.
+
+To fix a suggestion before accepting it, click the **···** menu on the suggestion, choose **Edit**, change the text under "Traducción corregida" and save. The bot checks it again.
+
+An accepted correction is marked as reviewed. The machine translation never replaces it later.
+
+### Troubleshooting: The site does not show accepted changes
+
+If a suggested and accepted change is not online 15 minutes after you accepted it or committed it, the publishing step probably failed. This sometimes happens because of a temporary GitHub problem.
+
+1. Open https://github.com/emckiernan/emg-test/actions/workflows/deploy-production.yml
+2. Click **Run workflow** on the right, then the green **Run workflow** button.
+3. Wait about 5 minutes and reload the page on the site.
+
+> **⚠️ Important**
+>
+> Do not use **Re-run failed jobs** on a failed run. In this setup it fails again every time.
+
+If the new run also fails, the run's page shows a red cross next to the step that failed. Send a screenshot of that to whoever set up the book.

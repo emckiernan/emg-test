@@ -45,7 +45,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt
-          pip install sphinx-intl polib deep-translator deepl
+          pip install sphinx-intl polib deep-translator deepl markdown
 
       - name: Extract English text (.pot files)
         run: sphinx-build -b gettext -D nb_execution_mode=off . _build/gettext
@@ -84,6 +84,9 @@ jobs:
 
       - name: Export translations for the "Sugerir corrección" button
         run: python scripts/export_translations.py es _build/html/es
+
+      - name: Build the owner's guide page (/info/)
+        run: python scripts/build_info_page.py _build/html/info
 
       - name: Archive built site as artifact
         uses: actions/upload-artifact@v4
