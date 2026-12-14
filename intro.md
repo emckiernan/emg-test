@@ -3,9 +3,12 @@
 ```{card}
 :class-card: sd-outline-primary
 
-**Authors:** Erin McKiernan    
-**Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)   
-**Bilingual web edition:** Julieta Arancio (ORCA)   
+**Authors:** Erin McKiernan
+
+**Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)
+
+**Bilingual web edition:** Julieta Arancio (ORCA)
+
 **Date:** February 16, 2025
 ```
 
