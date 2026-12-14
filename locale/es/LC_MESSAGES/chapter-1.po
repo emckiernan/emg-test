@@ -120,8 +120,9 @@ msgstr "Cable con pinzas cocodrilo para conectar los electrodos al SpikerBox (Ba
 msgid "Cable to connect SpikerBox to a computer, tablet, or smartphone (Backyard Brains)"
 msgstr "Cable para conectar el SpikerBox a un ordenador, una tableta o un smartphone (Backyard Brains)"
 
+# translated by hand: please review
 msgid "Computer, tablet, or phone with free Backyard Brains [Spike Recorder software](https://backyardbrains.com/products/byb-spike-recorder) installed"
-msgstr ""
+msgstr "Ordenador, tableta o teléfono con el [software Spike Recorder](https://backyardbrains.com/products/byb-spike-recorder) gratuito de Backyard Brains instalado"
 
 # auto-translated: please review
 msgid "Phone or tablet adaptor, 3.5mm aux to USB-C (if no aux port on devices; any provider)"

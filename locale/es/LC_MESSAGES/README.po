@@ -21,22 +21,22 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 msgid "Jupyter Book User Guide"
-msgstr "Guía del usuario de Jupyter Book"
+msgstr ""
 
 msgid "This guide will help you create, modify, and work with lessons in this Jupyter Book project."
-msgstr "Esta guía le ayudará a crear, modificar y trabajar con las lecciones en este proyecto de Jupyter Book."
+msgstr ""
 
 msgid "Overview"
-msgstr "Descripción general"
+msgstr ""
 
 msgid "This Jupyter Book automatically builds and publishes when you make changes to the source files. The book supports both Markdown (`.md`) and Jupyter Notebook (`.ipynb`) formats for lessons."
-msgstr "Este Jupyter Book se compila y publica automáticamente cuando realiza cambios en los archivos fuente. El libro admite tanto Markdown (`.md`) como Jupyter Notebook (`.ipynb`) para las lecciones."
+msgstr ""
 
 msgid "Getting Started"
-msgstr "Primeros pasos"
+msgstr ""
 
 msgid "Repository Structure"
-msgstr "Estructura del repositorio"
+msgstr ""
 
 msgid ""
 "your-repo/\n"
@@ -47,141 +47,134 @@ msgid ""
 "├── *.ipynb          # Jupyter notebook lesson files\n"
 "└── bibliography.bib # Citation references\n"
 msgstr ""
-"your-repo/\n"
-"├── images/           # Todas las imágenes del libro\n"
-"├── _config.yml       # Configuración del libro\n"
-"├── _toc.yml         # Tabla de contenidos\n"
-"├── *.md             # Archivos de lecciones en Markdown\n"
-"├── *.ipynb          # Archivos de lecciones en Jupyter Notebook\n"
-"└── bibliography.bib # Referencias bibliográficas\n"
 
 msgid "Creating New Lessons"
-msgstr "Creación de nuevas lecciones"
+msgstr ""
 
 msgid "Step 1: Choose Your Format"
-msgstr "Paso 1: Elija su formato"
+msgstr ""
 
 msgid "**Markdown files (`.md`)**: Best for text-heavy lessons with static content"
-msgstr "**Archivos Markdown (`.md`):** Ideales para lecciones con mucho texto y contenido estático"
+msgstr ""
 
 msgid "**Jupyter Notebooks (`.ipynb`)**: Best for interactive lessons with code examples"
-msgstr "**Jupyter Notebooks (`.ipynb`):** Ideales para lecciones interactivas con ejemplos de código"
+msgstr ""
 
 msgid "Step 2: Create the Lesson File"
-msgstr "Paso 2: Cree el archivo de la lección"
+msgstr ""
 
 msgid "Create a new file in the root directory"
-msgstr "Cree un archivo nuevo en el directorio raíz"
+msgstr ""
 
 msgid "Name it descriptively (e.g., `chapter-01-levers.md` or `lab-02-forces.ipynb`)"
-msgstr "Asígnelo un nombre descriptivo (por ejemplo, `chapter-01-levers.md` o `lab-02-forces.ipynb`)"
+msgstr ""
 
 msgid "Add it to the `_toc.yml` file in the appropriate location"
-msgstr "Añádalo al archivo `_toc.yml` en la ubicación correspondiente"
+msgstr ""
 
 msgid "Step 3: Add Required Chapter Information"
-msgstr "Paso 3: Agregue la información requerida del capítulo"
+msgstr ""
 
 msgid "Every lesson must start with author information:"
-msgstr "Cada lección debe comenzar con la información del autor:"
+msgstr ""
 
 msgid "Step 4: Add Lesson Type Tag"
-msgstr "Paso 4: Agregue la etiqueta de tipo de lección"
+msgstr ""
 
 msgid "Include a lesson type indicator:"
-msgstr "Incluya un indicador de tipo de lección:"
+msgstr ""
 
 msgid "<mark>Lesson Type</mark>\n"
-msgstr "<mark>Tipo de lección</mark>\n"
+msgstr ""
 
 # auto-translated: please review
 msgid "Examples: `<mark>Analytical practical</mark>`, `<mark>Experimental practical</mark>`, `<mark>Theory</mark>`"
-msgstr "Ejemplos: `<mark>Analytical practical</mark>`, `<mark>Experimental practical</mark>`, `<mark>Theory</mark>`"
+msgstr ""
 
 msgid "Modifying Existing Lessons"
-msgstr "Modificación de lecciones existentes"
+msgstr ""
 
 msgid "**Find the lesson file**: Look for `.md` or `.ipynb` files in the root directory"
-msgstr "**Encuentre el archivo de la lección**: Busque archivos `.md` o `.ipynb` en el directorio raíz"
+msgstr ""
 
 msgid "**Edit the content**: Make your changes using the formatting guidelines below"
-msgstr "**Edite el contenido**: Haga sus cambios siguiendo las pautas de formato a continuación"
+msgstr ""
 
 msgid "**Save and push**: The book will automatically rebuild via GitHub Actions"
-msgstr "**Guarde y envíe**: El libro se volverá a compilar automáticamente a través de GitHub Actions"
+msgstr ""
 
 msgid "Content Formatting Guide"
-msgstr "Guía de formato de contenido"
+msgstr ""
 
 msgid "Citations"
-msgstr "Citas"
+msgstr ""
 
 msgid "**Single citation:**"
-msgstr "**Cita única:**"
+msgstr ""
 
 #, python-brace-format
 msgid "{cite}`McKiernan_Zenodo_2021`\n"
-msgstr "{cite}`McKiernan_Zenodo_2021`\n"
+msgstr ""
 
 msgid "**Multiple citations:**"
-msgstr "**Múltiples citas:**"
+msgstr ""
 
 #, python-brace-format
 msgid "{cite:p}`leversOLI, guyton2016book, openStax_lever`\n"
-msgstr "{cite:p}`leversOLI, guyton2016book, openStax_lever`\n"
+msgstr ""
 
 msgid "Images"
-msgstr "Imágenes"
+msgstr ""
 
 msgid "Store all images in the `images/` folder, then reference them:"
-msgstr "Almacene todas las imágenes en la carpeta `images/`, luego refiéralas:"
+msgstr ""
 
 # auto-translated: please review
 msgid "Figures (with captions and references)"
-msgstr "Figuras (con leyendas y referencias)"
+msgstr ""
 
 msgid "**To reference the figure in text:**"
-msgstr "**Para referenciar la figura en el texto:**"
+msgstr ""
 
 #, python-brace-format
 msgid "{numref}`figure-reference-name`\n"
-msgstr "{numref}`figure-reference-name`\n"
+msgstr ""
 
 msgid "Chapter Bibliography"
-msgstr "Bibliografía del capítulo"
+msgstr ""
 
 msgid "Add this at the end of each chapter to generate a bibliography of cited works:"
-msgstr "Agregue esto al final de cada capítulo para generar una bibliografía de las obras citadas:"
+msgstr ""
 
 msgid "Working with Interactive Notebooks"
-msgstr "Trabajo con notebooks interactivos"
+msgstr ""
 
 msgid "When you create a `.ipynb` file:"
-msgstr "Cuando cree un archivo `.ipynb`:"
+msgstr ""
 
 msgid "The launch button will automatically appear in the navbar"
-msgstr "El botón de lanzamiento aparecerá automáticamente en la barra de navegación"
+msgstr ""
 
 msgid "Readers can click it to open the notebook in Google Colab"
-msgstr "Los lectores pueden hacer clic en él para abrir el notebook en Google Colab"
+msgstr ""
 
 msgid "Make sure your notebook runs completely before committing"
-msgstr "Asegúrese de que su notebook se ejecute completamente antes de confirmar cambios"
+msgstr ""
 
 msgid "Adding Citations"
-msgstr "Añadiendo citas"
+msgstr ""
 
 msgid "Add new references to the `bibliography.bib` file in BibTeX format"
-msgstr "Agregue nuevas referencias al archivo `bibliography.bib` en formato BibTeX"
+msgstr ""
 
 msgid "Use the citation key in your lesson files"
-msgstr "Use la clave de citación en sus archivos de lección"
+msgstr ""
 
 msgid "The bibliography will automatically generate"
-msgstr "La bibliografía se generará automáticamente"
+msgstr ""
 
 msgid "Example BibTeX entry:"
-msgstr "Ejemplo de entrada BibTeX:"
+msgstr ""
 
 msgid ""
 "@article{author2024,\n"
@@ -193,167 +186,159 @@ msgid ""
 "    pages={1-10}\n"
 "}\n"
 msgstr ""
-"@article{author2024,\n"
-"    title={Article Title},\n"
-"    author={Author Name},\n"
-"    journal={Journal Name},\n"
-"    year={2024},\n"
-"    volume={1},\n"
-"    pages={1-10}\n"
-"}\n"
 
 msgid "Publishing Process"
-msgstr "Proceso de publicación"
+msgstr ""
 
 msgid "The book uses **GitHub Actions** for automatic publishing:"
-msgstr "El libro utiliza **GitHub Actions** para la publicación automática:"
+msgstr ""
 
 msgid "**Make changes** to any `.md` or `.ipynb` file"
-msgstr "**Realice cambios** en cualquier archivo `.md` o `.ipynb`"
+msgstr ""
 
 msgid "**Commit and push** to the repository"
-msgstr "**Confirme y envíe** al repositorio"
+msgstr ""
 
 msgid "**GitHub Actions automatically builds** the book"
-msgstr "**GitHub Actions compila automáticamente** el libro"
+msgstr ""
 
 msgid "**Changes appear live** on the published site"
-msgstr "**Los cambios aparecen** en directo en el sitio publicado"
+msgstr ""
 
 msgid "What triggers a rebuild:"
-msgstr "Qué desencadena una reconstrucción:"
+msgstr ""
 
 msgid "Changes to lesson files (`.md`, `.ipynb`)"
-msgstr "Cambios en los archivos de lecciones (`.md`, `.ipynb`)"
+msgstr ""
 
 msgid "Changes to configuration files (`_config.yml`, `_toc.yml`)"
-msgstr "Cambios en los archivos de configuración (`_config.yml`, `_toc.yml`)"
+msgstr ""
 
 msgid "Changes to the bibliography file"
-msgstr "Cambios en el archivo de bibliografía"
+msgstr ""
 
 msgid "New images added to the `images/` folder"
-msgstr "Nuevas imágenes agregadas a la carpeta `images/`"
+msgstr ""
 
 msgid "Troubleshooting"
-msgstr "Solución de problemas"
+msgstr ""
 
 msgid "Common Issues:"
-msgstr "Problemas comunes:"
+msgstr ""
 
 msgid "**Build fails:**"
-msgstr "**Error de compilación:**"
+msgstr ""
 
 msgid "Check syntax in your markdown/notebook files"
-msgstr "Verifique la sintaxis en sus archivos markdown/notebook"
+msgstr ""
 
 msgid "Ensure all referenced images exist in the `images/` folder"
-msgstr "Asegúrese de que todas las imágenes referenciadas existan en la carpeta `images/`"
+msgstr ""
 
 msgid "Verify citation keys exist in `bibliography.bib`"
-msgstr "Verifique que las claves de citación existan en `bibliography.bib`"
+msgstr ""
 
 msgid "**Images not showing:**"
-msgstr "**Imágenes no se muestran:**"
+msgstr ""
 
 msgid "Check file path (should be `images/filename.png`)"
-msgstr "Verifique la ruta del archivo (debe ser `images/filename.png`)"
+msgstr ""
 
 msgid "Ensure image file exists and is committed to the repository"
-msgstr "Asegúrese de que el archivo de imagen exista y esté comprometido en el repositorio"
+msgstr ""
 
 msgid "Verify image file extension matches the reference"
-msgstr "Verifique que la extensión del archivo coincida con la referencia"
+msgstr ""
 
 msgid "**Citations not working:**"
-msgstr "**Las citas no funcionan:**"
+msgstr ""
 
 msgid "Check that the citation key exists in `bibliography.bib`"
-msgstr "Compruebe que la clave de citación exista en `bibliography.bib`"
+msgstr ""
 
 #, python-brace-format
 msgid "Ensure proper citation syntax: `{cite}` for basic, `{cite:p}` for multiple"
-msgstr "Asegúrese de usar la sintaxis correcta de citación: `{cite}` para básica, `{cite:p}` para múltiples"
+msgstr ""
 
 msgid "**Interactive features not working:**"
-msgstr "**Funciones interactivas no funcionan:**"
+msgstr ""
 
 msgid "For notebooks, ensure the `.ipynb` file is properly formatted"
-msgstr "Para notebooks, asegúrese de que el archivo `.ipynb` esté correctamente formateado"
+msgstr ""
 
 msgid "Check that code cells run without errors"
-msgstr "Verifique que las celdas de código se ejecuten sin errores"
+msgstr ""
 
 msgid "Quick Checklist for New Lessons"
-msgstr "Lista de verificación rápida para nuevas lecciones"
+msgstr ""
 
 msgid "File created with appropriate extension (`.md` or `.ipynb`)"
-msgstr "Archivo creado con la extensión adecuada (`.md` o `.ipynb`)"
+msgstr ""
 
 msgid "Added to `_toc.yml`"
-msgstr "Agregado en `_toc.yml`"
+msgstr ""
 
 msgid "Includes author card at the beginning"
-msgstr "Incluye la tarjeta del autor al principio"
+msgstr ""
 
 msgid "Includes lesson type tag"
-msgstr "Incluye la etiqueta de tipo de lección"
+msgstr ""
 
 msgid "All images stored in `images/` folder"
-msgstr "Todas las imágenes almacenadas en la carpeta `images/`"
+msgstr ""
 
 msgid "Citations properly formatted and exist in bibliography"
-msgstr "Citas correctamente formateadas y existentes en la bibliografía"
+msgstr ""
 
 msgid "Content follows formatting guidelines"
-msgstr "El contenido sigue las pautas de formato"
+msgstr ""
 
 msgid "File saved and pushed to repository"
-msgstr "Archivo guardado y enviado al repositorio"
+msgstr ""
 
 # auto-translated: please review
 msgid "Spanish version (translations)"
-msgstr "Versión en español (traducciones)"
+msgstr ""
 
 # auto-translated: please review
 msgid "The site is published in English (`/en/`) and Spanish (`/es/`), with a language menu at the top of every page. You only write in English; the Spanish side is maintained automatically."
-msgstr "La web está disponible en inglés (`/en/`) y en español (`/es/`), con un menú de idiomas en la parte superior de cada página. Solo tienes que escribir en inglés; la versión en español se actualiza automáticamente."
+msgstr ""
 
 # auto-translated: please review
 msgid "**What happens on every push to `main`:**"
-msgstr "**¿Qué ocurre cada vez que se realiza un push a `main`?**"
+msgstr ""
 
 # auto-translated: please review
 msgid "The English text is split into paragraphs and merged into the Spanish translation files in `locale/es/LC_MESSAGES/` (one `.po` file per chapter, e.g. `chapter-3.po`)."
-msgstr "El texto en inglés se divide en párrafos y se integra en los archivos de traducción al español en formato `locale/es/LC_MESSAGES/` (un archivo `.po` por capítulo, p. ej., `chapter-3.po`)."
+msgstr ""
 
 # auto-translated: please review
 msgid "Any paragraph that is new, or whose English text changed, is machine-translated."
-msgstr "Cualquier párrafo que sea nuevo, o cuyo texto en inglés haya cambiado, ha sido traducido automáticamente."
+msgstr ""
 
 # auto-translated: please review
 msgid "The updated `.po` files are committed back to the repository by `github-actions[bot]`."
-msgstr "`github-actions[bot]` ha vuelto a incorporar al repositorio los archivos `.po` actualizados."
+msgstr ""
 
 # auto-translated: please review
 msgid "Both languages are built and published."
-msgstr "Ambos lenguajes se han compilado y publicado."
+msgstr ""
 
 # auto-translated: please review
 msgid "Code cells, notebook outputs and equations are never machine-translated; they stay in English unless you translate them by hand."
-msgstr "Las celdas de código, los resultados de los cuadernos y las ecuaciones nunca se traducen automáticamente; permanecen en inglés a menos que las traduzcas manualmente."
+msgstr ""
 
 # auto-translated: please review
 msgid "**Reviewing or correcting a Spanish translation:**"
-msgstr "**Revisión o corrección de una traducción al español:**"
+msgstr ""
 
 # auto-translated: please review
 msgid "Open the chapter's file in `locale/es/LC_MESSAGES/` (e.g. `chapter-3.po`) and click the pencil icon on GitHub to edit."
-msgstr "Abre el archivo del capítulo en `locale/es/LC_MESSAGES/` (por ejemplo, `chapter-3.po`) y haz clic en el icono del lápiz en GitHub para editarlo."
+msgstr ""
 
 # auto-translated: please review
 msgid "Find the paragraph. Each entry looks like this:"
-msgstr "Busca el párrafo. Cada entrada tiene este aspecto:"
+msgstr ""
 
 msgid ""
 "# auto-translated: please review\n"
@@ -363,20 +348,20 @@ msgstr ""
 
 # auto-translated: please review
 msgid "Edit only the text inside `msgstr \"...\"`. Do not change `msgid`, and keep citations, figure references, `$math$` and link URLs exactly as they are."
-msgstr "Edita únicamente el texto que aparece entre `msgstr \"...\"`. No modifiques `msgid` y mantén las citas, las referencias a las figuras, `$math$` y las URL de los enlaces exactamente como están."
+msgstr ""
 
 # auto-translated: please review
 msgid "Delete the `# auto-translated: please review` line to mark it as reviewed (search the file for that phrase to find what is still unreviewed)."
-msgstr "Elimina la línea `# auto-translated: please review` para marcarla como revisada (busca esa frase en el archivo para encontrar lo que aún no se ha revisado)."
+msgstr ""
 
 # auto-translated: please review
 msgid "Commit. The site rebuilds with your correction, and it will not be overwritten."
-msgstr "Confirma los cambios. La página se actualizará con tu corrección y no se sobrescribirá."
+msgstr ""
 
 # auto-translated: please review
 msgid "Your corrections are kept unless the English paragraph itself changes later; in that case the paragraph is machine-translated again and marked for review."
-msgstr "Tus correcciones se conservan a menos que el propio párrafo en inglés cambie posteriormente; en ese caso, el párrafo se vuelve a traducir automáticamente y se marca para su revisión."
+msgstr ""
 
 # auto-translated: please review
 msgid "**Better translations (optional):** to use DeepL instead of Google Translate, add a repository secret named `DEEPL_API_KEY` (Settings → Secrets and variables → Actions)."
-msgstr "**Mejores traducciones (opcional):** para utilizar DeepL en lugar de Google Translate, añade un secreto del repositorio llamado `DEEPL_API_KEY` (Configuración → Secretos y variables → Acciones)."
+msgstr ""
