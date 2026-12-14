@@ -1,3 +1,5 @@
+# Ch. 5: Quantifying muscle fatigue from EMG data
+
 ## Overview
 
 The objective of this data analysis practical is to learn how to visually explore and quantify muscle fatigue from EMG recordings. All of the recordings analyzed below can be found in our GitHub repository (<https://github.com/emckiernan/electrophys/tree/master/EMG/EMGfatigue/data>), or new recordings can be obtained by performing the experimental practical in [Ch. 4: Using EMG to measure muscle fatigue](chapter-4.md) . The duration of this practical could vary depending on the programming experience of students and the goals of the class. This practical could be carried out in multiple sessions, especially if students are asked to first record EMGs and then analyze their own recordings. Or, since this is an analysis practical, it could be done asynchronously as an assigned homework. Before carrying out this analysis practical, it is recommended that students first complete the analysis practicals in [Ch. 2: Graphing and visually exploring EMG data](chapter-2.md) and [Ch. 3: Filtering, processing, and analyzing EMG data](chapter-3.md) .

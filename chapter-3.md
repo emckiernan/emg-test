@@ -1,3 +1,5 @@
+# Ch. 3: Filtering, processing, and analyzing EMG data
+
 ## Overview
 
 The objective of this data analysis practical is to learn how to filter EMG recordings, process the data, and do some preliminary analysis. The recordings to be analyzed can be found in our GitHub repository (<https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data>), or new recordings can be obtained by performing the experimental practical from this series in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md). The duration of this practical could vary depending on the programming experience of students and the goals of the class. This practical could be carried out in multiple sessions, especially if students are asked to first record EMGs and then analyze their own recordings. Or, since this is an analysis practical, it could be done asynchronously as an assigned homework. While not necessary, we recommend students carry out the analysis practical in [Ch. 2: Graphing and visually exploring EMG data](chapter-2.md) prior to this practical.

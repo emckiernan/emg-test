@@ -31,13 +31,16 @@ oxa: oxa:EPpXta8zJdzN048lz8AR/Fwnarvyq1j9AlkJ1JWeF
 keywords: []
 ---
 
+# Ch. 10: Instrumentation of a simple myoelectric prosthetic
+
+
 +++ {"oxa":"oxa:EPpXta8zJdzN048lz8AR/W27tvb73N2y8OkzHTtzc.6","tags":[]}
 
-# Overview
+## Overview
 
 In this laboratory practical, students will learn about the basic anatomy of the hand, and how the muscles and tendons of the hand work together to control its movement. Students will learn how to build a simple prosthetic hand from lightweight materials, how to connect this hand to a programmable interface, and how to control movement of the hand by feeding electromyographics signals from the bicep muscle through the interface. Overall, this practical will help students to better understand the biomechanics of one part of the musculoskeletal system, the instrumentation of simple prosthetics, and the relationship between electrical signals and movement. This practical could be carried out in multiple class sessions of variable durations, as students work to build the model hand, program the interface, and test it. Or, this could be done asynchronously as an assigned project. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)prior to this practical.
 
-# Learning objectives
+## Learning objectives
 
 **Before** doing this lab, students should be able to:
 
@@ -56,7 +59,7 @@ In this laboratory practical, students will learn about the basic anatomy of the
 - describe the basic concepts underlying myoelectric prosthestic instrumentation
 - generate ideas to improve the prosthetic design
 
-# Equipment and materials
+## Equipment and materials
 
 - [Muscle SpikerShield](https://docs.backyardbrains.com/retired/products/musclespikershieldbundle) (Backyard Brains)
 - 9V battery with leash cable (to power, if no other power source connected)
@@ -72,9 +75,9 @@ In this laboratory practical, students will learn about the basic anatomy of the
 - Servomotor (MG995, or similar model)
 - Other indications: Wear loose clothing to permit electrode placement
 
-# Background
+## Background
 
-## Limb loss and myoelectric prostheses
+### Limb loss and myoelectric prostheses
 
 Every year, thousands of people worldwide undergo amputation of limbs due to trauma, vascular complications, and disease, among other causes. A 2008 study estimated that, as of 2005, around 1.6 million people in the U.S. were living with limb loss, of which over 500,000 were designated as loss of an upper limb including hands and fingers {cite:p}`ziegler2008estimating`. Those numbers were projected to double by the year 2050. A more recent 2024 study estimated that the total in the U.S was now over 2.3 million, saying this number would double by 2050 and increase 145% by 2060 {cite:p}`rivera2024estimating`.
 
@@ -88,7 +91,7 @@ For those living with limb loss, a prosthesis (artificial limb) can help them to
 “Action decoding paradigm” based on multi-channel EMG recordings used to control the digits of a prosthetic hand. Image credit: Krasoulis, A., Nazarpour, K. *Sci Rep* **10**, 16872 (2020). <https://doi.org/10.1038/s41598-020-72574-7>, CC BY.
 ```
 
-### Servomotors
+#### Servomotors
 
 Myoelectric prosthetics require a motor to achieve movement of the artificial limb, and many designs use servomotors (‘servos’) {cite:p}`ten20173d`. According to *A Dictionary of Mechanical Engineering*, a servomechanism is “a control system for the position and time derivatives (for example, velocity) of a mechanical system using closed-loop control”, and a servomotor is “a rotational or translational motor…which serves to apply torque or force to a mechanical system” {cite:p}`escudier2019dictionary`. Servos have a number of advantages over other motor types, including their relatively small size, low cost, high speed, and precision control {cite:p}`bbclaw, ellis2012basics`.
 
@@ -102,7 +105,7 @@ Typically, servos have three cables, namely power, ground, and pulse (note the c
 Servomotor and PWM (Pulse Width Modulation). Image credit: Backyard Brains, <https://docs.backyardbrains.com/retired/experiments/MuscleSpikerShield_GripperHand>
 ```
 
-## Bones and joints of the human hand
+### Bones and joints of the human hand
 
 If we want to model the human hand, it is necessary to first know its anatomy. The human hand has a complex skeletal structure, comprising 27 individual bones {cite:p}`panchal2013skeletal` (Fig. 1). Starting proximally, at the base of the hand, we have the 8 carpal bones which make up the wrist. Morphologically, the carpal bones are classified as short bones, with cuboid-like appearance {cite:p}`openStax_bones`. Short bones allow for some movement, but are more for structural support. Moving distally, we find the 5 metacarpal bones, which run through the palm area of the hand. Metacarpal bones are classified as long bones, and their primary function is to connect the wrist to the fingers. More distally still, we have the 14 phalanges, also classified as long bones and divided into the proximal, intermediate, and distal phalanges. Note that the thumb is the only digit which does not have an intermediate phalanx. Articulations of the different phalanges allow for gross motor movements such as grasping, as well as fine motor movements like playing the piano or threading a needle {cite:p}`duncan2013biomechanics`.
 
@@ -116,11 +119,11 @@ Bones and joints in the human hand. Image credit: Tavakoli, Batista, Sgrigna (20
 
 Joints form where the different bones in the hand meet {cite:p}`tortora2018principles` (Fig. 1). The meeting points between the carpal and metacarpal bones are called the carpometacarpal (CMC) joints {cite:p}`panchal2013skeletal, ombregt2013applied`. These joints allow for movements like flexion, extension, and rotation of the hand. Where the proximal metacarpals and phalanges meet are known as the metacarpophalangeal (MCP) joints. The proximal interphalangeal (PIP) joints are where the proximal and intermediate phalanges meet. These joints allow you to bend (flex) your fingers at their midpoint. Both the MCP and PIP joints are important in actions such as forming a fist and gripping, and also participate in fine motor movements {cite:p}`duncan2013biomechanics`. Finally, where the intermediate and distal phalanges meet are the distal interphalangeal (DIP) joints. The DIP joints have much more restricted movement compared to the MCP and PIP joints, but do allow some flexion. Note that because the thumb lacks an intermediate phalanx {cite:p}`panchal2013skeletal`, it only has an interphalangeal (IP) joint where the proximal and distal phalanges meet (Fig. 1).
 
-## Muscles of the human hand
+### Muscles of the human hand
 
 The force required to move the bones of the hand is provided by skeletal muscles. These muscles can be divided into two main groups, those intrinsic and those extrinsic to the hand {cite:p}`tortora2018principles, ombregt2013applied, openStax_upper`.
 
-### Intrinsic muscles of the hand
+#### Intrinsic muscles of the hand
 
 The intrinic muscles both arise from and terminate in the hand {cite:p}`tortora2018principles, ombregt2013applied, schreuders2007intrinsic, openStax_upper` (Fig. 2). They are classified into groups based on anatomical location and function.
 
@@ -168,7 +171,7 @@ Lumbricalis muscles:
 Intrinsic muscles of the hand. Image credit: OpenStax <https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs>
 ```
 
-### External muscles of the hand
+#### External muscles of the hand
 
 The external muscles are those which originate outside the hand, primarily in the forearm, but insert into the hand {cite:p}`tortora2018principles, ombregt2013applied, openStax_upper` (Fig. 3).
 
@@ -205,15 +208,15 @@ The extrinsic extensors include:
 Some of the intrinsic and extrinsic muscles of the hand. Image credit: Backyard Brains <https://docs.backyardbrains.com/retired/experiments/RobotHand/>
 ```
 
-## Tendons of the hand
+### Tendons of the hand
 
 Tendons are collagenous fibers that connect muscles to bone {cite:p}`tortora2018principles`. When a muscle contraction occurs, the force generated is transmitted to the bones via the tendons {cite:p}`kirkendall1997function`. We can think of these tendons like cords; depending on where the cords insert, pulling on them will produce movement at different joints. Since they extend from the muscle, the corresponding tendons bear the same name as the muscle itself. Therefore, as we did with the muscles, we can classify the tendons based on whether they participate in flexion (bending) or extension (straightening). While in the previous section we looked at several different flexors and extensors, here we focus only on tendons that flex or extend the fingers.
 
-### Finger flexors
+#### Finger flexors
 
 The finger flexors run along the palmar side of the hand (Fig. 4), and include the flexor digitorum supercialis (FDS), flexor digitorum profundus (FDP), and flexor pollicis longus (FPL) tendons {cite:p}`tortora2018principles, ombregt2013applied`. All of these tendons extend from extrinsic muscles that originate in the forearm. Flexion of the 2nd through 5th digits is controlled by the FDS and FDP tendons, which insert at the base of the middle and distal phalanges, respectively. Additionally, two groups of intrinsic muscles aid in flexion of the 2nd to 5th digits: the lumbricalis and the interosseous muscles. The 1st digit (the thumb) is innervated by the FPL tendon. The thumb also has an additional flexor tendon, the flexor pollicis brevis (FPB), which extends from the intrinsic thenar muscle of the same name. Similarly, the 5th digit (the little finger) has an additional flexor tendon, the flexor digiti minimi brevis {cite:p}`tortora2018principles`.
 
-### Finger extensos
+#### Finger extensos
 
 The finger extensors run along the dorsal side of the hand (Fig. 4), and include the extensor digitorum communis (EDC), extensor digitorum minimi (EDM), extensor indicis proprius (EIP), extensor pollicis longus (EPL), and extensor pollicis brevis (EPB) tendons {cite:p}`tortora2018principles, ombregt2013applied`. All of these tendons extend from extrinsic muscles that originate in the forearm. Extension of the 2nd through 5th digits is controlled by EDC tendons, which insert into the extensor expansion of the middle and distal phalanges. Extension is also controlled in the 5th digit by the EDM tendon, in the 2nd digit by the EIP tendon, and in the 1st digit by both the EPL and EPB tendons. Additionally, the long part of the interosseous double tendon and the lumbricals insert into the extensor expansion to aid in extension of the IP joints {cite:p}`ombregt2013applied`.
 
@@ -225,7 +228,7 @@ The finger extensors run along the dorsal side of the hand (Fig. 4), and include
 Tendons of the hand. Dorsal (top left) and palmar (top right) views. From Gray’s Anatomy, via Wikimedia Commons, Public Domain. Bottom center: Drawing of a single finger, showing specific extensor and flexor tendons. Image credit: Sobotta’s Atlas and Text-book of Human Anatomy 1909, via Wikimedia Commons, Public Domain.
 ```
 
-## Study questions
+### Study questions
 
 1. On which side of the prosthetic hand do you need to place the threads if you want them to
 
@@ -235,9 +238,9 @@ Tendons of the hand. Dorsal (top left) and palmar (top right) views. From Gray�
 
    not, why? If so, how?
 
-# Experimental procedure
+## Experimental procedure
 
-## Construct the lightweight model hand
+### Construct the lightweight model hand
 
 1. On a 20 x 30 cm rectangular piece of cardboard or other lightweight material, trace your hand and a portion of the wrist and forearm with a pencil or pen
 2. Using the traced shaped as a guide, cut out the cardboard hand, and label one side ’dorsal’ and the other side ’palmar’. Save the extra cardboard for later steps
@@ -247,7 +250,7 @@ Tendons of the hand. Dorsal (top left) and palmar (top right) views. From Gray�
 6. An additional staple may be necessary further down the palm to better fix each thread
 7. Depending on the consistency of the cardboard, the hand may need reinforcement in key places. If so, use the remaining cardboard and cut rectangular strips slightly less than the width and length of each finger and a larger rectangle about the size of the palm. Glue these to the dorsal side of the hand
 
-## Connect the motor
+### Connect the motor
 
 1. At the base of the cardboard forearm, cut a rectangular hole with the dimensions of the servomotor MG995 (approximately 20 x 40mm for that model, but exact size may vary)
 2. Insert the servomotor into the hole in the model hand, and fix it in place using the silicon glue and gun
@@ -262,7 +265,7 @@ Tendons of the hand. Dorsal (top left) and palmar (top right) views. From Gray�
 Cardboard model hand, showing the dorsal (left) and palmar (right) sides. Yellow threads represent tendons that run down each finger to the black rectangular servomotor at the base. Image credit: Daniel Gómez Pérez
 ```
 
-## Program the Arduino
+### Program the Arduino
 
 1. Connect the Muscle SpikerShield to your computer using the blue USB cable provided
 2. Open the Arduino software (free downloads at <https://docs.arduino.cc/software>)
@@ -270,7 +273,7 @@ Cardboard model hand, showing the dorsal (left) and palmar (right) sides. Yellow
 4. In the program terminal, write the code that will be used to configure the interface and allow it to transmit electrical signals generated in the muscle to move the servomotor. Full code is provided by Backyard Brains at <https://docs.backyardbrains.com/retired/experiments/MuscleSpikerShield_GripperHand>
 5. Once the code is written, compile and upload it to the Arduino board
 
-## Set up EMG recording and interface
+### Set up EMG recording and interface
 
 1. Place two round surface electrodes over the biceps muscle, a few centimeters apart and aligned in parallel with the muscle fibers
 2. Hold the black alligator clip (reference) in your hand, or connect it to another surface electrode on the back of your hand or wrist
@@ -279,7 +282,7 @@ Cardboard model hand, showing the dorsal (left) and palmar (right) sides. Yellow
 5. Plug the orange cable into its port on the SpikerShield
 6. Connect one 9V battery to the board using its adapter in the black connector, and connect another battery to the Arduino
 
-## Contractions and model hand movement
+### Contractions and model hand movement
 
 1. The volunteer can begin performing bicep contractions
 2. The servomotor should move with each contraction, with the extent of its movement depend on the strength of the EMG signal, i.e. the force exerted.
@@ -294,7 +297,7 @@ Cardboard model hand, showing the dorsal (left) and palmar (right) sides. Yellow
 **Next steps:** Think about how you would re-design the hand to have both flexors and extensors (this model has only flexors and extension is passive). Think about other ways you could improve the design, see for example this model from Backyard Brains <https://docs.backyardbrains.com/retired/experiments/diyneuroprosthetic>. Or, if you have access to a 3D printer, here’s another interesting design <https://www.instructables.com/Servo-Controlled-Prosthetic-Hand/>.
 
 
-## References
+### References
 
 ```{bibliography}
 :filter: docname in docnames

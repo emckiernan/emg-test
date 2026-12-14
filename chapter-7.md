@@ -40,13 +40,16 @@ oxa: oxa:EPpXta8zJdzN048lz8AR/ezirbKT2x8fYE4rCdOgB
 keywords: []
 ---
 
+# Ch. 7: Forearm EMG with dynamometry
+
+
 +++ {"oxa":"oxa:EPpXta8zJdzN048lz8AR/KOYnbLynBqnwkt5tgiTZ.5","tags":[]}
 
-# Overview
+## Overview
 
 In this experimental practical, students learn how to simultaneously record forearm muscle EMG and hand dynamometry. Grip strength is measured by applying forces close to values of 50 N, 100 N, and 200 N at 20s intervals. In addition, maximum voluntary strength tests are performed at longer intervals to verify how long volunteers can sustain this level of effort. Overall, this practical is designed to help students understand the relationship between muscle electrical activity and force produced. The duration of the practical can be as short as 30 minutes or up to 1 hour, depending on the number of arm muscles recorded and the complexity of the different muscle activities explored. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)prior to this practical.
 
-# Learning objectives
+## Learning objectives
 
 **Before** this practical, students should be able to:
 
@@ -66,7 +69,7 @@ In this experimental practical, students learn how to simultaneously record fore
 - describe the correlations observed between EMG and dynamometry measurements
 - design additional experiments to explore force generation in other muscles
 
-# Equipment and materials
+## Equipment and materials
 
 **For dynamometry:**
 
@@ -88,9 +91,9 @@ In this experimental practical, students learn how to simultaneously record fore
 - Alcohol and cotton swabs to help remove electrodes after recording (optional)
 - Other indications: Wear loose sleeves or no sleeves to permit electrode placement
 
-# Background
+## Background
 
-## Force generation in muscles
+### Force generation in muscles
 
 In[Ch. 1](chapter-1.md) and[Ch. 4](chapter-4.md), we detailed the physiological bases underlying muscle contraction and force generation in muscle, so we will only do a brief overview here. However, this chapter goes into a bit more depth on both the molecular and neural mechanisms.
 
@@ -116,7 +119,7 @@ As we saw in[Ch. 4](chapter-4.md), when muscles need to generate varying levels 
 “Force of contraction of a single muscle fiber as a function of time for various motor neuron firing rates. Wave summation effect creates variability allong time.” Text and image from: Manriquez et al. (2017). Modeling Laryngeal Muscle Activation Noise for Low-Order Physiological Based Speech Synthesis. Interspeech 2017 <http://dx.doi.org/10.21437/Interspeech.2017-1722>.
 ```
 
-## Muscles of the forearm
+### Muscles of the forearm
 
 In the human forearm, there are twenty muscles of varying size and length, and found at different depths {cite:p}`openStax_upper, mitchell2023forearm`. {numref}`Figure %s <b2doQoZWdZ>` shows the muscles located on either the anterior (palmar) or posterior (dorsal) side of the forearm, further dividing them into superficial or deep muscles. Note that because we will not be focusing in this practical on displacements of the whole forearm like those involved in extension and flexion at the elbow joint. the biceps brachii, brachialis, and brachioradialis are not covered here (though see [Ch. 6: Dual EMG recordings of muscle pairs](chapter-6.md)). Instead, the focus will be on some of the extensors, flexors, abductors, and adductors of the fingers, hands, and wrists. (Additional muscles of the fingers and hands are covered later in [Ch. 10: Instrumentation of a simple myoelectric prosthetic](chapter-10.md).)
 
@@ -130,7 +133,7 @@ Superficial and deep muscles of the forearm. Image credit: Adapted from OpenStax
 
 Because the EMG technique here can only record from superficial muscles, we will focus on these, their locations, and different functions. Text in the following sections is pulled from tables in {cite:t}`openStax_upper`.
 
-### Superficial anterior compartment of forearm
+#### Superficial anterior compartment of forearm
 
 - *flexor carpi radialis*: bends wrist toward body; tilts hand to side away from body (i.e. flexion and abduction at the wrist and hand, respectively)
 - *flexor carpi ulnaris*: assists in bending hand up toward shoulder; tilts hand to side away from body; stabilizes wrist (i.e. flexion and adduction of the wrist and hand)
@@ -151,7 +154,7 @@ Muscles of the superficial anterior compartment of forearm. Each muscle is highl
 2. Will the forearm muscles shown in {numref}`Figure %s <ZPEeWRuWdh>` be equally easy to record? To support your answer, take a copy of the figure and draw where you would need to place the EMG electrodes for each muscle.
 3. What challenges might you face in recording the forearm muscles, especially if focusing on grip force as measured by the dynamometry?
 
-### Superficial posterior compartment of forearm
+#### Superficial posterior compartment of forearm
 
 - *extensor carpi radialis brevis*: assists extensor radialis longus in extending and abducting wrist; also stabilizes hand during finger flexion
 - *extensor carpi radialis longus*: straightens wrist away from body: tilts hand to side toward body (i.e. extension and adduction of the wrist)
@@ -174,7 +177,7 @@ Muscles of the superficial posterior compartment of forearm. Each muscle is high
 3. Considering the muscles in {numref}`Figure %s <ZPEeWRuWdh>` and {numref}`Figure %s <jlCMu7lmVf>`, which do you think will be the best candidates to record from for this experiment? Explain your answer.
 4. Are there other places we could record that are not located in the forearm and would be activated?
 
-## Force and dynamometry
+### Force and dynamometry
 
 In physics, force is defined as “a push or pull on an object with a specific magnitude and direction” {cite:p}`physicsBook`, or “that which causes an object to accelerate” {cite:p}`serway2000physics`. But as the authors of Joint Structure and Function point out, “Although a force is most simply described as a push or a pull, it is also described as a “theoretical concept” because only its effects (acceleration) can be measured” {cite:p}`levangie2011joint`. This brings us to the well-known equation: $F = ma$. In other words, to calculate the force applied to a given object, we need to know the mass of that object and its acceleration, and take the product of the two. Force is measured in units of kg-m/sec{sup}`2`, or what in the International System of Units (SI) is called a newton (N) {cite:p}`serway2000physics`. Forces can be either external (acting from outside), or internal (produced within the body) {cite:p}`levangie2011joint`. Force generation in muscles is an example of an internal force. Consider the biceps brachii. In concentric contraction, the muscle shortens, thereby producing a force that pulls on the radius bone (via the tendon) and causes bending (flexion) at the elbow joint.
 
@@ -190,11 +193,11 @@ Tools for measuring grip and pinch strengths: (**1**) Jamar dynamometer; (**2**)
 
 Hand dynamometers vary in terms of the mechanism used to transmit and measure force — some use a spring, some are hydraulic, some are pneumatic {cite:p}`bergeron2024pressure`. According to [Vernier’s specifications](https://www.vernier.com/manuals/hd-bta/), the dynamometer we will use is a strain-gauge based isometric force sensor, but other models and types could be used to perform the same experiments.
 
-# Experimental protocol
+## Experimental protocol
 
 Before carrying out this practical, it is recommended that students perform (or at least read through) the practical described in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)to familiarize themselves with the recording equipment and software. Carry out the steps in stage 1 and 2 of the Ch. 1 experimental protocol to set up the recording device and test the EMG recordings before beginning the force protocols described below. Follow the instructions in [Vernier’s LabQuest® 2—User Manual](http://www2.vernier.com/manuals/labquest2_user_manual.pdf) to set up the recording interface, and their product page to set up the [hand dynamometer](https://www.vernier.com/manuals/hd-bta/).
 
-## Sustained contractions at one force level
+### Sustained contractions at one force level
 
  1. Place two surface electrodes over the forearm muscle of interest, in parallel with the muscle fibers, and one on the back of the hand or wrist to serve as the reference/ground; \[Based on the exercises in {numref}`Section %s <X19Qa0fb3o>`, we won’t name a specific muscle here (you need to determine which is best); You can also record from different muscles to compare their responses.\]
  2. Ask the volunteer to rest their arm on the table such that they are completely relaxed and the muscle being recorded is not generating tension
@@ -208,7 +211,7 @@ Before carrying out this practical, it is recommended that students perform (or 
 10. Think about how you would repeat this protocol but for other forearm muscles
 11. Repeat this protocol but with the hand in a horizontal instead of vertical position; Does it change the results? If so, how? Does it depend on the muscle recorded? Do you see any other muscles tensing?
 
-## Repeated contractions at varying force levels
+### Repeated contractions at varying force levels
 
 1. Maintain the recording and ground electrodes in the same places as in the activity above
 2. Follow the same instructions as above to ensure all devices are connected, working, and you can record simultaneously from the dynamometer and EMG devices
@@ -220,7 +223,7 @@ Before carrying out this practical, it is recommended that students perform (or 
 8. Repeat the test in descending, rather than ascending, order of force. Are the results different?
 
 
-## References
+### References
 
 ```{bibliography}
 :filter: docname in docnames
