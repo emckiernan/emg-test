@@ -184,7 +184,7 @@ Readers who don't have a GitHub account can still suggest a correction, through 
 
 #### What you see
 
-Within a minute, the suggestion appears in your repository's **Issues** tab like any other, posted by the bot account and marked "Enviada mediante el formulario, sin cuenta de GitHub". The bot checks it as usual, and you accept or reject it with `/aceptar` or `/rechazar`. The person who sent it gets no reply, because there's no account to notify.
+Within a minute, the suggestion appears in your repository's **Issues** tab like any other, posted under your GitHub account and marked "Enviada mediante el formulario, sin cuenta de GitHub". The bot checks it as usual, and you accept or reject it with `/aceptar` or `/rechazar`. The person who sent it gets no reply, because there's no account to notify.
 
 #### Configure the non-GitHub pathway
 
@@ -192,16 +192,16 @@ Within a minute, the suggestion appears in your repository's **Issues** tab like
 
 The form belongs to erin@orcaopen.org, with julieta@orcaopen.org as an editor.
 
-1. **Bot account.** Create a new GitHub account for the bot, for example `emg-book-bot`. Signed in as the bot, open https://github.com/settings/tokens/new, name the token, tick only **public_repo**, set an expiry date, click **Generate token** and copy it. GitHub shows it only once.
+1. **GitHub token.** Signed in to GitHub as yourself, open https://github.com/settings/personal-access-tokens/new. Give the token a name and an expiry date. Under **Repository access**, choose **Only select repositories** and pick `emg-test`. Under **Permissions → Repository permissions**, set **Issues** to **Read and write** and leave everything else at "No access". Click **Generate token** and copy it; GitHub shows it only once. This token can only open and comment on issues in this one repository, so it can't change the book.
 2. **Script.** Signed in to Google as erin@orcaopen.org, open https://script.google.com → **New project**. Replace the contents of `Code.gs` with the whole file [scripts/google-form-relay.gs](https://github.com/emckiernan/emg-test/blob/main/scripts/google-form-relay.gs), rename the project and save.
-3. **Token.** Click the gear icon (**Project Settings**), then **Script properties** → **Add script property**. Name: `GITHUB_TOKEN`. Value: the bot's token. Save.
+3. **Token.** Click the gear icon (**Project Settings**), then **Script properties** → **Add script property**. Name: `GITHUB_TOKEN`. Value: the token. Save.
 4. **Create the form.** Back in the editor (**< >** icon), select `setup` and click **▶ Run**. Approve the permissions. Google warns that the app isn't verified; click **Advanced** → **Go to … (unsafe)** → **Allow**. The log then shows three lines.
 5. **Check access.** Open the form editor link. Under **Publish**, set responders to anyone with the link. Under **Settings**, check that email collection, "limit to 1 response" and response editing are all off. Then open the public link in a private window: it must not ask you to sign in.
 6. **Share.** Add julieta@orcaopen.org as an editor of the form.
 7. **Turn the button on.** Send the log line that starts with `FORM_PREFILL` to Juli, who adds it to the site.
 8. **Test.** From a private window, send a suggestion through the form and check it appears in **Issues** within a minute.
 
-> If the bot's token expires or is deleted, the form keeps accepting answers, but no suggestions reach GitHub. Create a new token (step 1) and replace it in **Script properties** (step 3).
+> If the token expires or is deleted, the form keeps accepting answers, but no suggestions reach GitHub. Create a new token (step 1) and replace it in **Script properties** (step 3).
 
 ### Troubleshooting: The site does not show accepted suggestions
 
