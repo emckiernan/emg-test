@@ -4,7 +4,7 @@
 
 ## Before you start: One-time setup
 
-> **Try it before merging.** A complete working copy runs at https://thessaly.github.io/emg-test/ : both languages, the language menu, the **Sugerir corrección** button and this guide (at https://thessaly.github.io/emg-test/info/). Look around there first; nothing you do on it affects your repository. Suggestions sent from that copy go to Juli's test repository, not yours.
+> **Try it before merging.** A complete working copy runs at https://thessaly.github.io/emg-test/ : both languages, the language menu, the **Sugerir corrección** button and this guide (at https://thessaly.github.io/emg-test/info/). Look around there first; nothing you do on it affects your repository. Suggestions sent from that copy go to Juli's repository, not yours, so you won't be able to accept them or see what happens when one is accepted.
 
 Do these steps once, in order, at https://github.com/emckiernan/emg-test.
 
