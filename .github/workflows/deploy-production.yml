@@ -82,6 +82,9 @@ jobs:
       - name: Build HTML (Spanish)
         run: sphinx-build -b html -D language=es . _build/html/es
 
+      - name: Export translations for the "Sugerir corrección" button
+        run: python scripts/export_translations.py es _build/html/es
+
       - name: Archive built site as artifact
         uses: actions/upload-artifact@v4
         with:

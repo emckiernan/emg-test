@@ -10,6 +10,8 @@ What it touches:
 
 What it never touches:
   * entries that already have a non-fuzzy translation (human edits are kept)
+  * entries marked "reviewed" (accepted corrections): if their English changes, the reviewed
+    Spanish is kept and a "please re-check" comment is added instead of re-translating
   * entries that look like code, notebook output or metadata (left in English)
 
 Every machine-translated entry gets the translator comment "auto-translated: please review".
@@ -34,6 +36,8 @@ import polib
 LANG = sys.argv[1] if len(sys.argv) > 1 else "es"
 PO_GLOB = f"locale/{LANG}/LC_MESSAGES/*.po"
 MARK = "auto-translated: please review"
+REVIEWED = "reviewed"  # translator comment written when a suggested correction is accepted
+RECHECK = "English changed since review: please re-check"
 MAX_FAILURE_STREAK = 10  # give up early if the translation service is refusing us
 
 # --- what to protect from the translator -------------------------------------------------
@@ -134,7 +138,7 @@ def translate_one(tr, text, retries=3):
 def main():
     tr = None
     streak = 0
-    totals = {"done": 0, "failed": 0, "skipped": 0}
+    totals = {"done": 0, "failed": 0, "skipped": 0, "kept": 0}
     for path in sorted(glob.glob(PO_GLOB)):
         po = polib.pofile(path, wrapwidth=0)
         todo = [e for e in po if not e.obsolete and e.msgid and (not e.msgstr or "fuzzy" in e.flags)]
@@ -143,6 +147,15 @@ def main():
         print(f"{path}: {len(todo)} entries to translate")
         changed = False
         for e in todo:
+            if e.msgstr and REVIEWED in (e.tcomment or "").splitlines():
+                if "fuzzy" in e.flags:
+                    e.flags.remove("fuzzy")
+                if RECHECK not in e.tcomment:
+                    e.tcomment = e.tcomment + "\n" + RECHECK
+                print(f"    kept reviewed Spanish, English changed: {e.msgid[:60]!r}")
+                totals["kept"] += 1
+                changed = True
+                continue
             if should_skip(e.msgid):
                 totals["skipped"] += 1
                 continue
@@ -178,7 +191,7 @@ def main():
         if streak >= MAX_FAILURE_STREAK:
             break
     print(f"Translated {totals['done']}, kept in English {totals['skipped']} (code/metadata), "
-          f"failed {totals['failed']}")
+          f"failed {totals['failed']}, reviewed kept {totals['kept']}")
 
 
 if __name__ == "__main__":
