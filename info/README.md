@@ -20,7 +20,7 @@ The sections follow this order: how the setup works and what to know beforehand,
 
 > **Try it before merging.** A complete working copy runs at https://thessaly.github.io/emg-test/ : both languages, the language menu, the **Sugerir corrección** button and this guide (at https://thessaly.github.io/emg-test/info/). Look around there first; nothing you do on it affects your repository. Suggestions sent from that copy go to Juli's repository, not yours, so you won't be able to accept them or see what happens when one is accepted.
 
-Do these steps once, in order, at https://github.com/emckiernan/emg-test.
+Once you're done testing, you need to merge these changes to bring these functions into your own repository. Take the following steps to do so, once and in order, at https://github.com/emckiernan/emg-test.
 
 1. Merge the pull request that adds the translation setup.
 
@@ -35,6 +35,8 @@ Generate a DeepL key and add it to the repository:
 5. **Settings → Secrets and variables → Actions → New repository secret:** name it `DEEPL_API_KEY` and paste the key.
 6. Open the **Actions** tab, choose **Deploy to GitHub Pages (Production)**, then **Run workflow**. After about 5 minutes the site is online.
 7. To get an email for each new suggestion: click **Watch** at the top of the repository, then **Custom** and tick **Issues**.
+
+> **From here on, this guide assumes you have merged the changes and completed the steps above, and that you are working in your own repository.** The instructions below won't work until you do.
 
 ## Access the book
 
