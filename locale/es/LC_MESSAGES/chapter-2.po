@@ -20,9 +20,9 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.19.0\n"
 
-# auto-translated: please review
+# reviewed
 msgid "<mark>Analysis practical</mark>"
-msgstr "<mark>Análisis práctico</mark>"
+msgstr "<mark>Práctica de análisis</mark>"
 
 # auto-translated: please review
 msgid "Ch. 2: Graphing and visually exploring EMG data"
