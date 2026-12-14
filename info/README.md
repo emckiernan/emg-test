@@ -8,19 +8,19 @@
 
 Do these steps once, in order, at https://github.com/emckiernan/emg-test.
 
-- [ ] Merge the pull request that adds the translation setup.
+1. Merge the pull request that adds the translation setup.
 
 All the settings are under the Settings tab at the top of the repository:
 
-- [ ] **Settings → Pages:** under "Source", choose **GitHub Actions**.
-- [ ] **Settings → General → Features:** tick **Issues**. Suggestions arrive as issues.
+2. **Settings → Pages:** under "Source", choose **GitHub Actions**.
+3. **Settings → General → Features:** tick **Issues**. Suggestions arrive as issues.
 
 Generate a DeepL key and add it to the repository:
 
-- [ ] Create a free DeepL account at https://www.deepl.com/en/pro#developer (choose the free API plan) and copy the key from the "API Keys & Limits" page. It ends in `:fx`.
-- [ ] **Settings → Secrets and variables → Actions → New repository secret:** name it `DEEPL_API_KEY` and paste the key.
-- [ ] Open the **Actions** tab, choose **Deploy to GitHub Pages (Production)**, then **Run workflow**. After about 5 minutes the site is online.
-- [ ] To get an email for each new suggestion: click **Watch** at the top of the repository, then **Custom** and tick **Issues**.
+4. Create a free DeepL account at https://www.deepl.com/en/pro#developer (choose the free API plan) and copy the key from the "API Keys & Limits" page. It ends in `:fx`.
+5. **Settings → Secrets and variables → Actions → New repository secret:** name it `DEEPL_API_KEY` and paste the key.
+6. Open the **Actions** tab, choose **Deploy to GitHub Pages (Production)**, then **Run workflow**. After about 5 minutes the site is online.
+7. To get an email for each new suggestion: click **Watch** at the top of the repository, then **Custom** and tick **Issues**.
 
 ## Access the book
 
