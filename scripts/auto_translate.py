@@ -99,12 +99,22 @@ def should_skip(msgid):
 
 # --- translator ---------------------------------------------------------------------------
 def make_translator():
-    from deep_translator import DeeplTranslator, GoogleTranslator
+    from deep_translator import GoogleTranslator
 
     key = os.environ.get("DEEPL_API_KEY", "").strip()
     if key:
+        # Official client: sends the key in the Authorization header (DeepL no longer accepts
+        # deep-translator's auth_key query parameter) and picks the Free/Pro endpoint from the key.
+        import deepl
+
+        client = deepl.DeepLClient(key)
+
+        class DeepL:
+            def translate(self, text):
+                return client.translate_text(text, source_lang="EN", target_lang=LANG.upper()).text
+
         print("Using DeepL")
-        return DeeplTranslator(api_key=key, source="en", target=LANG, use_free_api=key.endswith(":fx"))
+        return DeepL()
     print("Using Google Translate")
     return GoogleTranslator(source="en", target=LANG)
 

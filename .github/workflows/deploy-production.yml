@@ -45,7 +45,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt
-          pip install sphinx-intl polib deep-translator
+          pip install sphinx-intl polib deep-translator deepl
 
       - name: Extract English text (.pot files)
         run: sphinx-build -b gettext -D nb_execution_mode=off . _build/gettext
