@@ -95,15 +95,13 @@ Don't modify the other files, as they keep the site and the translations running
 emg-test/
 ├── intro.md               ✏️ Home page of the book
 ├── chapter-1.md           ✏️ Chapters, in English
-├── chapter-2.ipynb        ✏️ (chapters 2 and 8 are Jupyter notebooks)
-├── chapter-3.md … chapter-10.md  ✏️ The other chapters (chapter 8 is chapter-8.ipynb)
+├── chapter-2.ipynb        ✏️ (chapters 2, 3, 5 and 8 are Jupyter notebooks)
+├── chapter-3.ipynb … chapter-10.md  ✏️ The other chapters
 ├── images/                ✏️ Figures used in the chapters
 ├── references.bib         ✏️ Bibliography (citations)
 ├── _toc.yml               ✏️ Order of chapters in the menu
 │
 ├── locale/es/LC_MESSAGES/    Spanish translations, one file per page (managed by the bot)
-├── chapter-3_files/          Figures generated from chapter 3's code
-├── chapter-5_files/          Figures generated from chapter 5's code
 │
 ├── .github/
 │   ├── workflows/            Automatic jobs: build and publish the site, handle suggestions
@@ -117,6 +115,8 @@ emg-test/
 ├── info/                     This guide (also online at https://emckiernan.github.io/emg-test/info/)
 └── README.md                 Notes for developers
 ```
+
+The notebooks (chapters 2, 3, 5 and 8) keep their results, including the plots, inside the file. The site shows those saved results and does not run the code. To update a result, run the notebook on your computer with its recordings (in [emckiernan/electrophys](https://github.com/emckiernan/electrophys) and [emckiernan/emg-book](https://github.com/emckiernan/emg-book)), save it with its outputs, and upload the new file.
 
 To add a new chapter, create its file next to the others and add its name to `_toc.yml` in the place it should appear.
 
