@@ -121,9 +121,9 @@ msgstr "[Cap. 10: Instrumentación de una prótesis mioeléctrica sencilla](chap
 msgid "Educational specifications"
 msgstr "Requisitos educativos"
 
-# auto-translated: please review
+# reviewed
 msgid "**Level of study**: Undergraduate"
-msgstr "**Nivel de estudios**: Grado"
+msgstr "**Nivel de estudios**: Licenciatura"
 
 # auto-translated: please review
 msgid "**Degree programs**: Biology, Biomedical Engineering or Physics, Medicine, Physiology, other applied or interdisciplinary programs (e.g. Applied Mathematics)"
