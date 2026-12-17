@@ -73,13 +73,13 @@ basics](chapter-1.md)
 data](chapter-2.ipynb)
 
 [Ch. 3: Filtering, processing, and analyzing EMG
-data](chapter-3.md)
+data](chapter-3.ipynb)
 
 [Ch. 4: Using EMG to measure muscle
 fatigue](chapter-4.md)
 
 [Ch. 5: Quantifying muscle fatigue from EMG
-data](chapter-5.md)
+data](chapter-5.ipynb)
 
 [Ch. 6: Dual EMG recordings of muscle
 pairs](chapter-6.md)

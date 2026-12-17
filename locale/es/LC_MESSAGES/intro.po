@@ -86,16 +86,16 @@ msgid "[Ch. 2: Graphing and visually exploring EMG data](chapter-2.ipynb)"
 msgstr "[Cap. 2: Representación gráfica y exploración visual de los datos de EMG](chapter-2.ipynb)"
 
 # auto-translated: please review
-msgid "[Ch. 3: Filtering, processing, and analyzing EMG data](chapter-3.md)"
-msgstr "[Cap. 3: Filtrado, procesamiento y análisis de datos EMG](chapter-3.md)"
+msgid "[Ch. 3: Filtering, processing, and analyzing EMG data](chapter-3.ipynb)"
+msgstr "[Cap. 3: Filtrado, procesamiento y análisis de datos EMG](chapter-3.ipynb)"
 
 # auto-translated: please review
 msgid "[Ch. 4: Using EMG to measure muscle fatigue](chapter-4.md)"
 msgstr "[Cap. 4: Uso del EMG para medir la fatiga muscular](chapter-4.md)"
 
 # auto-translated: please review
-msgid "[Ch. 5: Quantifying muscle fatigue from EMG data](chapter-5.md)"
-msgstr "[Cap. 5: Cuantificación de la fatiga muscular a partir de datos de EMG](chapter-5.md)"
+msgid "[Ch. 5: Quantifying muscle fatigue from EMG data](chapter-5.ipynb)"
+msgstr "[Cap. 5: Cuantificación de la fatiga muscular a partir de datos de EMG](chapter-5.ipynb)"
 
 # auto-translated: please review
 msgid "[Ch. 6: Dual EMG recordings of muscle pairs](chapter-6.md)"
