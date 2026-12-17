@@ -36,7 +36,7 @@ templates_path = ['_templates']
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This pattern also affects html_static_path and html_extra_path.
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '**.ipynb_checkpoints', '.venv/**']
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '**.ipynb_checkpoints', '.venv/**', 'info/**']  # info/ = owner's guide, published separately
 
 # -- Options for HTML output -------------------------------------------------
 
@@ -50,14 +50,21 @@ html_title = 'Open-source course in muscle physiology & EMG'
 # so a file named "default.css" will overwrite the builtin "default.css".
 html_static_path = ['_static']
 html_css_files = ['custom.css']
+html_js_files = [('suggest.js', {'defer': 'defer'}), ('sidebar-toggle-fix.js', {'defer': 'defer'})]  # 'Sugerir corrección' button (Spanish pages only)
 
 html_theme_options = {
-    'repository_url': 'https://github.com/thessaly/emg-test',
-    'repository_branch': 'master',
+    'repository_url': 'https://github.com/emckiernan/emg-test',
+    'repository_branch': 'main',
     'use_repository_button': True,
     'use_issues_button': True,
     'home_page_in_navbar': False,
+    'footer_content_items': ['extra-footer.html'],  # credits below replace the theme's "By <author>" line
     'extra_footer': '''
+        <style>html[lang^="es"] .credit-en, html:not([lang^="es"]) .credit-es {display: none;}</style>
+        <p class="credits">
+          <span class="credit-en">Content: Erin McKiernan · Bilingual web edition: Julieta Arancio, built with the help of Claude (Anthropic) · Spanish text machine-translated with DeepL and corrected by readers</span>
+          <span class="credit-es">Contenido: Erin McKiernan · Edición web bilingüe: Julieta Arancio, desarrollada con ayuda de Claude (Anthropic) · Texto en español traducido automáticamente con DeepL y corregido por los lectores</span>
+        </p>
         <div class="copyright-license">
         <br>
         <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://licensebuttons.net/l/by/4.0/88x31.png"></a>
@@ -89,7 +96,7 @@ myst_enable_extensions = [
 
 # -- Notebook execution ------------------------------------------------------
 
-nb_execution_mode = 'force'
+nb_execution_mode = 'off'  # show the outputs saved in the notebooks; the data files are not in this repository
 nb_execution_timeout = 30
 
 # -- BibTeX configuration ----------------------------------------------------

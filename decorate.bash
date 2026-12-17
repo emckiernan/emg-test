@@ -82,6 +82,25 @@ cat > "$css_temp" << 'EOF'
   margin-left: 5px;
   font-size: 12px;
 }
+/* open on tap as well as hover (phones have no hover) */
+.menu .current-item:focus-within .sub-menu {
+  display: block;
+}
+/* phones and narrow windows: the top bar holds the menu buttons, so sit bottom-left instead */
+@media (max-width: 959.98px) {
+  .langcenter {
+    top: auto;
+    right: auto;
+    bottom: 1rem;
+    left: 1rem;
+  }
+  .menu .sub-menu {
+    top: auto;
+    bottom: 100%;
+    right: auto;
+    left: 0;
+  }
+}
 </style>
 EOF
 
@@ -131,7 +150,8 @@ for html_f in $html_files; do
   tmpfile=$(mktemp)
   if grep -q '<body' "$html_f"; then
     awk '
-      /<body[^>]*>/ {
+      !done && /<body[^>]*>/ {
+        done = 1
         print
         while ((getline line < "'"$menu_temp"'") > 0) print line
         close("'"$menu_temp"'")

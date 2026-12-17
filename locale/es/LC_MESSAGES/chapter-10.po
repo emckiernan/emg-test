@@ -1,0 +1,586 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023
+# This file is distributed under the same license as the Open-source course
+# in muscle physiology & EMG package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Open-source course in muscle physiology & EMG\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 14:03+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: es <LL@li.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
+"Generated-By: Babel 2.19.0\n"
+
+# auto-translated: please review
+msgid "<mark>Experimental practical</mark>"
+msgstr "<mark>Práctica experimental</mark>"
+
+# auto-translated: please review
+msgid "Ch. 10: Instrumentation of a simple myoelectric prosthetic"
+msgstr "Cap. 10: Instrumentación de una prótesis mioeléctrica sencilla"
+
+# auto-translated: please review
+msgid "Overview"
+msgstr "Resumen"
+
+# auto-translated: please review
+msgid "In this laboratory practical, students will learn about the basic anatomy of the hand, and how the muscles and tendons of the hand work together to control its movement. Students will learn how to build a simple prosthetic hand from lightweight materials, how to connect this hand to a programmable interface, and how to control movement of the hand by feeding electromyographics signals from the bicep muscle through the interface. Overall, this practical will help students to better understand the biomechanics of one part of the musculoskeletal system, the instrumentation of simple prosthetics, and the relationship between electrical signals and movement. This practical could be carried out in multiple class sessions of variable durations, as students work to build the model hand, program the interface, and test it. Or, this could be done asynchronously as an assigned project. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)prior to this practical."
+msgstr "En esta práctica de laboratorio, los alumnos aprenderán la anatomía básica de la mano y cómo los músculos y tendones de la mano colaboran para controlar su movimiento. Los alumnos aprenderán a construir una prótesis de mano sencilla con materiales ligeros, a conectar dicha prótesis a una interfaz programable y a controlar el movimiento de la mano enviando señales electromiográficas del músculo bíceps a través de la interfaz. En general, esta práctica ayudará a los alumnos a comprender mejor la biomecánica de una parte del sistema musculoesquelético, el funcionamiento de las prótesis sencillas y la relación entre las señales eléctricas y el movimiento. Esta práctica podría llevarse a cabo en varias sesiones de clase de duración variable, a medida que los alumnos trabajan en la construcción de la mano modelo, la programación de la interfaz y su puesta a prueba. O bien, podría realizarse de forma asíncrona como proyecto asignado. Aunque no es necesario, se recomienda que los estudiantes realicen la práctica experimental del [Cap. 1: Fisiología muscular y conceptos básicos de EMG ](chapter-1.md) antes de esta práctica."
+
+# auto-translated: please review
+msgid "Learning objectives"
+msgstr "Objetivos de aprendizaje"
+
+# auto-translated: please review
+msgid "**Before** doing this lab, students should be able to:"
+msgstr "**Antes** de realizar este trabajo de laboratorio, los alumnos deberían ser capaces de:"
+
+# auto-translated: please review
+msgid "describe the structure and function of the main elements of the musculoskeletal system, including bones, joints, muscles, ligaments, and tendons"
+msgstr "describir la estructura y la función de los principales elementos del sistema musculoesquelético, incluidos los huesos, las articulaciones, los músculos, los ligamentos y los tendones"
+
+# auto-translated: please review
+msgid "explain the mechanisms of muscle contraction and force generation"
+msgstr "explicar los mecanismos de la contracción muscular y la generación de fuerza"
+
+# auto-translated: please review
+msgid "understand the basics of electromyography (EMG) recording"
+msgstr "comprender los fundamentos del registro electromiográfico (EMG)"
+
+# auto-translated: please review
+msgid "**During** this lab, students will:"
+msgstr "**Durante** esta sesión práctica, los alumnos:"
+
+# auto-translated: please review
+msgid "explore the basic anatomy of the hand, including the key muscles and tendons and how to represent these in the construction of a model hand"
+msgstr "explorar la anatomía básica de la mano, incluidos los músculos y tendones principales, y cómo representarlos en la construcción de un modelo de mano"
+
+# auto-translated: please review
+msgid "investigate the biomechanics of hand and finger movements"
+msgstr "investigar la biomecánica de los movimientos de la mano y los dedos"
+
+# auto-translated: please review
+msgid "learn about Arduino programming and how to control a servomotor"
+msgstr "aprender a programar con Arduino y a controlar un servomotor"
+
+# auto-translated: please review
+msgid "**After** doing this lab, students should be able to:"
+msgstr "**Tras** realizar este trabajo práctico, los alumnos deberán ser capaces de:"
+
+# auto-translated: please review
+msgid "describe the basic concepts underlying myoelectric prosthestic instrumentation"
+msgstr "describir los conceptos básicos en los que se basa la instrumentación protésica mioeléctrica"
+
+# auto-translated: please review
+msgid "generate ideas to improve the prosthetic design"
+msgstr "generar ideas para mejorar el diseño de las prótesis"
+
+# auto-translated: please review
+msgid "Equipment and materials"
+msgstr "Equipos y materiales"
+
+# auto-translated: please review
+msgid "[Muscle SpikerShield](https://docs.backyardbrains.com/retired/products/musclespikershieldbundle) (Backyard Brains)"
+msgstr "[Muscle SpikerShield](https://docs.backyardbrains.com/retired/products/musclespikershieldbundle) (Backyard Brains)"
+
+# auto-translated: please review
+msgid "9V battery with leash cable (to power, if no other power source connected)"
+msgstr "Pila de 9 V con cable de conexión (para alimentar el dispositivo, en caso de que no haya ninguna otra fuente de alimentación conectada)"
+
+# auto-translated: please review
+msgid "Round surface electrodes (any medical supply provider)"
+msgstr "Electrodos de superficie redondos (cualquier proveedor de material sanitario)"
+
+# auto-translated: please review
+msgid "Cable with alligator clips to connect electrodes to SpikerBox (Backyard Brains)"
+msgstr "Cable con pinzas cocodrilo para conectar los electrodos al SpikerBox (Backyard Brains)"
+
+# auto-translated: please review
+msgid "Cable to connect SpikerBox to a laptop computer (Backyard Brains)"
+msgstr "Cable para conectar el SpikerBox a un ordenador portátil (Backyard Brains)"
+
+# auto-translated: please review
+msgid "Computer with open-source [Arduino software](https://docs.arduino.cc/software) installed"
+msgstr "Ordenador con el software de código abierto [Arduino software](https://docs.arduino.cc/software)] instalado"
+
+# auto-translated: please review
+msgid "Alcohol and cotton swabs to help remove electrodes after recording (optional)"
+msgstr "Alcohol y bastoncillos de algodón para ayudar a retirar los electrodos tras el registro (opcional)"
+
+# auto-translated: please review
+msgid "Cardboard, or other lightweight material, that can be cut into shape and is flexible"
+msgstr "Cartón u otro material ligero que se pueda recortar a medida y sea flexible"
+
+# auto-translated: please review
+msgid "Heavy-duty threads, each approximately 30 cm long (x5)"
+msgstr "Hilos de gran resistencia, cada uno de unos 30 cm de largo (x5)"
+
+# auto-translated: please review
+msgid "Glue, tape, or staples and stapler (depending on preferred method for fixing threads)"
+msgstr "Pegamento, cinta adhesiva o grapas y grapadora (dependiendo del método que prefieras para fijar los hilos)"
+
+# auto-translated: please review
+msgid "Silicon glue and glue gun"
+msgstr "Pegamento de silicona y pistola de pegamento"
+
+# auto-translated: please review
+msgid "Servomotor (MG995, or similar model)"
+msgstr "Servomotor (MG995 o modelo similar)"
+
+# auto-translated: please review
+msgid "Other indications: Wear loose clothing to permit electrode placement"
+msgstr "Otras indicaciones: Lleva ropa holgada para facilitar la colocación de los electrodos."
+
+# auto-translated: please review
+msgid "Background"
+msgstr "Antecedentes"
+
+# auto-translated: please review
+msgid "Limb loss and myoelectric prostheses"
+msgstr "Pérdida de una extremidad y prótesis mioeléctricas"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "Every year, thousands of people worldwide undergo amputation of limbs due to trauma, vascular complications, and disease, among other causes. A 2008 study estimated that, as of 2005, around 1.6 million people in the U.S. were living with limb loss, of which over 500,000 were designated as loss of an upper limb including hands and fingers {cite:p}`ziegler2008estimating`. Those numbers were projected to double by the year 2050. A more recent 2024 study estimated that the total in the U.S was now over 2.3 million, saying this number would double by 2050 and increase 145% by 2060 {cite:p}`rivera2024estimating`."
+msgstr "Cada año, miles de personas en todo el mundo se someten a una amputación de una extremidad debido a traumatismos, complicaciones vasculares y enfermedades, entre otras causas. Un estudio de 2008 estimó que, en 2005, alrededor de 1,6 millones de personas en EE. UU. vivían con la pérdida de una extremidad, de las cuales más de 500 000 presentaban la pérdida de una extremidad superior, incluidas las manos y los dedos {cite:p}`ziegler2008estimating`. Se preveía que esas cifras se duplicaran para el año 2050. Un estudio más reciente, de 2024, estimaba que el total en EE. UU. superaba ya los 2,3 millones, y señalaba que esta cifra se duplicaría para 2050 y aumentaría un 145 % para 2060 {cite:p}`rivera2024estimating`."
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "For those living with limb loss, a prosthesis (artificial limb) can help them to regain function and independence. There exist different types of prostheses, ranging from simply aesthetic to varying degrees of functionality {cite:p}`maat2018passive, ten20173d`. Some of the most promising are myoelectric prostheses, which use electromyogram (EMG) signals recorded from skeletal muscles to control movements of the artificial limb {cite:p}`geethanjali2016myoelectric, iqbal2018review, igual2019myoelectric`. While the idea for these devices was first proposed in the late 1940s, huge leaps have been made in recent years due to advances in areas like sensor technology and machine learning. In general, such devices include: (1) a **detection** step, during which the EMG signal is recorded, (2) a **processing** step, during which certain features of the EMG signal are measured, extracted, or classified, and (3) a **control** step, during which these features are fed into a digital interface that is programmed to respond in prescribed ways to then send commands to the prosthetic limb. What often varies between different models is the complexity of the signal processing and the control mechanisms (reviewed in {cite:t}`geethanjali2016myoelectric`). The simple device we will build is based on a single.channel EMG with amplitude measurement fed into a servomotor. A more complex scheme can be seen in {numref}`Figure %s <w1uHQcGVm9>`."
+msgstr "Para las personas que han sufrido la pérdida de una extremidad, una prótesis (miembro artificial) puede ayudarles a recuperar la funcionalidad y la independencia. Existen diferentes tipos de prótesis, que van desde las meramente estéticas hasta las que ofrecen diversos grados de funcionalidad {cite:p}`maat2018passive, ten20173d`. Algunas de las más prometedoras son las prótesis mioeléctricas, que utilizan señales de electromiograma (EMG) registradas en los músculos esqueléticos para controlar los movimientos de la extremidad artificial {cite:p}`geethanjali2016myoelectric, iqbal2018review, igual2019myoelectric`. Aunque la idea de estos dispositivos se propuso por primera vez a finales de la década de 1940, en los últimos años se han dado grandes pasos gracias a los avances en áreas como la tecnología de sensores y el aprendizaje automático. En general, estos dispositivos incluyen: (1) una etapa de **detección**, durante la cual se registra la señal EMG, (2) una etapa de **procesamiento**, durante la cual se miden, extraen o clasifican determinadas características de la señal EMG, y (3) una etapa de **control**, durante la cual estas características se introducen en una interfaz digital programada para responder de formas predefinidas y, a continuación, enviar órdenes a la prótesis. Lo que suele variar entre los distintos modelos es la complejidad del procesamiento de la señal y los mecanismos de control (revisado en {cite:t}`geethanjali2016myoelectric`). El sencillo dispositivo que construiremos se basa en un EMG de un solo canal con medición de amplitud, cuya señal se envía a un servomotor. En {numref}`Figure %s <w1uHQcGVm9>` se puede ver un esquema más complejo."
+
+# auto-translated: please review
+msgid "“Action decoding paradigm” based on multi-channel EMG recordings used to control the digits of a prosthetic hand. Image credit: Krasoulis, A., Nazarpour, K. *Sci Rep* **10**, 16872 (2020). <https://doi.org/10.1038/s41598-020-72574-7>, CC BY."
+msgstr "«Paradigma de decodificación de acciones» basado en registros de EMG multicanal utilizados para controlar los dedos de una mano protésica. Crédito de la imagen: Krasoulis, A., Nazarpour, K. *Sci Rep* **10**, 16872 (2020). <https://doi.org/10.1038/s41598-020-72574-7>, CC BY."
+
+# auto-translated: please review
+msgid "Servomotors"
+msgstr "Servomotores"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "Myoelectric prosthetics require a motor to achieve movement of the artificial limb, and many designs use servomotors (‘servos’) {cite:p}`ten20173d`. According to *A Dictionary of Mechanical Engineering*, a servomechanism is “a control system for the position and time derivatives (for example, velocity) of a mechanical system using closed-loop control”, and a servomotor is “a rotational or translational motor…which serves to apply torque or force to a mechanical system” {cite:p}`escudier2019dictionary`. Servos have a number of advantages over other motor types, including their relatively small size, low cost, high speed, and precision control {cite:p}`bbclaw, ellis2012basics`."
+msgstr "Las prótesis mioeléctricas requieren un motor para lograr el movimiento de la extremidad artificial, y muchos diseños utilizan servomotores («servos») {cite:p}`ten20173d`. Según *A Dictionary of Mechanical Engineering*, un servomecanismo es «un sistema de control de la posición y las derivadas temporales (por ejemplo, la velocidad) de un sistema mecánico mediante control en bucle cerrado», y un servomotor es «un motor rotativo o traslatorio… que sirve para aplicar par o fuerza a un sistema mecánico» {cite:p}`escudier2019dictionary`. Los servos presentan una serie de ventajas frente a otros tipos de motores, entre las que se incluyen su tamaño relativamente pequeño, su bajo coste, su alta velocidad y su control de precisión {cite:p}`bbclaw, ellis2012basics`."
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Typically, servos have three cables, namely power, ground, and pulse (note the colors, as we will use these to connect the right cables to the right ports on the control board, see {numref}`Section %s <nK7MnuzzrL>`). The first two are self-explanatory given their names, while the last (pulse) refers to the cable that connects to the microcontroller (e.g. Arduino) generating the stimulus signal {cite:p}`bbclaw`. Many servos are controlled using Pulse Width Modulation (PWM). In a PWM system, a square-wave pulse is produced, and the duration (width) of the pulse determines how far the motor will rotate, i.e. the angle ({numref}`Figure %s <SUpFkoFTj4>`). Longer durations mean larger angles. In our model, the degree of rotation will determine the pull on the thread ‘tendons’ and thus how much the model hand closes."
+msgstr "Normalmente, los servos tienen tres cables: alimentación, masa y pulso (fíjate en los colores, ya que los utilizaremos para conectar los cables correctos a los puertos adecuados de la placa de control; véase {numref}`Section %s <nK7MnuzzrL>`). Los dos primeros se explican por sí mismos, dados sus nombres, mientras que el último (impulso) se refiere al cable que se conecta al microcontrolador (por ejemplo, Arduino) que genera la señal de estímulo {cite:p}`bbclaw`. Muchos servos se controlan mediante modulación por ancho de pulso (PWM). En un sistema PWM, se genera un pulso de onda cuadrada, y la duración (anchura) del pulso determina hasta qué punto girará el motor, es decir, el ángulo ({numref}`Figure %s <SUpFkoFTj4>`). Una mayor duración implica ángulos más amplios. En nuestro modelo, el grado de rotación determinará la tensión ejercida sobre los «tendones» de hilo y, por lo tanto, hasta qué punto se cerrará la mano del modelo."
+
+# auto-translated: please review
+msgid "Servomotor and PWM (Pulse Width Modulation). Image credit: Backyard Brains, <https://docs.backyardbrains.com/retired/experiments/MuscleSpikerShield_GripperHand>"
+msgstr "Servomotor y PWM (modulación por ancho de pulso). Crédito de la imagen: Backyard Brains, <https://docs.backyardbrains.com/retired/experiments/MuscleSpikerShield_GripperHand>"
+
+# auto-translated: please review
+msgid "Bones and joints of the human hand"
+msgstr "Huesos y articulaciones de la mano humana"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "If we want to model the human hand, it is necessary to first know its anatomy. The human hand has a complex skeletal structure, comprising 27 individual bones {cite:p}`panchal2013skeletal` (Fig. 1). Starting proximally, at the base of the hand, we have the 8 carpal bones which make up the wrist. Morphologically, the carpal bones are classified as short bones, with cuboid-like appearance {cite:p}`openStax_bones`. Short bones allow for some movement, but are more for structural support. Moving distally, we find the 5 metacarpal bones, which run through the palm area of the hand. Metacarpal bones are classified as long bones, and their primary function is to connect the wrist to the fingers. More distally still, we have the 14 phalanges, also classified as long bones and divided into the proximal, intermediate, and distal phalanges. Note that the thumb is the only digit which does not have an intermediate phalanx. Articulations of the different phalanges allow for gross motor movements such as grasping, as well as fine motor movements like playing the piano or threading a needle {cite:p}`duncan2013biomechanics`."
+msgstr "Si queremos modelar la mano humana, es necesario conocer primero su anatomía. La mano humana tiene una estructura ósea compleja, compuesta por 27 huesos individuales {cite:p}`panchal2013skeletal` (fig. 1). Empezando por la parte proximal, en la base de la mano, encontramos los 8 huesos carpianos que forman la muñeca. Desde el punto de vista morfológico, los huesos carpianos se clasifican como huesos cortos, con un aspecto similar al de un cuboide {cite:p}`openStax_bones`. Los huesos cortos permiten cierto movimiento, pero su función principal es el soporte estructural. Avanzando hacia la parte distal, encontramos los 5 huesos metacarpianos, que se extienden a lo largo de la palma de la mano. Los huesos metacarpianos se clasifican como huesos largos, y su función principal es conectar la muñeca con los dedos. Más distalmente aún, tenemos las 14 falanges, también clasificadas como huesos largos y divididas en falanges proximales, intermedias y distales. Cabe destacar que el pulgar es el único dedo que carece de falange intermedia. Las articulaciones de las diferentes falanges permiten realizar movimientos motores gruesos, como agarrar objetos, así como movimientos motores finos, como tocar el piano o enhebrar una aguja {cite:p}`duncan2013biomechanics`."
+
+# auto-translated: please review
+msgid "Bones and joints in the human hand. Image credit: Tavakoli, Batista, Sgrigna (2015) <http://dx.doi.org/10.3390/act5010001>"
+msgstr "Huesos y articulaciones de la mano humana. Crédito de la imagen: Tavakoli, Batista, Sgrigna (2015) <http://dx.doi.org/10.3390/act5010001>"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "Joints form where the different bones in the hand meet {cite:p}`tortora2018principles` (Fig. 1). The meeting points between the carpal and metacarpal bones are called the carpometacarpal (CMC) joints {cite:p}`panchal2013skeletal, ombregt2013applied`. These joints allow for movements like flexion, extension, and rotation of the hand. Where the proximal metacarpals and phalanges meet are known as the metacarpophalangeal (MCP) joints. The proximal interphalangeal (PIP) joints are where the proximal and intermediate phalanges meet. These joints allow you to bend (flex) your fingers at their midpoint. Both the MCP and PIP joints are important in actions such as forming a fist and gripping, and also participate in fine motor movements {cite:p}`duncan2013biomechanics`. Finally, where the intermediate and distal phalanges meet are the distal interphalangeal (DIP) joints. The DIP joints have much more restricted movement compared to the MCP and PIP joints, but do allow some flexion. Note that because the thumb lacks an intermediate phalanx {cite:p}`panchal2013skeletal`, it only has an interphalangeal (IP) joint where the proximal and distal phalanges meet (Fig. 1)."
+msgstr "Las articulaciones se forman en los puntos de unión entre los distintos huesos de la mano {cite:p}`tortora2018principles` (fig. 1). Los puntos de unión entre los huesos carpianos y metacarpianos se denominan articulaciones carpometacarpianas (CMC) {cite:p}`panchal2013skeletal, ombregt2013applied`. Estas articulaciones permiten movimientos como la flexión, la extensión y la rotación de la mano. Los puntos de unión entre los metacarpianos proximales y las falanges se conocen como articulaciones metacarpofalángicas (MCP). Las articulaciones interfalángicas proximales (PIP) son los puntos de unión entre las falanges proximales e intermedias. Estas articulaciones permiten doblar (flexionar) los dedos por su punto medio. Tanto las articulaciones MCP como las PIP son importantes en acciones como cerrar el puño y agarrar objetos, y también intervienen en los movimientos de motricidad fina {cite:p}`duncan2013biomechanics`. Por último, el punto de unión entre las falanges intermedias y distales son las articulaciones interfalángicas distales (DIP). Las articulaciones DIP tienen un movimiento mucho más limitado en comparación con las articulaciones MCP y PIP, pero sí permiten cierta flexión. Cabe señalar que, dado que el pulgar carece de falange intermedia {cite:p}`panchal2013skeletal`, solo cuenta con una articulación interfalángica (IP) en el punto de unión entre las falanges proximal y distal (fig. 1)."
+
+# auto-translated: please review
+msgid "Muscles of the human hand"
+msgstr "Músculos de la mano humana"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "The force required to move the bones of the hand is provided by skeletal muscles. These muscles can be divided into two main groups, those intrinsic and those extrinsic to the hand {cite:p}`tortora2018principles, ombregt2013applied, openStax_upper`."
+msgstr "La fuerza necesaria para mover los huesos de la mano la proporcionan los músculos esqueléticos. Estos músculos se pueden dividir en dos grupos principales: los intrínsecos y los extrínsecos a la mano {cite:p}`tortora2018principles, ombregt2013applied, openStax_upper`."
+
+# auto-translated: please review
+msgid "Intrinsic muscles of the hand"
+msgstr "Músculos intrínsecos de la mano"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "The intrinic muscles both arise from and terminate in the hand {cite:p}`tortora2018principles, ombregt2013applied, schreuders2007intrinsic, openStax_upper` (Fig. 2). They are classified into groups based on anatomical location and function."
+msgstr "Los músculos intrínsecos tienen su origen y su inserción en la mano {cite:p}`tortora2018principles, ombregt2013applied, schreuders2007intrinsic, openStax_upper` (fig. 2). Se clasifican en grupos según su ubicación anatómica y su función."
+
+# auto-translated: please review
+msgid "Thenar muscles:"
+msgstr "Músculos tenares:"
+
+# auto-translated: please review
+msgid "*abductor pollicis brevis*: abduction of the thumb (first digit) at the CMC joint, moving it away"
+msgstr "*abductor corto del pulgar*: abducción del pulgar (primer dedo) en la articulación CMC, alejándolo del cuerpo"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "from the palm at a 90{sup}`o` angle; participates in opposition and flexion of the thumb"
+msgstr "desde la palma, en un ángulo de 90{sup}`o`; interviene en la oposición y la flexión del pulgar"
+
+# auto-translated: please review
+msgid "*adductor pollicis*: adduction of the thumb at the CMC joint, moving it back towards the palm"
+msgstr "*aductor del pulgar*: aducción del pulgar en la articulación CMC, llevándolo hacia la palma de la mano"
+
+# auto-translated: please review
+msgid "*opponens pollicis*: flexion of the thumb at the CMC joint to produce opposition, where the"
+msgstr "*opponens pollicis*: flexión del pulgar en la articulación CMC para producir la oposición, en la que el"
+
+# auto-translated: please review
+msgid "thumb comes into contact with the other fingers"
+msgstr "el pulgar entra en contacto con los demás dedos"
+
+# auto-translated: please review
+msgid "*flexor pollicis brevis*: flexion of the thumb at the MCP joint"
+msgstr "*flexor corto del pulgar*: flexión del pulgar en la articulación metacarpofalángica"
+
+# auto-translated: please review
+msgid "Hypothenar muscles:"
+msgstr "Músculos hipotenares:"
+
+# auto-translated: please review
+msgid "*abductor digiti minimi*: abduction of the little finger (fifth digit) at the MCP joint, moving it"
+msgstr "*abductor del dedo meñique*: abducción del dedo meñique (quinto dedo) en la articulación metacarpofalángica, moviéndolo"
+
+# auto-translated: please review
+msgid "away from the ring finger (fourth digit)"
+msgstr "alejándose del dedo anular (cuarto dedo)"
+
+# auto-translated: please review
+msgid "*flexor digiti minimi brevis*: flexion of the little finger at the MCP joint"
+msgstr "*flexor corto del dedo meñique*: flexión del dedo meñique en la articulación metacarpofalángica"
+
+# auto-translated: please review
+msgid "*opponens digiti minimi*: flexion and rotation of the little finger at the CMC joint to bring it into"
+msgstr "*opponens digiti minimi*: flexión y rotación del dedo meñique en la articulación CMC para llevarlo a"
+
+# auto-translated: please review
+msgid "contact (opposition) with the thumb"
+msgstr "contacto (opuesta) con el pulgar"
+
+# auto-translated: please review
+msgid "Interosseous muscles:"
+msgstr "Músculos interóseos:"
+
+# auto-translated: please review
+msgid "*dorsal interossei*: abduction of the digits, spreading the fingers out and away from the midline;"
+msgstr "*músculos interóseos dorsales*: abducción de los dedos, separándolos y alejándolos de la línea media;"
+
+# auto-translated: please review
+msgid "participate in flexion of the MCP joints and extension of the PIP and DIP joints"
+msgstr "participan en la flexión de las articulaciones metacarpofalángicas (MCP) y en la extensión de las articulaciones interfalángicas proximales (PIP) e interfalángicas distales (DIP)"
+
+# auto-translated: please review
+msgid "*palmar interossei*: adduction of the digits, bringing the fingers toward the midline; participate"
+msgstr "*interóseos palmares*: aducción de los dedos, acercándolos hacia la línea media; participan"
+
+# auto-translated: please review
+msgid "in flexion of the MCP joints and extension of the PIP and DIP joints"
+msgstr "en flexión de las articulaciones metacarpofalángicas (MCP) y en extensión de las articulaciones interfalángicas proximales (PIP) e interfalángicas distales (DIP)"
+
+# auto-translated: please review
+msgid "Lumbricalis muscles:"
+msgstr "Músculos lumbricales:"
+
+# auto-translated: please review
+msgid "*I, II, III, IV*: together with the interosseous muscles, all four muscles participate in flexion of"
+msgstr "*I, II, III, IV*: junto con los músculos interóseos, estos cuatro músculos intervienen en la flexión de"
+
+# auto-translated: please review
+msgid "the MCP joints and extension of the IP joints of the 2nd through 5th digits, respectively"
+msgstr "las articulaciones MCP y la extensión de las articulaciones interfalángicas de los dedos II a V, respectivamente"
+
+# auto-translated: please review
+msgid "Intrinsic muscles of the hand. Image credit: OpenStax <https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs>"
+msgstr "Músculos intrínsecos de la mano. Crédito de la imagen: OpenStax <https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs>"
+
+# auto-translated: please review
+msgid "External muscles of the hand"
+msgstr "Músculos externos de la mano"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "The external muscles are those which originate outside the hand, primarily in the forearm, but insert into the hand {cite:p}`tortora2018principles, ombregt2013applied, openStax_upper` (Fig. 3)."
+msgstr "Los músculos externos son aquellos que se originan fuera de la mano, principalmente en el antebrazo, pero que se insertan en la mano {cite:p}`tortora2018principles, ombregt2013applied, openStax_upper` (fig. 3)."
+
+# auto-translated: please review
+msgid "The extrinsic flexors include:"
+msgstr "Entre los flexores extrínsecos se incluyen:"
+
+# auto-translated: please review
+msgid "*flexor carpi ulnaris*: flexion and adduction of the hand at the wrist"
+msgstr "*flexor cubital del carpo*: flexión y aducción de la mano a nivel de la muñeca"
+
+# auto-translated: please review
+msgid "*palmaris longus*: aids in flexion of the hand at the wrist"
+msgstr "*palmar largo*: ayuda a la flexión de la mano a nivel de la muñeca"
+
+# auto-translated: please review
+msgid "*flexor carpi radialis*: flexion and abduction of the hand at the wrist"
+msgstr "*flexor radial del carpo*: flexión y abducción de la mano a nivel de la muñeca"
+
+# auto-translated: please review
+msgid "*flexor digitorum superficialis*: flexion of the 2nd to 5th digits at the PIP and MCP joints (after"
+msgstr "*flexor superficial de los dedos*: flexión de los dedos II a V en las articulaciones interfalángicas proximales (PIP) y metacarpofalángicas (MCP) (después de"
+
+# auto-translated: please review
+msgid "flexion is initiated)"
+msgstr "(se inicia la flexión)"
+
+# auto-translated: please review
+msgid "*flexor digitorum profundus*: flexion of the 2nd to 5th digits at the DIP, PIP, and MCP joints"
+msgstr "*flexor profundo de los dedos*: flexión de los dedos II a V en las articulaciones DIP, PIP y MCP"
+
+# auto-translated: please review
+msgid "(after flexion is initiated)"
+msgstr "(una vez iniciada la flexión)"
+
+# auto-translated: please review
+msgid "*flexor pollicis longus*: flexion of the thumb at the IP and MCP joints"
+msgstr "*flexor largo del pulgar*: flexión del pulgar en las articulaciones interfalángicas (IP) y metacarpofalángicas (MCP)"
+
+# auto-translated: please review
+msgid "The extrinsic extensors include:"
+msgstr "Los extensores extrínsecos son:"
+
+# auto-translated: please review
+msgid "*extensor carpi radialis longus*: extension and abduction of the hand at the wrist"
+msgstr "*extensor radial largo del carpo*: extensión y abducción de la mano a nivel de la muñeca"
+
+# auto-translated: please review
+msgid "*extensor carpi radialis brevis*: extension and abduction of the hand at the wrist"
+msgstr "*extensor radial corto del carpo*: extensión y abducción de la mano a nivel de la muñeca"
+
+# auto-translated: please review
+msgid "*extensor digitorum*: extension of 2nd to 5th digits at the MCP and IP joints; wrist extension"
+msgstr "*extensor de los dedos*: extensión de los dedos II a V en las articulaciones metacarpofalángicas (MCP) e interfalángicas (IP); extensión de la muñeca"
+
+# auto-translated: please review
+msgid "*extensor digiti minimi*: extension of the little finger (5th digit) at the MCP and PIP joints"
+msgstr "*extensor del dedo meñique*: extensión del dedo meñique (5.º dedo) en las articulaciones metacarpofalángica (MCP) y interfalángica proximal (PIP)"
+
+# auto-translated: please review
+msgid "*extensor carpi ulnaris*: extends and adducts the hand at the wrist"
+msgstr "*extensor cubital del carpo*: extiende y adduce la mano a nivel de la muñeca"
+
+# auto-translated: please review
+msgid "*abductor pollicis longus*: abduction of the thumb and extension at the CMC joint"
+msgstr "*abductor largo del pulgar*: abducción del pulgar y extensión en la articulación CMC"
+
+# auto-translated: please review
+msgid "*extensor pollicis brevis*: extension of the thumb at the MCP joint"
+msgstr "*extensor pollicis brevis*: extensión del pulgar en la articulación metacarpofalángica"
+
+# auto-translated: please review
+msgid "*extensor pollicis longus*: extension of the thumb at the CMC and IP joints"
+msgstr "*extensor largo del pulgar*: extensión del pulgar en las articulaciones CMC e IP"
+
+# auto-translated: please review
+msgid "*extensor indicis*: extension of the index finger (2nd digit) at all joints"
+msgstr "*extensor del índice*: extensión del dedo índice (2.º dedo) en todas las articulaciones"
+
+# auto-translated: please review
+msgid "Some of the intrinsic and extrinsic muscles of the hand. Image credit: Backyard Brains <https://docs.backyardbrains.com/retired/experiments/RobotHand/>"
+msgstr "Algunos de los músculos intrínsecos y extrínsecos de la mano. Crédito de la imagen: Backyard Brains <https://docs.backyardbrains.com/retired/experiments/RobotHand/>"
+
+# auto-translated: please review
+msgid "Tendons of the hand"
+msgstr "Tendones de la mano"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "Tendons are collagenous fibers that connect muscles to bone {cite:p}`tortora2018principles`. When a muscle contraction occurs, the force generated is transmitted to the bones via the tendons {cite:p}`kirkendall1997function`. We can think of these tendons like cords; depending on where the cords insert, pulling on them will produce movement at different joints. Since they extend from the muscle, the corresponding tendons bear the same name as the muscle itself. Therefore, as we did with the muscles, we can classify the tendons based on whether they participate in flexion (bending) or extension (straightening). While in the previous section we looked at several different flexors and extensors, here we focus only on tendons that flex or extend the fingers."
+msgstr "Los tendones son fibras de colágeno que conectan los músculos con los huesos {cite:p}`tortora2018principles`. Cuando se produce una contracción muscular, la fuerza generada se transmite a los huesos a través de los tendones {cite:p}`kirkendall1997function`. Podemos imaginar estos tendones como cuerdas; dependiendo de dónde se inserten, al tirar de ellas se producirá movimiento en diferentes articulaciones. Dado que se extienden desde el músculo, los tendones correspondientes reciben el mismo nombre que el propio músculo. Por lo tanto, al igual que hicimos con los músculos, podemos clasificar los tendones en función de si participan en la flexión (doblar) o en la extensión (enderezar). Mientras que en la sección anterior analizamos varios flexores y extensores diferentes, aquí nos centramos únicamente en los tendones que flexionan o extienden los dedos."
+
+# auto-translated: please review
+msgid "Finger flexors"
+msgstr "Flexores de los dedos"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "The finger flexors run along the palmar side of the hand (Fig. 4), and include the flexor digitorum supercialis (FDS), flexor digitorum profundus (FDP), and flexor pollicis longus (FPL) tendons {cite:p}`tortora2018principles, ombregt2013applied`. All of these tendons extend from extrinsic muscles that originate in the forearm. Flexion of the 2nd through 5th digits is controlled by the FDS and FDP tendons, which insert at the base of the middle and distal phalanges, respectively. Additionally, two groups of intrinsic muscles aid in flexion of the 2nd to 5th digits: the lumbricalis and the interosseous muscles. The 1st digit (the thumb) is innervated by the FPL tendon. The thumb also has an additional flexor tendon, the flexor pollicis brevis (FPB), which extends from the intrinsic thenar muscle of the same name. Similarly, the 5th digit (the little finger) has an additional flexor tendon, the flexor digiti minimi brevis {cite:p}`tortora2018principles`."
+msgstr "Los flexores de los dedos discurren a lo largo de la cara palmar de la mano (fig. 4) e incluyen los tendones del flexor superficial de los dedos (FDS), del flexor profundo de los dedos (FDP) y del flexor largo del pulgar (FPL) {cite:p}`tortora2018principles, ombregt2013applied`. Todos estos tendones se extienden desde músculos extrínsecos que se originan en el antebrazo. La flexión de los dedos II a V está controlada por los tendones del FDS y del FDP, que se insertan en la base de las falanges medias y distales, respectivamente. Además, dos grupos de músculos intrínsecos colaboran en la flexión de los dedos II a V: los músculos lumbricales y los interóseos. El primer dedo (el pulgar) está inervado por el tendón del flexor poliartral del pulgar (FPL). El pulgar también cuenta con un tendón flexor adicional, el flexor corto del pulgar (FPB), que se origina en el músculo tenar intrínseco del mismo nombre. Del mismo modo, el quinto dedo (el meñique) cuenta con un tendón flexor adicional, el flexor brevis del meñique {cite:p}`tortora2018principles`."
+
+# auto-translated: please review
+msgid "Finger extensos"
+msgstr "Extensores de los dedos"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "The finger extensors run along the dorsal side of the hand (Fig. 4), and include the extensor digitorum communis (EDC), extensor digitorum minimi (EDM), extensor indicis proprius (EIP), extensor pollicis longus (EPL), and extensor pollicis brevis (EPB) tendons {cite:p}`tortora2018principles, ombregt2013applied`. All of these tendons extend from extrinsic muscles that originate in the forearm. Extension of the 2nd through 5th digits is controlled by EDC tendons, which insert into the extensor expansion of the middle and distal phalanges. Extension is also controlled in the 5th digit by the EDM tendon, in the 2nd digit by the EIP tendon, and in the 1st digit by both the EPL and EPB tendons. Additionally, the long part of the interosseous double tendon and the lumbricals insert into the extensor expansion to aid in extension of the IP joints {cite:p}`ombregt2013applied`."
+msgstr "Los extensores de los dedos discurren a lo largo de la cara dorsal de la mano (fig. 4) e incluyen el extensor común de los dedos (EDC), el extensor del dedo meñique (EDM), el extensor propio del índice (EIP), el extensor largo del pulgar (EPL), y el tendón del extensor corto del pulgar (EPB) {cite:p}`tortora2018principles, ombregt2013applied`. Todos estos tendones proceden de músculos extrínsecos que se originan en el antebrazo. La extensión de los dedos II a V está controlada por los tendones del EDC, que se insertan en la expansión extensora de las falanges medias y distales. La extensión también está controlada en el quinto dedo por el tendón del EDM, en el segundo dedo por el tendón del EIP y en el primer dedo por los tendones del EPL y del EPB. Además, la parte larga del tendón doble interóseo y los lumbricales se insertan en la expansión extensora para facilitar la extensión de las articulaciones interfalángicas {cite:p}`ombregt2013applied`."
+
+# auto-translated: please review
+msgid "Tendons of the hand. Dorsal (top left) and palmar (top right) views. From Gray’s Anatomy, via Wikimedia Commons, Public Domain. Bottom center: Drawing of a single finger, showing specific extensor and flexor tendons. Image credit: Sobotta’s Atlas and Text-book of Human Anatomy 1909, via Wikimedia Commons, Public Domain."
+msgstr "Tendones de la mano. Vistas dorsal (arriba a la izquierda) y palmar (arriba a la derecha). De «Anatomía de Gray», a través de Wikimedia Commons, dominio público. Centro inferior: Dibujo de un dedo, en el que se muestran los tendones extensores y flexores específicos. Crédito de la imagen: «Atlas y libro de texto de anatomía humana de Sobotta», 1909, a través de Wikimedia Commons, dominio público."
+
+# auto-translated: please review
+msgid "Study questions"
+msgstr "Preguntas del estudio"
+
+# auto-translated: please review
+msgid "On which side of the prosthetic hand do you need to place the threads if you want them to"
+msgstr "¿En qué lado de la mano protésica hay que colocar los hilos si se quiere que…"
+
+# auto-translated: please review
+msgid "act as finger flexor/extensor tendons?"
+msgstr "¿Actúan como tendones flexores o extensores de los dedos?"
+
+# auto-translated: please review
+msgid "Where should you fix the threads if you want them to flex/extend the MCP, PIP, or DIP joints?"
+msgstr "¿Dónde hay que fijar las roscas si se quiere que flexionen o extiendan las articulaciones MCP, PIP o DIP?"
+
+# auto-translated: please review
+msgid "Will you be able to accomplish individual control of the fingers and their different joints? If"
+msgstr "¿Serás capaz de controlar de forma independiente los dedos y sus distintas articulaciones? Si"
+
+# auto-translated: please review
+msgid "not, why? If so, how?"
+msgstr "¿No? ¿Por qué? Si es así, ¿cómo?"
+
+# auto-translated: please review
+msgid "Experimental procedure"
+msgstr "Procedimiento experimental"
+
+# auto-translated: please review
+msgid "Construct the lightweight model hand"
+msgstr "Construye la mano del modelo ligero"
+
+# auto-translated: please review
+msgid "On a 20 x 30 cm rectangular piece of cardboard or other lightweight material, trace your hand and a portion of the wrist and forearm with a pencil or pen"
+msgstr "En un trozo rectangular de cartón u otro material ligero de 20 x 30 cm, traza el contorno de tu mano y una parte de la muñeca y el antebrazo con un lápiz o un bolígrafo."
+
+# auto-translated: please review
+msgid "Using the traced shaped as a guide, cut out the cardboard hand, and label one side ’dorsal’ and the other side ’palmar’. Save the extra cardboard for later steps"
+msgstr "Utilizando la silueta trazada como guía, recorta la mano de cartón y escribe «dorsal» en un lado y «palmar» en el otro. Guarda el cartón sobrante para los pasos siguientes."
+
+# auto-translated: please review
+msgid "On the palmar side, draw horizontal lines on the fingers where the major MCP, DIP, and IP joints would be"
+msgstr "En la cara palmar, traza líneas horizontales en los dedos por donde se encontrarían las principales articulaciones metacarpofalángicas (MCP), distofalángicas (DIP) e interfalángicas (IP)."
+
+# auto-translated: please review
+msgid "Take the five pieces of thread (each approx. 30 cm length), and tape or glue one end of each thread to each of the distal fingertips"
+msgstr "Coge los cinco trozos de hilo (cada uno de unos 30 cm de longitud) y fija con cinta adhesiva o pegamento un extremo de cada hilo a cada una de las yemas de los dedos más alejadas."
+
+# auto-translated: please review
+msgid "Once each thread is fixed at the tip, run the threads down each corresponding finger on the palmar as if they were large, single tendons and staple (or otherwise fix) the threads where each joint is marked"
+msgstr "Una vez fijado cada hilo en la punta, haz que los hilos bajen por cada dedo correspondiente en la cara palmar, como si fueran tendones únicos y gruesos, y grapa (o fija de otro modo) los hilos en los puntos donde están marcadas las articulaciones."
+
+# auto-translated: please review
+msgid "An additional staple may be necessary further down the palm to better fix each thread"
+msgstr "Puede que sea necesario colocar otra grapa más abajo en la palma para fijar mejor cada hilo."
+
+# auto-translated: please review
+msgid "Depending on the consistency of the cardboard, the hand may need reinforcement in key places. If so, use the remaining cardboard and cut rectangular strips slightly less than the width and length of each finger and a larger rectangle about the size of the palm. Glue these to the dorsal side of the hand"
+msgstr "Dependiendo de la resistencia del cartón, puede que sea necesario reforzar la mano en algunos puntos clave. En ese caso, utiliza el cartón que te quede y corta unas tiras rectangulares ligeramente más estrechas que el ancho y la longitud de cada dedo, así como un rectángulo más grande, más o menos del tamaño de la palma. Pégalas en la parte dorsal de la mano."
+
+# auto-translated: please review
+msgid "Connect the motor"
+msgstr "Conecta el motor"
+
+# auto-translated: please review
+msgid "At the base of the cardboard forearm, cut a rectangular hole with the dimensions of the servomotor MG995 (approximately 20 x 40mm for that model, but exact size may vary)"
+msgstr "En la base del antebrazo de cartón, recorta un agujero rectangular con las dimensiones del servomotor MG995 (aproximadamente 20 x 40 mm para ese modelo, aunque el tamaño exacto puede variar)."
+
+# auto-translated: please review
+msgid "Insert the servomotor into the hole in the model hand, and fix it in place using the silicon glue and gun"
+msgstr "Introduce el servomotor en el orificio de la mano del modelo y fíjalo en su sitio con pegamento de silicona y una pistola de pegamento."
+
+# auto-translated: please review
+msgid "Run the loose end of each thread down to the base of the hand and connect them to propeller on the servomotor. Leave some but not too much slack in the threads, and readjust as needed"
+msgstr "Pasa el extremo suelto de cada hilo hasta la base de la mano y únelos a la hélice del servomotor. Deja algo de holgura en los hilos, pero no demasiada, y reajústalos según sea necesario."
+
+# auto-translated: please review
+msgid "Connect the cables on the servomotor to the Muscle SpikerShield, following the color code on the board"
+msgstr "Conecta los cables del servomotor al Muscle SpikerShield, siguiendo el código de colores de la placa."
+
+# auto-translated: please review
+msgid "Cardboard model hand, showing the dorsal (left) and palmar (right) sides. Yellow threads represent tendons that run down each finger to the black rectangular servomotor at the base. Image credit: Daniel Gómez Pérez"
+msgstr "Maqueta de mano de cartón, en la que se aprecian la cara dorsal (izquierda) y la palmar (derecha). Los hilos amarillos representan los tendones que discurren por cada dedo hasta el servomotor rectangular negro situado en la base. Crédito de la imagen: Daniel Gómez Pérez"
+
+# auto-translated: please review
+msgid "Program the Arduino"
+msgstr "Programar el Arduino"
+
+# auto-translated: please review
+msgid "Connect the Muscle SpikerShield to your computer using the blue USB cable provided"
+msgstr "Conecta el Muscle SpikerShield al ordenador mediante el cable USB azul que se incluye"
+
+# auto-translated: please review
+msgid "Open the Arduino software (free downloads at <https://docs.arduino.cc/software>)"
+msgstr "Abre el software de Arduino (descargas gratuitas en <https://docs.arduino.cc/software>)"
+
+# auto-translated: please review
+msgid "From the ‘Tools’ menu, select the board ‘Arduino Uno’ and the port in which the device is connected to the your computer"
+msgstr "En el menú «Herramientas», selecciona la placa «Arduino Uno» y el puerto al que está conectado el dispositivo a tu ordenador"
+
+# auto-translated: please review
+msgid "In the program terminal, write the code that will be used to configure the interface and allow it to transmit electrical signals generated in the muscle to move the servomotor. Full code is provided by Backyard Brains at <https://docs.backyardbrains.com/retired/experiments/MuscleSpikerShield_GripperHand>"
+msgstr "En la terminal del programa, escribe el código que se utilizará para configurar la interfaz y permitir que transmita las señales eléctricas generadas en el músculo para mover el servomotor. Backyard Brains proporciona el código completo en <https://docs.backyardbrains.com/retired/experiments/MuscleSpikerShield_GripperHand>."
+
+# auto-translated: please review
+msgid "Once the code is written, compile and upload it to the Arduino board"
+msgstr "Una vez escrito el código, compílalo y cárgalo en la placa Arduino."
+
+# auto-translated: please review
+msgid "Set up EMG recording and interface"
+msgstr "Configuración del registro EMG y de la interfaz"
+
+# auto-translated: please review
+msgid "Place two round surface electrodes over the biceps muscle, a few centimeters apart and aligned in parallel with the muscle fibers"
+msgstr "Coloca dos electrodos de superficie redondos sobre el músculo bíceps, separados unos centímetros entre sí y alineados en paralelo con las fibras musculares."
+
+# auto-translated: please review
+msgid "Hold the black alligator clip (reference) in your hand, or connect it to another surface electrode on the back of your hand or wrist"
+msgstr "Sujeta con la mano la pinza de cocodrilo negra (referencia) o conéctala a otro electrodo de superficie situado en el dorso de la mano o en la muñeca."
+
+# auto-translated: please review
+msgid "Connect each of the red alligator clips on the end of the orange cable to one of the muscle surface electrodes. Make sure the metal clips do not touch and try to avoid entangling the cables"
+msgstr "Conecta cada una de las pinzas cocodrilo rojas situadas en el extremo del cable naranja a uno de los electrodos musculares superficiales. Asegúrate de que las pinzas metálicas no se toquen e intenta evitar que los cables se enreden."
+
+# auto-translated: please review
+msgid "If necessary, the EMG recording can be quickly tested using the Muscle SpikerBox and a smartphone (see [Ch. 1: Muscle physiology and EMG basics](chapter-1.md))"
+msgstr "Si es necesario, el registro EMG se puede comprobar rápidamente utilizando el Muscle SpikerBox y un smartphone (véase [Cap. 1: Fisiología muscular y conceptos básicos del EMG](chapter-1.md))"
+
+# auto-translated: please review
+msgid "Plug the orange cable into its port on the SpikerShield"
+msgstr "Conecta el cable naranja a su puerto en el SpikerShield"
+
+# auto-translated: please review
+msgid "Connect one 9V battery to the board using its adapter in the black connector, and connect another battery to the Arduino"
+msgstr "Conecta una pila de 9 V a la placa utilizando su adaptador en el conector negro, y conecta otra pila al Arduino."
+
+# auto-translated: please review
+msgid "Contractions and model hand movement"
+msgstr "Contracciones y movimientos de las manos de la modelo"
+
+# auto-translated: please review
+msgid "The volunteer can begin performing bicep contractions"
+msgstr "El voluntario puede empezar a realizar contracciones del bíceps"
+
+# auto-translated: please review
+msgid "The servomotor should move with each contraction, with the extent of its movement depend on the strength of the EMG signal, i.e. the force exerted."
+msgstr "El servomotor debería moverse con cada contracción, y la amplitud de su movimiento debería depender de la intensidad de la señal EMG, es decir, de la fuerza ejercida."
+
+# auto-translated: please review
+msgid "Try perform contractions of varying intensity and observe which LEDs light up and how much movement is achieved in the model hand."
+msgstr "Intenta realizar contracciones de diferente intensidad y observa qué LED se encienden y cuánto movimiento se consigue en la mano del modelo."
+
+# auto-translated: please review
+msgid "**Next steps:** Think about how you would re-design the hand to have both flexors and extensors (this model has only flexors and extension is passive). Think about other ways you could improve the design, see for example this model from Backyard Brains <https://docs.backyardbrains.com/retired/experiments/diyneuroprosthetic>. Or, if you have access to a 3D printer, here’s another interesting design <https://www.instructables.com/Servo-Controlled-Prosthetic-Hand/>."
+msgstr "**Próximos pasos:** Piensa en cómo rediseñarías la mano para que tuviera tanto flexores como extensores (este modelo solo tiene flexores y la extensión es pasiva). Piensa en otras formas en las que podrías mejorar el diseño; fíjate, por ejemplo, en este modelo de Backyard Brains <https://docs.backyardbrains.com/retired/experiments/diyneuroprosthetic>. O, si tienes acceso a una impresora 3D, aquí tienes otro diseño interesante: <https://www.instructables.com/Servo-Controlled-Prosthetic-Hand/>."
+
+# auto-translated: please review
+msgid "References"
+msgstr "Referencias"

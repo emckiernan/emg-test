@@ -22,13 +22,18 @@ oxa: oxa:EPpXta8zJdzN048lz8AR/DIygfLcJx0B6YlWQvuBE
 keywords: []
 ---
 
+<mark>Experimental practical</mark>
+
+# Ch. 9: Recording respiration with EMG and spirometry
+
+
 +++ {"oxa":"oxa:EPpXta8zJdzN048lz8AR/CpytA3QTKqiMyQruJZP1.6","tags":[]}
 
-# Overview
+## Overview
 
-In this experimental practical, students use a spirometer to record the volume of air inhaled and exhaled during normal and forced respiration while simultaneously recording EMGs from respiratory muscles. Overall, this practical helps students to understand the mechanics of respiration, and comprehend the relationship between electrical activation of respiratory muscles and the volume of air inhaled or exhaled. The duration of this practical can vary from 1-2 hours, depending on the complexity of the breathing sequences studied and the number of different respiratory muscles recorded. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](oxa:EPpXta8zJdzN048lz8AR/hZTnTYzQR5EQmCKX51Wj "Ch. 1: Muscle physiology and EMG  basics ")prior to this practical.
+In this experimental practical, students use a spirometer to record the volume of air inhaled and exhaled during normal and forced respiration while simultaneously recording EMGs from respiratory muscles. Overall, this practical helps students to understand the mechanics of respiration, and comprehend the relationship between electrical activation of respiratory muscles and the volume of air inhaled or exhaled. The duration of this practical can vary from 1-2 hours, depending on the complexity of the breathing sequences studied and the number of different respiratory muscles recorded. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)prior to this practical.
 
-# Learning objectives
+## Learning objectives
 
 **Before** doing this lab, students should be able to:
 
@@ -52,7 +57,7 @@ In this experimental practical, students use a spirometer to record the volume o
 - explain the relationship between contraction of respiratory muscles and volume changes
 - design additional experiments to investigate how respiration changes under different conditions
 
-# Equipment
+## Equipment
 
 **For spirometry:**
 
@@ -78,19 +83,19 @@ In this experimental practical, students use a spirometer to record the volume o
 - Alcohol and cotton swabs to help remove electrodes after recording (optional)
 - Other indications: Wear loose clothing to permit electrode placement.
 
-# Background
+## Background
 
-## Types of respiration
+### Types of respiration
 
-Respiration can be divided into two types depending on the effort exerted and the muscles involved: (1) normal respiration (eupnea), which is carried out under resting conditions, and (2) forced respiration (hyperpnea), which occurs when the oxygen demand of the body increases, for example, during exercise {cite:p}`openStax_breathing; whited2023respir` . Normal inhalation is an active process during which primary inspiratory muscles (see below) activate. Normal exhalation is a passive process during which the lungs return to their resting position due to elastic recoil. Forced inhalation involves extra effort to bring more than the normal volume of air into the lungs, and requires the activation of additional muscle groups. Forced exhalation, unlike normal exhalation, is an active process which requires the activation of select muscles to compress the thoracic cavity and lungs beyond the point of normal elastic recoil and push additional air out of the lungs {cite:p}`openStax_breathing`.
+Respiration can be divided into two types depending on the effort exerted and the muscles involved: (1) normal respiration (eupnea), which is carried out under resting conditions, and (2) forced respiration (hyperpnea), which occurs when the oxygen demand of the body increases, for example, during exercise {cite:p}`openStax_breathing, whited2023respir` . Normal inhalation is an active process during which primary inspiratory muscles (see below) activate. Normal exhalation is a passive process during which the lungs return to their resting position due to elastic recoil. Forced inhalation involves extra effort to bring more than the normal volume of air into the lungs, and requires the activation of additional muscle groups. Forced exhalation, unlike normal exhalation, is an active process which requires the activation of select muscles to compress the thoracic cavity and lungs beyond the point of normal elastic recoil and push additional air out of the lungs {cite:p}`openStax_breathing`.
 
-## Respiratory muscles and the mechanics of respiration
+### Respiratory muscles and the mechanics of respiration
 
 The muscles involved in respiration can be classified as either primary or accessory, depending on whether they are activated during normal or forced respiration, respectively {cite:p}`sieck2013mechanical`.
 
-### Primary respiratory muscles
+#### Primary respiratory muscles
 
-The primary inspiratory muscles are the diaphragm and the external intercostals (Fig 1) {cite:p}`sieck2013mechanical; openStax_breathing`. The diaphragm contracts, moving downward to increase the volume of the thoracic cavity in the vertical axis. The external intercostals contract, pulling the rib cage up and out to expand the thoracic cavity in the anterior to posterior axis. During exhalation, the diaphragm and the external intercostals simply relax, returning to their resting positions due to the elastic recoil properties of the lungs and decreasing the volume of the thoracic cavity. Thus, normal inhalation is an active process that requires the activation of the diaphragm and external intercostals, while normal exhalation is a passive process that involves muscle relaxation and elastic recoil of the lungs {cite:p}`sieck2013mechanical; openStax_breathing`.
+The primary inspiratory muscles are the diaphragm and the external intercostals (Fig 1) {cite:p}`sieck2013mechanical, openStax_breathing`. The diaphragm contracts, moving downward to increase the volume of the thoracic cavity in the vertical axis. The external intercostals contract, pulling the rib cage up and out to expand the thoracic cavity in the anterior to posterior axis. During exhalation, the diaphragm and the external intercostals simply relax, returning to their resting positions due to the elastic recoil properties of the lungs and decreasing the volume of the thoracic cavity. Thus, normal inhalation is an active process that requires the activation of the diaphragm and external intercostals, while normal exhalation is a passive process that involves muscle relaxation and elastic recoil of the lungs {cite:p}`sieck2013mechanical, openStax_breathing`.
 
 ```{figure} images/EPpXta8zJdzN048lz8AR-WGrdnDZwZ27a4E8YcK8e-v1.jpeg
 :name: xn9qCYWK2p
@@ -100,9 +105,9 @@ The primary inspiratory muscles are the diaphragm and the external intercostals 
 Movement of the diaphragm and external intercostal muscles during normal inspiration and expiration. Image credit: OpenStax College, CC BY 3.0, via Wikimedia Commons, <https://upload.wikimedia.org/wikipedia/commons/8/8c/2316_Inspiration_and_Expiration.jpg>
 ```
 
-### Accessory respiratory muscles
+#### Accessory respiratory muscles
 
-The accessory muscles are those that only activate during forced respiration, when extra effort is required to pull more air in or push more air out of the lungs {cite:p}`sieck2013mechanical; openStax_breathing`. The accessory muscles involved in forced inhalation are shown in Fig. 2 and include the sternocleidomastoid, the scalenes, the serratus anterior, and the pectoralis minor, among others {cite:p}`troyer1986action; ratnovsky2008mechanics`. These muscles, found in the neck and chest areas, act to expand the volume of the thoracic cavity beyond what can be achieved by the primary inspiratory muscles alone and bring more air in. The accessory muscles involved in forced expiration are shown in Fig. 3 and include the internal intercostals, traversus thoracis, external oblique, internal oblique, and the rectus abdominus {cite:p}`troyer1986action; ratnovsky2008mechanics`. These muscles, located in the chest and abdominal areas, act to further reduce the volume of the thoracic cavity and push more air out of the lungs than what can be achieved by simple elastic recoil.
+The accessory muscles are those that only activate during forced respiration, when extra effort is required to pull more air in or push more air out of the lungs {cite:p}`sieck2013mechanical, openStax_breathing`. The accessory muscles involved in forced inhalation are shown in Fig. 2 and include the sternocleidomastoid, the scalenes, the serratus anterior, and the pectoralis minor, among others {cite:p}`troyer1986action, ratnovsky2008mechanics`. These muscles, found in the neck and chest areas, act to expand the volume of the thoracic cavity beyond what can be achieved by the primary inspiratory muscles alone and bring more air in. The accessory muscles involved in forced expiration are shown in Fig. 3 and include the internal intercostals, traversus thoracis, external oblique, internal oblique, and the rectus abdominus {cite:p}`troyer1986action, ratnovsky2008mechanics`. These muscles, located in the chest and abdominal areas, act to further reduce the volume of the thoracic cavity and push more air out of the lungs than what can be achieved by simple elastic recoil.
 
 ```{figure} images/EPpXta8zJdzN048lz8AR-5C3XpABmhrY8LDxouKXW-v1.png
 :name: J6PBsiWSRk
@@ -120,7 +125,7 @@ Accessory inspiratory muscles. Image credits: A.,B. highlighted images from Gray
 Accessory expiratory muscles. Image credits: A-D. highlighted images from Gray’s Anatomy (1858), public domain. E. Chrizz via Wikimedia Commons, CC BY-SA, <https://en.wikipedia.org/wiki/Rectus_abdominis_muscle#/media/File:Rectus_abdominis.png>.
 ```
 
-## Measuring the activity of respiratory muscles with EMG
+### Measuring the activity of respiratory muscles with EMG
 
 Muscles are composed of excitable cells which generate electrical impulses, called action potentials (APs). AP firing initiates cascades of cellular signaling events that eventually lead to muscle contraction. (For review of muscle physiology and excitation-contraction coupling, see {cite:t}`calderon2014excitation`.) Thus, electrical activity in muscles is coupled to contractile activity.
 
@@ -138,7 +143,7 @@ Bipolar EMG recording setup. For simplicity, not all body or recording component
 
 Bipolar surface EMGs can tell us several things about muscle activity {cite:p}`garcia2011surface`. One is the timing of muscle activation and relaxation. Most muscles show very little activity at rest. When activated, we see a noticeable increase in the occurrence of electrical impulses, as shown in Fig. 4 (right-hand side). When the muscle relaxes, these impulses disappear and we record only the baseline noise. The timing of muscle activity can then be correlated with other measures; for example, in the case of this practical, with the volume of air inhaled and exhaled. We can also, to some extent, estimate the force or effort exerted during a contraction. As the subject increases the force of contraction, we see an increase in both the frequency of electrical impulses and the signal amplitude. These changes result from two factors: (1) a higher frequency of firing in already active motor units, and (2) the recruitment of additional motor units. Remember, we are recording the activity of multiple motor units. With increasing contraction force, more motor units are recruited and begin to fire, their activity sums, and contributes to the frequency and amplitude increases.
 
-### Study questions
+#### Study questions
 
 1. Where will you need to place the electrodes to record EMGs from the primary inspiratory
 
@@ -150,7 +155,7 @@ Bipolar surface EMGs can tell us several things about muscle activity {cite:p}`g
 4. Which muscles will likely give you the best recordings for each type of respiration? Why?
 5. How will you know if you have correctly placed the electrodes?
 
-## Pressure-volume relationships during respiration
+### Pressure-volume relationships during respiration
 
 The activation and relaxation of the respiratory muscles causes the volume of the lungs to increase or decrease, as described above. These volume changes, in turn, cause pressure changes according to Boyle’s Law, which states that the pressure of a gas is inversely proportional to its volume in a closed system {cite:p}`openStax_breathing`. In other words, as the volume increases, the pressure decreases, and vice versa (Fig. 5).
 
@@ -188,7 +193,7 @@ Air flows down a pressure gradient from an area of high to low pressure. Therefo
 Relative pressures during phases of respiration. During inspiration, intrapulmonary pressure drops below atmospheric (negative versus positive sign). During exhalation, intrapulmonary pressure rises above atmospheric (signs reversed). Image credit: LadyofHats, Public domain, via Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/8/8e/Inhalation_diagram.svg> y <https://upload.wikimedia.org/wikipedia/commons/3/33/Expiration_diagram.svg>.
 ```
 
-## Measuring changes in air volume during respiration with spirometry
+### Measuring changes in air volume during respiration with spirometry
 
 We can measure the volume of air inhaled or exhaled during respiration with the use of a spirometer. There are several different types of spirometer (for review see {cite:t}`Schlegelmilch2011Pulmonary`). The kind we will use in this practical has a built-in pressure transducer. The subject breathes into a tube and the air then passes through a filter, both of which help to ensure the air flow is laminar. In the center of the device there is a thin mesh screen called a pneumotach that acts as a resistor. Under laminar flow conditions, the pressure drop across a resistor is proportional to the flow rate of a fluid (gas or liquid), as described by Poiseuille’s law:
 
@@ -210,9 +215,9 @@ Thus, as the subject breathes and air moves across the screen, there is a pressu
 Schematic of a spirometer that uses a differential pressure transducer. Image credit: Erin C. McKiernan, CC BY.
 ```
 
-## Pulmonary volumes and capacities
+### Pulmonary volumes and capacities
 
-By analyzing the spirogram we can estimate different pulmonary volumes and capacities (Fig. 8) {cite:p}`guyton2016book; openStax_breathing`. The 3 volumes and 2 capacities that can be measured with spirometry are:
+By analyzing the spirogram we can estimate different pulmonary volumes and capacities (Fig. 8) {cite:p}`guyton2016book, openStax_breathing`. The 3 volumes and 2 capacities that can be measured with spirometry are:
 
 - **tidal volume (TV)**: volume of air inhaled and exhaled under normal, resting conditions
 - **inspiratory reserve volume (IRV)**: additional volume of air that can be inhaled beyond tidal
@@ -240,11 +245,11 @@ The measurable volumes and capacities can vary up to 25% between men and women {
 Inspiratory volumes and capacities. Graph shows two normal breaths in and out, followed by normal inspiration then maximum expiration, then two normal breaths in again, followed by a maximum inspiration, and finally a normal breath. Image credit: Michal Komorniczak, CC BY-SA, via Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/e/ec/Lung_Volumes_And_Capacities_en.svg>.
 ```
 
-# Procedure
+## Procedure
 
 Before beginning, make sure you have all the necessary equipment and have installed the recording software on your computer or smartphone. The following steps will guide you in assembling the equipment and carrying out recordings.
 
-## Assemble the spirometer
+### Assemble the spirometer
 
 If your spirometer is newly purchased, you will need to perform all the following steps to assemble the device. If you have used the device previously, only steps ? and ? are necessary.
 
@@ -263,7 +268,7 @@ When your spirometer is correctly assembled, it should look like this:
 Left: Fully assembled spirometer, showing disposable breathing tube (A.), bacterial filter (B.), plastic encasing containing screen (C.), plastic encasing containing differential pressure transducer (D.), and LabQuest interface (E.). Right: Student using spirometer during practical. Image credit: ?, CC BY
 ```
 
-## Test the spirometer
+### Test the spirometer
 
 1. Connect the spirometer to the interface (computer or LabQuest 2 portable device)
 2. Open the LabQuest software and explore the different functions
@@ -271,7 +276,7 @@ Left: Fully assembled spirometer, showing disposable breathing tube (A.), bacter
 4. Verify that the interface is showing the corresponding changes in volume as subject breathes
 5. Try saving and exporting a data file (use txt format)
 
-## Set up EMG recordings
+### Set up EMG recordings
 
 The Backyard Brains Muscle SpikerBox comes fully assembled and ready to record. All you have to do is connect the battery, cables, and electrodes.
 
@@ -294,7 +299,7 @@ The Backyard Brains Muscle SpikerBox comes fully assembled and ready to record. 
 Left: EMG setup with electrodes connected to Muscle SpikerBox. (Connection to computer or smartphone not shown.) Image credit: Backyard Brains, CC BY SA. Right: Surface electrodes placed to record from the rectus abdominus muscle during forced expiration. Image credit: ?, CC BY
 ```
 
-## Test EMG recordings
+### Test EMG recordings
 
 1. Turn on the Muscle SpikerBox by rotating the black wheel switch on the side, a green light should turn on; note that electrodes should be connected before turning on the device and disconnected only after the device is turned off to avoid a nasty noise!
 2. Open the Backyard Brains recording software and explore the controls and settings (for more info on software use, see \[9\])
@@ -311,7 +316,7 @@ Left: EMG setup with electrodes connected to Muscle SpikerBox. (Connection to co
 Recording software interface. Image credit: Backyard Brains, CC BY-SA
 ```
 
-## Collect your data
+### Collect your data
 
  1. Make sure EMG is ready to record, and the subject has the spirometer in hand
  2. Place the blue clip over the nose of the subject; if they find it uncomfortable, simply ask them
@@ -335,3 +340,9 @@ Recording software interface. Image credit: Backyard Brains, CC BY-SA
  9. EMGs should be saved and exported in .wav and spirograms in .txt formats for analysis
 10. If gathering data from additional subjects, clean out the spirometer with alcohol wipes and replace the disposable mouthpiece with a new one before proceeding
 
+
+### References
+
+```{bibliography}
+:filter: docname in docnames
+```

@@ -180,3 +180,33 @@ The book uses **GitHub Actions** for automatic publishing:
 - [ ] Citations properly formatted and exist in bibliography
 - [ ] Content follows formatting guidelines
 - [ ] File saved and pushed to repository
+
+## Spanish version (translations)
+
+The site is published in English (`/en/`) and Spanish (`/es/`), with a language menu at the top of every page. You only write in English; the Spanish side is maintained automatically.
+
+**What happens on every push to `main`:**
+
+1. The English text is split into paragraphs and merged into the Spanish translation files in `locale/es/LC_MESSAGES/` (one `.po` file per chapter, e.g. `chapter-3.po`).
+2. Any paragraph that is new, or whose English text changed, is machine-translated.
+3. The updated `.po` files are committed back to the repository by `github-actions[bot]`.
+4. Both languages are built and published.
+
+Code cells, notebook outputs and equations are never machine-translated; they stay in English unless you translate them by hand.
+
+**Reviewing or correcting a Spanish translation:**
+
+1. Open the chapter's file in `locale/es/LC_MESSAGES/` (e.g. `chapter-3.po`) and click the pencil icon on GitHub to edit.
+2. Find the paragraph. Each entry looks like this:
+   ```
+   # auto-translated: please review
+   msgid "The English paragraph..."
+   msgstr "El párrafo en español..."
+   ```
+3. Edit only the text inside `msgstr "..."`. Do not change `msgid`, and keep citations, figure references, `$math$` and link URLs exactly as they are.
+4. Delete the `# auto-translated: please review` line to mark it as reviewed (search the file for that phrase to find what is still unreviewed).
+5. Commit. The site rebuilds with your correction, and it will not be overwritten.
+
+Your corrections are kept unless the English paragraph itself changes later; in that case the paragraph is machine-translated again and marked for review.
+
+**Better translations (optional):** to use DeepL instead of Google Translate, add a repository secret named `DEEPL_API_KEY` (Settings → Secrets and variables → Actions).

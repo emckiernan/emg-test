@@ -3,8 +3,12 @@
 ```{card}
 :class-card: sd-outline-primary
 
-**Authors:** Erin McKiernan    
-**Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)   
+**Authors:** Erin McKiernan
+
+**Affiliation:** Universidad Nacional Autónoma de México (UNAM), Open Research Community Accelerator (ORCA)
+
+**Bilingual web edition:** Julieta Arancio (ORCA)
+
 **Date:** February 16, 2025
 ```
 
@@ -69,28 +73,28 @@ basics](chapter-1.md)
 data](chapter-2.ipynb)
 
 [Ch. 3: Filtering, processing, and analyzing EMG
-data](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/N4aWmYttZWOcQi2i2rNZ)
+data](chapter-3.md)
 
 [Ch. 4: Using EMG to measure muscle
-fatigue](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/oZzZ9YkLDYhuIWC3d5Sk)
+fatigue](chapter-4.md)
 
 [Ch. 5: Quantifying muscle fatigue from EMG
-data](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/vW8ZGtkrQs3vPifO99sp)
+data](chapter-5.md)
 
 [Ch. 6: Dual EMG recordings of muscle
-pairs](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/pIDHVE4gOQaQL1y9Os3r)
+pairs](chapter-6.md)
 
 [Ch. 7: Forearm EMG with
-dynamometry](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/ezirbKT2x8fYE4rCdOgB)
+dynamometry](chapter-7.md)
 
 [Ch. 8: Analyzing forearm EMG and
-dynamometry](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/Pl7lyGUpTCUyEhT3xELs)
+dynamometry](chapter-8.ipynb)
 
 [Ch. 9: Recording respiration with EMG and
-spirometry](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/DIygfLcJx0B6YlWQvuBE)
+spirometry](chapter-9.md)
 
 [Ch. 10: Instrumentation of a simple myoelectric
-prosthetic](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/Fwnarvyq1j9AlkJ1JWeF)
+prosthetic](chapter-10.md)
 
 ## Educational specifications
 
@@ -107,6 +111,8 @@ prosthetic](https://curvenote.com/oxa:EPpXta8zJdzN048lz8AR/Fwnarvyq1j9AlkJ1JWeF)
 - **Recommended prerequisites**: Molecular & Cellular Biology
 
 ## Licensing
+
+This bilingual web edition is built with Jupyter Book from the book's original Markdown and Jupyter notebook files. The Spanish version is machine-translated (DeepL) and improved through reader suggestions. Web edition by Julieta Arancio, developed with the help of Claude (Anthropic).
 
 This e-book is licensed under the [Creative Commons Attribution 4.0
 International (CC BY 4.0)

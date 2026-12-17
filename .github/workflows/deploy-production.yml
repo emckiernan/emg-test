@@ -9,6 +9,13 @@ on:
       - '_config.yml'
       - 'locale/**'
       - '.github/workflows/deploy-production.yml'
+      - 'scripts/**'
+      - 'conf.py'
+      - '_toc.yml'
+      - 'references.bib'
+      - 'images/**'
+      - '_static/**'
+      - '_addons/**'
       - '**/*.md'
       - '**/*.ipynb'
       - 'requirements.txt'
@@ -24,6 +31,8 @@ concurrency:
 jobs:
   build-multilingual:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write   # to commit new/updated .po translation files back to the repo
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -36,7 +45,31 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt
-          pip install sphinx-intl
+          pip install sphinx-intl polib deep-translator deepl markdown
+
+      - name: Extract English text (.pot files)
+        run: sphinx-build -b gettext -D nb_execution_mode=off . _build/gettext
+
+      - name: Merge new English text into Spanish .po files
+        run: sphinx-intl update -p _build/gettext -l es
+
+      - name: Machine-translate new or changed paragraphs
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}  # optional; Google Translate is used if not set
+        run: python scripts/auto_translate.py es
+
+      - name: Commit translation updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add locale/
+          if git diff --cached --quiet; then
+            echo "No translation changes"
+          else
+            git commit -m "Update Spanish translations [skip ci]"
+            # If someone pushed in the meantime the push is refused; the next run redoes the translation.
+            git push origin "HEAD:${GITHUB_REF_NAME}" || echo "::warning::Could not push translations (branch moved); they will be regenerated on the next run"
+          fi
 
       - name: Compile translations
         run: |
@@ -48,6 +81,12 @@ jobs:
 
       - name: Build HTML (Spanish)
         run: sphinx-build -b html -D language=es . _build/html/es
+
+      - name: Export translations for the "Sugerir corrección" button
+        run: python scripts/export_translations.py es _build/html/es
+
+      - name: Build the owner's guide page (/info/)
+        run: python scripts/build_info_page.py _build/html/info
 
       - name: Archive built site as artifact
         uses: actions/upload-artifact@v4
@@ -72,11 +111,40 @@ jobs:
       - name: Run decorate.bash
         run: bash decorate.bash
 
-      - name: Upload decorated HTML
-        uses: actions/upload-artifact@v4
+      - name: Create root index.html
+        run: |
+          cat > _build/html/index.html << 'EOF'
+          <!DOCTYPE html>
+          <html>
+          <head>
+            <meta charset="utf-8">
+            <title>EMG - Multilingual Documentation</title>
+            <noscript><meta http-equiv="refresh" content="0; url=./en/"></noscript>
+            <link rel="canonical" href="./en/">
+          </head>
+          <body>
+            <h1>Redirecting...</h1>
+            <p>If you are not redirected automatically, choose your language:</p>
+            <ul>
+              <li><a href="./en/">English</a></li>
+              <li><a href="./es/">Español</a></li>
+            </ul>
+            <script>
+              // Spanish for visitors whose browser prefers Spanish, English for everyone else
+              var langs = navigator.languages || [navigator.language || ''];
+              var es = langs.length && String(langs[0]).toLowerCase().indexOf('es') === 0;
+              window.location.replace(es ? './es/' : './en/');
+            </script>
+          </body>
+          </html>
+          EOF
+
+      # Uploading here and deploying in the next job avoids deploy-pages failing to find the upload
+      - name: Upload to GitHub Pages
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: multilingual-html-decorated
-          path: _build/html/
+          path: _build/html
+
 
   deploy-pages:
     name: Deploy to GitHub Pages
@@ -92,49 +160,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - name: Download decorated HTML
-        uses: actions/download-artifact@v4
-        with:
-          name: multilingual-html-decorated
-          path: ./site
-
-      - name: Create root index.html
-        run: |
-          cat > ./site/index.html << 'EOF'
-          <!DOCTYPE html>
-          <html>
-          <head>
-            <meta charset="utf-8">
-            <title>EMG - Multilingual Documentation</title>
-            <meta http-equiv="refresh" content="0; url=./en/">
-            <link rel="canonical" href="./en/">
-          </head>
-          <body>
-            <h1>Redirecting...</h1>
-            <p>If you are not redirected automatically, choose your language:</p>
-            <ul>
-              <li><a href="./en/">English</a></li>
-              <li><a href="./es/">Español</a></li>
-            </ul>
-            <script>
-              window.location.href = './en/';
-            </script>
-          </body>
-          </html>
-          EOF
-
-      - name: Debug - List files
-        run: |
-          echo "Files in ./site:"
-          find ./site -type f -name "*.html" | head -10
-          echo "Directory structure:"
-          ls -la ./site/
-
-      - name: Upload to GitHub Pages
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: "./site"
-
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

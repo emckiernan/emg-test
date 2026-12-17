@@ -1,0 +1,624 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023
+# This file is distributed under the same license as the Open-source course
+# in muscle physiology & EMG package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Open-source course in muscle physiology & EMG\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 14:03+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: es <LL@li.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
+"Generated-By: Babel 2.19.0\n"
+
+# reviewed
+msgid "<mark>Analysis practical</mark>"
+msgstr "<mark>Práctica de análisis</mark>"
+
+# auto-translated: please review
+msgid "Ch. 3: Filtering, processing, and analyzing EMG data"
+msgstr "Cap. 3: Filtrado, procesamiento y análisis de datos de EMG"
+
+# auto-translated: please review
+msgid "Overview"
+msgstr "Resumen"
+
+# reviewed
+msgid "The objective of this data analysis practical is to learn how to filter EMG recordings, process the data, and do some preliminary analysis. The recordings to be analyzed can be found in our GitHub repository (<https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data>), or new recordings can be obtained by performing the experimental practical from this series in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md). The duration of this practical could vary depending on the programming experience of students and the goals of the class. This practical could be carried out in multiple sessions, especially if students are asked to first record EMGs and then analyze their own recordings. Or, since this is an analysis practical, it could be done asynchronously as an assigned homework. While not necessary, we recommend students carry out the analysis practical in [Ch. 2: Graphing and visually exploring EMG data](chapter-2.md) prior to this practical."
+msgstr "El objetivo de esta práctica de análisis de datos es aprender a filtrar registros de EMG, procesar los datos y realizar algunos análisis preliminares. Los registros que se van a analizar se pueden encontrar en nuestro repositorio de GitHub (<https://github.com/emckiernan/electrophys/tree/master/EMG/EMGbasics/data>), o bien se pueden obtener nuevos registros realizando la práctica experimental de esta serie que figura en [Cap. 1: Fisiología muscular y conceptos básicos del EMG](chapter-1.md). La duración de esta práctica puede variar en función de la experiencia en programación de los alumnos y de los objetivos de la clase. Esta práctica podría llevarse a cabo en varias sesiones, especialmente si se pide a los alumnos que primero graben los EMG y luego analicen sus propios registros. O bien, dado que se trata de una práctica de análisis, podría realizarse de forma asíncrona como tarea asignada. Aunque no es necesario, recomendamos a los alumnos que realicen la práctica de análisis del [Cap. 2: Representación gráfica y exploración visual de datos de EMG ](chapter-2.md) antes de esta práctica."
+
+# auto-translated: please review
+msgid "Setting up the notebook"
+msgstr "Configuración del portátil"
+
+# reviewed
+msgid "We begin by setting up the Jupyter notebook and importing the Python modules for plotting figures. We include commands to view plots in the notebook, and to create figures with good resolution and large labels."
+msgstr "Empezamos configurando el cuaderno de Jupyter e importando los módulos de Python necesarios para trazar gráficos. Incluimos comandos para visualizar los gráficos en el cuaderno y para crear figuras con buena resolución y etiquetas legibles."
+
+#, python-brace-format, python-format
+msgid ""
+"# command to view figures in Jupyter notebook\n"
+"%matplotlib inline \n"
+"\n"
+"# import plotting module \n"
+"import matplotlib.pyplot as plt \n"
+"\n"
+"# commands to create high-resolution figures with large labels\n"
+"%config InlineBackend.figure_formats = {'png', 'retina'} \n"
+"plt.rcParams['axes.labelsize'] = 18 # fontsize for figure labels\n"
+"plt.rcParams['axes.titlesize'] = 20 # fontsize for figure titles\n"
+"plt.rcParams['font.size'] = 16 # fontsize for figure numbers\n"
+"plt.rcParams['lines.linewidth'] = 1.6 # line width for plotting\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "Next, we import the necesssary modules and features to perform computations, filter data, etc."
+msgstr "A continuación, importamos los módulos y las funciones necesarios para realizar cálculos, filtrar datos, etc."
+
+msgid ""
+"# import modules\n"
+"import math\n"
+"import numpy as np\n"
+"import scipy as sc\n"
+"from scipy import signal\n"
+"from scipy.signal import butter, lfilter, filtfilt\n"
+"import wave\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "Extracting and graphing the data"
+msgstr "Extracción y representación gráfica de los datos"
+
+# auto-translated: please review
+msgid "EMG recordings were obtained using the Backyard Brains Muscle SpikerBox, and are saved as audio files in .wav format. We will use the same basic function as used in the [Ch. 2: Graphing and visually exploring EMG data](chapter-2.md) practical to extract and graph our data, with some extra commands to save relevant values needed for subsequent calculations."
+msgstr "Los registros de EMG se obtuvieron utilizando el Muscle SpikerBox de Backyard Brains y se guardaron como archivos de audio en formato .wav. Utilizaremos la misma función básica que se empleó en el ejercicio práctico [Cap. 2: Representación gráfica y exploración visual de datos EMG](chapter-2.md)] para extraer y representar gráficamente nuestros datos, con algunos comandos adicionales para guardar los valores relevantes necesarios para los cálculos posteriores."
+
+#, python-brace-format, python-format
+msgid ""
+"def EMG(file):\n"
+"    # open .wav file by specifying the path and filename\n"
+"    record = wave.open(file)\n"
+"    # extract number of channels, sample rate, data\n"
+"    numChannels = record.getnchannels() # number of channels\n"
+"    N = record.getnframes() # number of frames\n"
+"    sampleRate = record.getframerate() # sampling rate\n"
+"    # extract data from the .wav file\n"
+"    dstr = record.readframes(N * numChannels)\n"
+"    waveData = np.frombuffer(dstr, np.int16)\n"
+"    # print the number of channels and sample rate\n"
+"    print('The recording has %d channel(s).' % (numChannels))\n"
+"    print('The sampling rate of the recording is %d Hz.' % (sampleRate))\n"
+"    # calculate time window\n"
+"    timeEMG=np.linspace(0, len(waveData)/sampleRate, num=len(waveData))\n"
+"    # calculate frequency\n"
+"    freq = 1/np.mean(np.diff(timeEMG))\n"
+"    # save relevant data in array\n"
+"    xx={'sampleRate':sampleRate,\\\n"
+"        'waveData':waveData,\\\n"
+"        'timeEMG':timeEMG,\\\n"
+"        'freq':freq} \n"
+"    # plot EMG\n"
+"    plt.figure(figsize=(18,6))\n"
+"    plt.xlabel(r'time (s)')\n"
+"    plt.ylabel(r'voltage ($\\mu$V)')\n"
+"    plt.plot(xx['timeEMG'],xx['waveData'], 'b')\n"
+"    plt.xlim(0,max(xx['timeEMG']));\n"
+"    \n"
+"    return xx\n"
+msgstr ""
+
+# reviewed
+msgid "Using our function, we can now dive into our repository of recordings. The following recording was made from the calf muscle during repeated calf raises."
+msgstr "Gracias a nuestra función, ahora podemos explorar nuestro repositorio de grabaciones. La siguiente grabación se realizó en el músculo de la pantorrilla durante una serie de ejercicios repetidos de pantorrillas."
+
+msgid "xx = EMG(file='../data/S10_EMG_calf_intermittent.wav')\n"
+msgstr ""
+
+msgid ""
+"The recording has 1 channel(s).\n"
+"The sampling rate of the recording is 44100 Hz.\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_9_1.png)"
+msgstr "![png](chapter-3_files/chapter-3_9_1.png)"
+
+# auto-translated: please review
+msgid "png"
+msgstr "png"
+
+# auto-translated: please review
+msgid "Filtering the recordings"
+msgstr "Filtrar las grabaciones"
+
+# auto-translated: please review
+msgid "Many EMG recordings include a certain level of noise, which can interfere with analysis. For this reason, EMG data is often filtered before proceeding. One of the most common ways to filter EMG data is by applying a band-pass filter, which preserves frequencies inside the specified range and excludes frequencies outside the range. The following functions are used to pass our raw data through a band-pass filter at 10-400 Hz."
+msgstr "Muchos registros de EMG contienen un cierto nivel de ruido, lo que puede interferir en el análisis. Por este motivo, los datos de EMG suelen filtrarse antes de continuar. Una de las formas más habituales de filtrar los datos de EMG es aplicar un filtro de paso de banda, que conserva las frecuencias dentro del rango especificado y excluye las que se encuentran fuera de él. Las siguientes funciones se utilizan para pasar nuestros datos sin procesar por un filtro de paso de banda de 10 a 400 Hz."
+
+msgid ""
+"# band-pass Butterworth filter at 10-400Hz\n"
+"b, a = butter(2, ([10, 400]/(xx['freq']/2)), btype = 'bandpass')\n"
+"dataf = filtfilt(b, a, xx['waveData'])\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "Plotting a small time window (100 ms) with the raw (blue) and filtered (red) recordings overlapping, we can see the effects of the band-pass filtering."
+msgstr "Al trazar un pequeño intervalo de tiempo (100 ms) en el que se superponen los registros sin procesar (azul) y filtrados (rojo), podemos observar los efectos del filtrado de paso de banda."
+
+msgid ""
+"# plot EMG signal\n"
+"plt.figure(figsize=(18,6))\n"
+"plt.xlabel(r'time (s)')\n"
+"plt.ylabel(r'voltage ($\\mu$V)')\n"
+"plt.plot(xx['timeEMG'],xx['waveData'], 'b', linewidth=2.0, alpha=0.5)\n"
+"plt.plot(xx['timeEMG'],dataf, 'r', linewidth=2.5)\n"
+"plt.xlim(2.1,2.2)\n"
+"plt.ylim(-10000,3000);\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_13_0.png)"
+msgstr "![png](chapter-3_files/chapter-3_13_0.png)"
+
+# auto-translated: please review
+msgid "Or, we can plot a larger time window (500 ms) with the recordings in separate panels to see other effects of the filtering."
+msgstr "O bien, podemos trazar un intervalo de tiempo más amplio (500 ms) con los registros en paneles separados para observar otros efectos del filtrado."
+
+msgid ""
+"fig, (ax1,ax2) = plt.subplots(2, 1, sharex= False, sharey= True, figsize = (20,10))\n"
+"\n"
+"# plot raw data\n"
+"ax1.plot(xx['timeEMG'], xx['waveData'], 'r')\n"
+"ax1.set_title('Raw data', fontsize=20)\n"
+"ax1.set_xlim(3.0,3.5)\n"
+"ax1.set_ylim(-8000,3500)\n"
+"ax1.set_xlabel('time (s)')\n"
+"ax1.set_ylabel('voltage ($\\mu$V)')\n"
+"\n"
+"# plot filtered data\n"
+"ax2.plot(xx['timeEMG'], dataf, 'b')\n"
+"ax2.set_title('Band-pass filtered 10-400 Hz', fontsize=20)\n"
+"ax2.set_xlim(3.0,3.5)\n"
+"ax2.set_ylim(-8000,3500)\n"
+"ax2.set_xlabel('time (s)')\n"
+"ax2.set_ylabel('voltage ($\\mu$V)')\n"
+"\n"
+"# spacing between subplots\n"
+"plt.tight_layout(pad=3.0)\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_15_0.png)"
+msgstr "![png](chapter-3_files/chapter-3_15_0.png)"
+
+# auto-translated: please review
+msgid "Study questions and exercises:"
+msgstr "Preguntas de repaso y ejercicios:"
+
+# auto-translated: please review
+msgid "Describe the effects of band-pass filtering the EMG signal."
+msgstr "Describe los efectos del filtrado de paso de banda de la señal EMG."
+
+# auto-translated: please review
+msgid "Why did we specify the frequency range 10-400 Hz? How is the frequency range to be used related to the physiological signal you are recording?"
+msgstr "¿Por qué hemos especificado el rango de frecuencias de 10 a 400 Hz? ¿Qué relación hay entre el rango de frecuencias que se va a utilizar y la señal fisiológica que estás registrando?"
+
+# auto-translated: please review
+msgid "What would happen if you changed the frequency band? Experiment with different filter frequency bands. Graph and compare the results."
+msgstr "¿Qué pasaría si cambiaras la banda de frecuencias? Experimenta con diferentes bandas de frecuencias de filtro. Representa gráficamente los resultados y compáralos."
+
+# auto-translated: please review
+msgid "The recording we used as an example is clean, with very little noise. Try running the same filter on another recording from the repository which has a lower signal-to-noise ratio."
+msgstr "La grabación que hemos utilizado como ejemplo es nítida y tiene muy poco ruido. Intenta aplicar el mismo filtro a otra grabación del repositorio que tenga una relación señal-ruido más baja."
+
+# auto-translated: please review
+msgid "Are there other types of filters you could use to remove noise from your recordings? Describe them and their advantages/disadvantages."
+msgstr "¿Existen otros tipos de filtros que se puedan utilizar para eliminar el ruido de las grabaciones? Descríbelos y explica sus ventajas e inconvenientes."
+
+# auto-translated: please review
+msgid "Processing EMG data"
+msgstr "Procesamiento de datos de EMG"
+
+# auto-translated: please review
+msgid "For analysis, it is sometimes easier if we rectify the EMG signal so that we end up with only positive voltage values. This will later make it possible to calculate an envelope and set a threshold for detecting contractions, among other analyses."
+msgstr "A efectos de análisis, a veces resulta más sencillo rectificar la señal EMG para que solo queden valores de tensión positivos. Esto permitirá posteriormente calcular una envolvente y establecer un umbral para detectar contracciones, entre otros análisis."
+
+msgid ""
+"# rectify EMG signal\n"
+"absSignal = np.absolute(dataf)\n"
+"timeAbs=np.linspace(0, len(absSignal)/xx['sampleRate'], num=len(absSignal))\n"
+"\n"
+"# plot rectified data\n"
+"plt.figure(figsize=(18,6))\n"
+"plt.xlabel(r'time (s)')\n"
+"plt.ylabel(r'voltage ($\\mu$V)')\n"
+"plt.plot(xx['timeEMG'],absSignal,'b')\n"
+"plt.xlim(0,max(xx['timeEMG']))\n"
+"plt.ylim(-500,8000)\n"
+"plt.show()\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_19_0.png)"
+msgstr "![png](chapter-3_files/chapter-3_19_0.png)"
+
+# auto-translated: please review
+msgid "Next, we can determine the envelope of the rectified signal. One way to do this is to apply a low-pass Butterworth filter, in this case with a cutoff of 8 Hz."
+msgstr "A continuación, podemos determinar la envolvente de la señal rectificada. Una forma de hacerlo es aplicar un filtro Butterworth de paso bajo, en este caso con una frecuencia de corte de 8 Hz."
+
+msgid ""
+"# low-pass Butterworth filter for envelope detection\n"
+"lowp = 8\n"
+"sfreq = xx['sampleRate']\n"
+"low_pass = lowp/sfreq\n"
+"b, a = sc.signal.butter(4, low_pass, btype='lowpass')\n"
+"datafrle = filtfilt(b, a, absSignal)\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "When we graph the data, we add a degree of transparency to the EMG signal (using the alpha parameter) and superimpose the envelope detection as performed by the low-pass filter. Note that we multiply the envelope signal several times to be able to compare its fit to the original signal."
+msgstr "Al representar gráficamente los datos, añadimos un grado de transparencia a la señal EMG (utilizando el parámetro alfa) y superponemos la detección de la envolvente realizada por el filtro de paso bajo. Cabe señalar que multiplicamos la señal de la envolvente varias veces para poder comparar su ajuste con la señal original."
+
+msgid ""
+"# plot rectified EMG signal with superimposed envelope detection with low-pass filter\n"
+"plt.figure(figsize=(18,6))\n"
+"plt.xlabel('time (s)')\n"
+"plt.ylabel('voltage ($\\mu$V)')\n"
+"plt.plot(timeAbs,absSignal, 'b', alpha=0.4)\n"
+"plt.plot(timeAbs,datafrle*3, 'r', linewidth=2.5) # multiply envelope to see data fit\n"
+"plt.xlim(0,max(xx['timeEMG']))\n"
+"plt.ylim(-400,7500);\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_23_0.png)"
+msgstr "![png](chapter-3_files/chapter-3_23_0.png)"
+
+# auto-translated: please review
+msgid "Describe the effects of low-pass filtering the EMG signal."
+msgstr "Describe los efectos del filtrado de paso bajo de la señal EMG."
+
+# auto-translated: please review
+msgid "Why did we specify 8 Hz as the low-pass cutoff?"
+msgstr "¿Por qué hemos fijado en 8 Hz el umbral del filtro de paso bajo?"
+
+# auto-translated: please review
+msgid "What would happen if you changed the cutoff? Experiment with different cutoffs. Graph and compare the results."
+msgstr "¿Qué pasaría si cambiaras el umbral? Prueba con diferentes umbrales. Representa gráficamente los resultados y compáralos."
+
+# auto-translated: please review
+msgid "Are there other techniques you could use to calculate the envelope of the rectified EMG signal? Describe them and their advantages/disadvantages. Apply at least one of these techniques and graph the results."
+msgstr "¿Existen otras técnicas que se puedan utilizar para calcular la envolvente de la señal EMG rectificada? Descríbelas y explica sus ventajas e inconvenientes. Aplica al menos una de estas técnicas y representa gráficamente los resultados."
+
+# auto-translated: please review
+msgid "Analyzing the data"
+msgstr "Análisis de los datos"
+
+# auto-translated: please review
+msgid "When analyzing muscle activity, it is useful to know the start and stop times of the contractions. With this information, for example, we can quantify the contraction durations and see how much these vary over a recording. In other words, is the subject able to maintain contractions of the same duration, or do the contractions get shorter over the course of the recording? Or, we can quantify how long a subject is able to maintain a sustained contraction, and then quantify how this changes over repeated trials. Both of these quantifications could allow us to look at how particular exercises induce muscle fatigue."
+msgstr "A la hora de analizar la actividad muscular, resulta útil conocer los momentos de inicio y fin de las contracciones. Con esta información, por ejemplo, podemos cuantificar la duración de las contracciones y observar en qué medida varían a lo largo de un registro. En otras palabras, ¿es capaz el sujeto de mantener contracciones de la misma duración, o se acortan estas a lo largo del registro? O bien, podemos cuantificar cuánto tiempo es capaz un sujeto de mantener una contracción sostenida y, a continuación, cuantificar cómo varía esto a lo largo de repetidas series. Ambas cuantificaciones podrían permitirnos observar cómo determinados ejercicios provocan fatiga muscular."
+
+# auto-translated: please review
+msgid "Detecting start and stop times of muscle contraction"
+msgstr "Detección de los momentos de inicio y fin de la contracción muscular"
+
+# auto-translated: please review
+msgid "If we plot just the EMG envelope (not the multiplied signal superimposed on the rectified EMG), we can then estimate the best value to use as a threshold to detect muscle contraction start and stop times. We want a value low enough to include the majority of the contraction, but large enough to exclude noise and small muscle twitches. For the envelope plotted below, it looks like 200 (dashed line) is a good candidate threshold."
+msgstr "Si representamos gráficamente solo la envolvente del EMG (y no la señal multiplicada superpuesta al EMG rectificado), podremos estimar el mejor valor que se debe utilizar como umbral para detectar los momentos de inicio y fin de la contracción muscular. Queremos un valor lo suficientemente bajo como para incluir la mayor parte de la contracción, pero lo suficientemente alto como para excluir el ruido y las pequeñas sacudidas musculares. En el caso de la envolvente que se muestra a continuación, parece que 200 (línea discontinua) es un buen umbral candidato."
+
+msgid ""
+"# plot just the envelope to determine threshold for detecting contractions\n"
+"plt.figure(figsize=(10,5))\n"
+"plt.xlabel('time (s)')\n"
+"plt.ylabel('voltage ($\\mu$V)')\n"
+"plt.plot(timeAbs,datafrle, 'b', linewidth=2.0)\n"
+"plt.axhline(y=200, color='k',linewidth=2.0, linestyle='--') # potential threshold \n"
+"plt.xlim(1,5)\n"
+"plt.ylim(0,1000);\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_28_0.png)"
+msgstr "![png](chapter-3_files/chapter-3_28_0.png)"
+
+# auto-translated: please review
+msgid "We can then use our threshold to detect the contraction start and stop times. For the start times, we want the indices where the signal value is equal to or greater than the threshold when the previous value was below the threshold, i.e. the ascending threshold crossing."
+msgstr "A continuación, podemos utilizar nuestro umbral para detectar los momentos de inicio y fin de la contracción. En cuanto a los momentos de inicio, nos interesan los índices en los que el valor de la señal es igual o superior al umbral cuando el valor anterior estaba por debajo del umbral, es decir, el cruce ascendente del umbral."
+
+msgid ""
+"threshold = 200\n"
+"cstarts = []\n"
+"for i in range(1, len(datafrle)):\n"
+"    if datafrle[i-1] < threshold and datafrle[i] >= threshold:\n"
+"        cstarts.append(i)\n"
+"        \n"
+"print(cstarts) \n"
+msgstr ""
+
+msgid "[80940, 326408, 556036, 797722]\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "For the stop times, we want the indices where the signal value is below the threshold when the previous value was equal to or above the threshold, i.e. the descending threshold crossing."
+msgstr "En cuanto a los momentos de parada, queremos los índices en los que el valor de la señal esté por debajo del umbral cuando el valor anterior fuera igual o superior al umbral, es decir, el cruce descendente del umbral."
+
+msgid ""
+"threshold = 200\n"
+"cstops = []\n"
+"for i in range(1, len(datafrle)):\n"
+"    if datafrle[i-1] >= threshold and datafrle[i] < threshold:\n"
+"        cstops.append(i)\n"
+"        \n"
+"print(cstops)\n"
+msgstr ""
+
+msgid "[169099, 425989, 654532, 897724]\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "We then divide the start and stop times by the sampling rate to get the times in seconds."
+msgstr "A continuación, dividimos las horas de inicio y fin por la frecuencia de muestreo para obtener los tiempos en segundos."
+
+msgid ""
+"starts=[]\n"
+"for n in range(0, len(cstarts)):\n"
+"    starttime = cstarts[n]/xx['sampleRate']\n"
+"    starts.append(starttime)\n"
+"    \n"
+"print(starts)\n"
+"\n"
+"stops=[]\n"
+"for n in range(0, len(cstops)):\n"
+"    stoptime = cstops[n]/xx['sampleRate']\n"
+"    stops.append(stoptime)\n"
+"    \n"
+"print(stops)\n"
+msgstr ""
+
+msgid ""
+"[1.835374149659864, 7.401541950113379, 12.608526077097507, 18.08893424036281]\n"
+"[3.8344444444444443, 9.659614512471656, 14.841995464852607, 20.35655328798186]\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "To see how well our event detection works, we plot the enveloped EMG signal and then plot the start and stop times with dashed lines. We can go back and adjust the threshold depending on whether we want to capture more or less of the muscle activity."
+msgstr "Para comprobar el funcionamiento de nuestra detección de eventos, representamos gráficamente la señal EMG envuelta y, a continuación, trazamos los momentos de inicio y fin con líneas discontinuas. Podemos volver atrás y ajustar el umbral en función de si queremos captar más o menos actividad muscular."
+
+msgid ""
+"# plot envelope with contraction start and stop times marked by dashed lines\n"
+"plt.figure(figsize=(20,6))\n"
+"plt.xlabel('time (s)')\n"
+"plt.ylabel('voltage ($\\mu$V)')\n"
+"plt.plot(timeAbs, datafrle, 'b', linewidth=2.0)      \n"
+"for n in range(0, len(starts)):\n"
+"    plt.axvline(x=starts[n], color='k',linewidth=2.0, linestyle='--')\n"
+"for n in range(0, len(stops)):\n"
+"    plt.axvline(x=stops[n], color='k',linewidth=2.0, linestyle='--')\n"
+"plt.xlim(0, max(xx['timeEMG']));\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_36_0.png)"
+msgstr "![png](chapter-3_files/chapter-3_36_0.png)"
+
+# auto-translated: please review
+msgid "We can see from the above figure that our contraction detection works well. With the selected threshold, we are detecting the start and stop times of the principle contractions, while excluding the small muscle twitches following each. We can adjust the threshold if needed to improve the detection. Remember also that the threshold will have to be determined for each recording."
+msgstr "En la figura anterior podemos observar que nuestra detección de contracciones funciona bien. Con el umbral seleccionado, detectamos los momentos de inicio y fin de las contracciones principales, al tiempo que excluimos las pequeñas sacudidas musculares que siguen a cada una de ellas. Podemos ajustar el umbral si es necesario para mejorar la detección. Recuerda también que el umbral deberá determinarse para cada registro."
+
+# auto-translated: please review
+msgid "Now, by taking the difference between the successive start and stop times, we can calculate the duration of each muscle contraction. We print the durations rounded up to two decimal places. Units are in seconds."
+msgstr "Ahora, calculando la diferencia entre los tiempos sucesivos de inicio y fin, podemos calcular la duración de cada contracción muscular. Mostramos las duraciones redondeadas al segundo más cercano. Las unidades son segundos."
+
+msgid ""
+"# calculate and print the contraction durations in seconds\n"
+"durs=[]\n"
+"for n in range(0,len(starts)):\n"
+"    durs.append(stops[n]-starts[n])\n"
+"    print(round(durs[n], 2))\n"
+msgstr ""
+
+msgid ""
+"2.0\n"
+"2.26\n"
+"2.23\n"
+"2.27\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "Decrease/increase the threshold, plot the results, and describe what happens to contraction detection."
+msgstr "Reduce o aumenta el umbral, representa gráficamente los resultados y describe qué ocurre con la detección de contracciones."
+
+# auto-translated: please review
+msgid "What are the disadvantages of the technique we used to detect contraction start and stop times?"
+msgstr "¿Cuáles son las desventajas de la técnica que hemos utilizado para detectar los momentos de inicio y fin de las contracciones?"
+
+# auto-translated: please review
+msgid "Are there other techniques you could use to detect the start and stop times? If so, what are they? How would you implement them?"
+msgstr "¿Existen otras técnicas que se puedan utilizar para detectar los momentos de inicio y fin? En caso afirmativo, ¿cuáles son? ¿Cómo las implementarías?"
+
+# auto-translated: please review
+msgid "Write and implement code that will allow you to quantify other aspects of the muscle activity, such as the rest interval between each contraction."
+msgstr "Escribe e implementa código que te permita cuantificar otros aspectos de la actividad muscular, como el intervalo de descanso entre cada contracción."
+
+# auto-translated: please review
+msgid "Analyzing more recordings"
+msgstr "Analizar más grabaciones"
+
+# auto-translated: please review
+msgid "To analyze more recordings, we first define a function that will allow us to quickly run the basic data extraction, visualization, and signal processing. This way we can easily look at different recordings just by changing the file name, or even batch run multiple files using a simple for loop. This function includes many of the same commands we had in our previous function, but now we add in the filtering, signal rectification, and envelope detection. An additional input to the function also allows us to specify whether we want to graph the data or just run the function without graphing."
+msgstr "Para analizar más grabaciones, primero definimos una función que nos permitirá realizar rápidamente la extracción básica de datos, la visualización y el procesamiento de señales. De esta forma, podemos examinar fácilmente diferentes grabaciones con solo cambiar el nombre del archivo, o incluso procesar varios archivos de forma masiva mediante un sencillo bucle «for». Esta función incluye muchos de los mismos comandos que teníamos en nuestra función anterior, pero ahora añadimos el filtrado, la rectificación de la señal y la detección de la envolvente. Una entrada adicional a la función también nos permite especificar si queremos representar gráficamente los datos o simplemente ejecutar la función sin generar gráficos."
+
+#, python-brace-format
+msgid ""
+"def processEMG(file,graph):\n"
+"    # open .wav file by specifying the path and filename\n"
+"    record = wave.open(file)\n"
+"    # extract number of channels, sample rate, data\n"
+"    numChannels = record.getnchannels() # number of channels\n"
+"    N = record.getnframes() # humber of frames\n"
+"    sampleRate = record.getframerate() # sampling rate\n"
+"    # extract data from the .wav file\n"
+"    dstr = record.readframes(N * numChannels)\n"
+"    waveData = np.frombuffer(dstr, np.int16)\n"
+"    # calculate time window\n"
+"    timeEMG=np.linspace(0, len(waveData)/sampleRate, num=len(waveData))\n"
+"    # calculate frequency\n"
+"    freq = 1/np.mean(np.diff(timeEMG))\n"
+"    # band-pass Butterworth filter at 10-400Hz\n"
+"    b, a = butter(2, ([10, 400]/(freq/2)), btype = 'bandpass')\n"
+"    dataf = filtfilt(b, a, waveData)\n"
+"    # rectify filtered EMG signal\n"
+"    absSignal = np.absolute(dataf)\n"
+"    timeAbs=np.linspace(0, len(absSignal)/sampleRate, num=len(absSignal))\n"
+"    # low-pass Butterworth filter for envelope detection\n"
+"    lowp = 8\n"
+"    sfreq = sampleRate\n"
+"    low_pass = lowp/sfreq\n"
+"    b, a = sc.signal.butter(4, low_pass, btype='lowpass')\n"
+"    datafrle = filtfilt(b, a, absSignal)\n"
+"    # save relevant data in array\n"
+"    xx={'sampleRate':sampleRate,\\\n"
+"        'waveData':waveData,\\\n"
+"        'timeEMG':timeEMG,\\\n"
+"        'freq':freq,\\\n"
+"        'dataf':dataf,\\\n"
+"        'absSignal':absSignal,\\\n"
+"        'timeAbs':timeAbs,\\\n"
+"        'datafrle':datafrle       \n"
+"        }   \n"
+"    # plot EMG \n"
+"    if graph:\n"
+"        \n"
+"        fig, (ax1,ax2,ax3) = plt.subplots(3,1,figsize = (20,15))\n"
+"\n"
+"        # plot filtered data\n"
+"        ax1.plot(timeEMG,dataf, 'b')\n"
+"        ax1.set_title('Raw data', fontsize=20)\n"
+"        ax1.set_xlim(0,max(timeEMG))\n"
+"        #ax1.set_ylim(-8000,4000)\n"
+"        ax1.set_xlabel('time (s)')\n"
+"        ax1.set_ylabel('voltage ($\\mu$V)')\n"
+"        \n"
+"        # plot rectified data with envelope\n"
+"        ax2.plot(timeAbs,datafrle*3, 'r', linewidth=2.5) # multiply envelope to see data fit\n"
+"        ax2.plot(timeAbs,absSignal, 'b', alpha=0.4)\n"
+"        ax2.set_title('Rectified EMG with envelope', fontsize=20)\n"
+"        ax2.set_xlim(0,max(timeEMG))\n"
+"        ax2.set_xlabel('time (s)')\n"
+"        ax2.set_ylabel('voltage ($\\mu$V)')\n"
+"        \n"
+"        # plot envelope with potential threshold\n"
+"        ax3.plot(timeAbs,datafrle, 'b')\n"
+"        #plt.axhline(y=200, color='k',linewidth=2.0, linestyle='--') # potential threshold \n"
+"        ax3.set_title('Envelope with potential threshold', fontsize=20)\n"
+"        ax3.set_xlim(0,max(timeEMG))\n"
+"        #ax3.set_ylim(0,1200)\n"
+"        ax3.set_xlabel('time (s)')\n"
+"\n"
+"        # spacing between subplots\n"
+"        plt.tight_layout(pad=3.0)\n"
+"    \n"
+"    return xx\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "Now we can run the function on a different file. The following EMG was recorded from the bicep muscle during repeated contractions."
+msgstr "Ahora podemos aplicar la función a otro archivo. El siguiente EMG se registró en el músculo bíceps durante contracciones repetidas."
+
+msgid "xx=processEMG(file='../data/S10_EMG_bicep_intermittent.wav',graph=1)\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_44_0.png)"
+msgstr "![png](chapter-3_files/chapter-3_44_0.png)"
+
+#, python-format
+msgid ""
+"def contractions(threshold):\n"
+"    \n"
+"    # ascending threshold crossings\n"
+"    cstarts = []\n"
+"    for i in range(1, len(xx['datafrle'])):\n"
+"        if xx['datafrle'][i-1] < threshold and xx['datafrle'][i] >= threshold:\n"
+"            cstarts.append(i)\n"
+"    \n"
+"    # descending threshold crossings\n"
+"    cstops = []\n"
+"    for i in range(1, len(xx['datafrle'])):\n"
+"        if xx['datafrle'][i-1] >= threshold and xx['datafrle'][i] < threshold:\n"
+"            cstops.append(i)\n"
+"    \n"
+"    # divide start and stop times by the sampling rate to get times in seconds\n"
+"    starts=[]\n"
+"    for n in range(0, len(cstarts)):\n"
+"        starttime = cstarts[n]/xx['sampleRate']\n"
+"        starts.append(starttime)\n"
+"\n"
+"    stops=[]\n"
+"    for n in range(0, len(cstops)):\n"
+"        stoptime = cstops[n]/xx['sampleRate']\n"
+"        stops.append(stoptime)\n"
+"    \n"
+"    # plot envelope with contraction start and stop times marked by dashed lines\n"
+"    plt.figure(figsize=(20,6))\n"
+"    plt.xlabel('time (s)')\n"
+"    plt.ylabel('voltage ($\\mu$V)')\n"
+"    plt.plot(xx['timeAbs'], xx['datafrle'], 'b', linewidth=2.0)      \n"
+"    for n in range(0, len(starts)):\n"
+"        plt.axvline(x=starts[n], color='k',linewidth=2.0, linestyle='--')\n"
+"    for n in range(0, len(stops)):\n"
+"        plt.axvline(x=stops[n], color='k',linewidth=2.0, linestyle='--')\n"
+"    plt.xlim(0, max(xx['timeEMG']))\n"
+"    \n"
+"    # calculate contraction durations\n"
+"    durs=[]\n"
+"    for n in range(0,len(starts)):\n"
+"        durs.append(stops[n]-starts[n])\n"
+"        print('Contraction lasted %g seconds'%(round(durs[n], 2)))\n"
+"        \n"
+"    return\n"
+msgstr ""
+
+msgid "contractions(threshold=200)\n"
+msgstr ""
+
+msgid ""
+"Contraction lasted 2.12 seconds\n"
+"Contraction lasted 3.09 seconds\n"
+"Contraction lasted 2.81 seconds\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_46_1.png)"
+msgstr "![png](chapter-3_files/chapter-3_46_1.png)"
+
+msgid "xx=processEMG(file='../data/S2_EMG_forearm_grip.wav',graph=1)\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_47_0.png)"
+msgstr "![png](chapter-3_files/chapter-3_47_0.png)"
+
+msgid "contractions(threshold=1400)\n"
+msgstr ""
+
+msgid ""
+"Contraction lasted 2.72 seconds\n"
+"Contraction lasted 1.92 seconds\n"
+"Contraction lasted 1.29 seconds\n"
+"Contraction lasted 1.81 seconds\n"
+"Contraction lasted 5.25 seconds\n"
+msgstr ""
+
+# auto-translated: please review
+msgid "![png](chapter-3_files/chapter-3_48_1.png)"
+msgstr "![png](chapter-3_files/chapter-3_48_1.png)"

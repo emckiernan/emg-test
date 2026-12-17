@@ -29,3 +29,6 @@ Thumbs.db
 
 # Data
 data/
+
+# Compiled translations (built in CI)
+*.mo

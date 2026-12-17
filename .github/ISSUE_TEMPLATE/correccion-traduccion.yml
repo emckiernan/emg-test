@@ -1,0 +1,35 @@
+name: Corrección de traducción
+description: Proponer una mejor traducción al español de un párrafo (normalmente se abre desde el botón "Sugerir corrección" del sitio).
+title: "[Traducción] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por la corrección. Revisa los campos y pulsa **Create** / **Submit new issue**.
+        Una persona del equipo la revisará; cuando la acepte, el sitio se actualiza solo.
+  - type: input
+    id: pagina
+    attributes:
+      label: Página
+      description: Nombre de la página, por ejemplo chapter-3
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: Texto original (inglés)
+      description: No lo modifiques; sirve para encontrar el párrafo.
+    validations:
+      required: true
+  - type: textarea
+    id: correccion
+    attributes:
+      label: Traducción corregida
+    validations:
+      required: true
+  - type: textarea
+    id: comentario
+    attributes:
+      label: Comentario
+    validations:
+      required: false

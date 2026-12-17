@@ -1,0 +1,410 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023
+# This file is distributed under the same license as the Open-source course
+# in muscle physiology & EMG package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Open-source course in muscle physiology & EMG\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 14:03+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: es <LL@li.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
+"Generated-By: Babel 2.19.0\n"
+
+# auto-translated: please review
+msgid "<mark>Experimental practical</mark>"
+msgstr "<mark>Práctica experimental</mark>"
+
+# auto-translated: please review
+msgid "Ch. 7: Forearm EMG with dynamometry"
+msgstr "Cap. 7: Electromiografía del antebrazo con dinamometría"
+
+# auto-translated: please review
+msgid "Overview"
+msgstr "Resumen"
+
+# auto-translated: please review
+msgid "In this experimental practical, students learn how to simultaneously record forearm muscle EMG and hand dynamometry. Grip strength is measured by applying forces close to values of 50 N, 100 N, and 200 N at 20s intervals. In addition, maximum voluntary strength tests are performed at longer intervals to verify how long volunteers can sustain this level of effort. Overall, this practical is designed to help students understand the relationship between muscle electrical activity and force produced. The duration of the practical can be as short as 30 minutes or up to 1 hour, depending on the number of arm muscles recorded and the complexity of the different muscle activities explored. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)prior to this practical."
+msgstr "En esta práctica experimental, los alumnos aprenden a registrar simultáneamente el EMG de los músculos del antebrazo y la dinamometría de la mano. La fuerza de prensión se mide aplicando fuerzas cercanas a los valores de 50 N, 100 N y 200 N a intervalos de 20 segundos. Además, se realizan pruebas de fuerza voluntaria máxima a intervalos más largos para comprobar cuánto tiempo pueden mantener los voluntarios este nivel de esfuerzo. En general, esta práctica está diseñada para ayudar a los alumnos a comprender la relación entre la actividad eléctrica muscular y la fuerza producida. La duración de la práctica puede ser de tan solo 30 minutos o de hasta 1 hora, dependiendo del número de músculos del brazo registrados y de la complejidad de las diferentes actividades musculares exploradas. Aunque no es necesario, se recomienda que los estudiantes realicen la práctica experimental del [Cap. 1: Fisiología muscular y conceptos básicos de EMG ](chapter-1.md) antes de esta práctica."
+
+# auto-translated: please review
+msgid "Learning objectives"
+msgstr "Objetivos de aprendizaje"
+
+# auto-translated: please review
+msgid "**Before** this practical, students should be able to:"
+msgstr "**Antes** de esta actividad práctica, los alumnos deberían ser capaces de:"
+
+# auto-translated: please review
+msgid "understand how muscles contract and relax (see [Ch. 1](chapter-1.md)), or generate force (see [Ch. 4](chapter-4.md))"
+msgstr "comprender cómo se contraen y se relajan los músculos (véase [Cap. 1](chapter-1.md)]), o cómo generan fuerza (véase [Cap. 4](chapter-4.md)])"
+
+# auto-translated: please review
+msgid "explain the types of movement, like extension, flexion, abduction, adduction, etc."
+msgstr "Explica los tipos de movimiento, como la extensión, la flexión, la abducción, la aducción, etc."
+
+# auto-translated: please review
+msgid "describe the technique of EMG recording and how it is used to monitor muscle activity"
+msgstr "describir la técnica de registro del EMG y cómo se utiliza para controlar la actividad muscular"
+
+# auto-translated: please review
+msgid "**During** this practical, students will:"
+msgstr "**Durante** esta actividad práctica, los alumnos:"
+
+# auto-translated: please review
+msgid "investigate the different muscles of the forearm that participate in hand grip and grip strength"
+msgstr "analizar los diferentes músculos del antebrazo que intervienen en el agarre de la mano y en la fuerza de agarre"
+
+# auto-translated: please review
+msgid "learn about the technique of dynamometry and its use in obtaining force measurements"
+msgstr "conocer la técnica de la dinamometría y su aplicación en la obtención de mediciones de fuerza"
+
+# auto-translated: please review
+msgid "compare changes in force generation during repeated and sustained muscle contractions"
+msgstr "comparar los cambios en la generación de fuerza durante contracciones musculares repetidas y sostenidas"
+
+# auto-translated: please review
+msgid "**After** this practical, students should be able to:"
+msgstr "**Tras** esta actividad práctica, los alumnos deberían ser capaces de:"
+
+# auto-translated: please review
+msgid "describe changes in the EMG signal associated with changes in force"
+msgstr "describir los cambios en la señal del EMG asociados a los cambios en la fuerza"
+
+# auto-translated: please review
+msgid "describe the correlations observed between EMG and dynamometry measurements"
+msgstr "describir las correlaciones observadas entre las mediciones de EMG y las de dinamometría"
+
+# auto-translated: please review
+msgid "design additional experiments to explore force generation in other muscles"
+msgstr "diseñar experimentos adicionales para estudiar la generación de fuerza en otros músculos"
+
+# auto-translated: please review
+msgid "Equipment and materials"
+msgstr "Equipos y materiales"
+
+# auto-translated: please review
+msgid "**For dynamometry:**"
+msgstr "**Para la dinamometría:**"
+
+# auto-translated: please review
+msgid "[Hand dynamometer](https://www.vernier.com/product/hand-dynamometer/) (Vernier, order code HD-BTA)"
+msgstr "[Dinamómetro de mano ](https://www.vernier.com/product/hand-dynamometer/) (Vernier, código de pedido HD-BTA)]"
+
+# auto-translated: please review
+msgid "[LabQuest 2](https://www.vernier.com/product/labquest-2/) standalone interface (Vernier)"
+msgstr "[Interfaz independiente LabQuest 2](https://www.vernier.com/product/labquest-2/) (Vernier)]"
+
+# auto-translated: please review
+msgid "Computer with [Logger Pro software](https://www.vernier.com/product/logger-pro-3/) (Vernier) installed to later view and analyze data (optional), or"
+msgstr "Ordenador con el software [Logger Pro ](https://www.vernier.com/product/logger-pro-3/) (Vernier)] instalado para poder visualizar y analizar los datos posteriormente (opcional), o"
+
+# auto-translated: please review
+msgid "Computer with Python installed to view and analyze data (optional)"
+msgstr "Ordenador con Python instalado para visualizar y analizar datos (opcional)"
+
+# auto-translated: please review
+msgid "Other indications: Remove rings or other jewelry that might interfere with hand grip"
+msgstr "Otras indicaciones: Quítate los anillos u otras joyas que puedan dificultar el agarre con la mano."
+
+# auto-translated: please review
+msgid "**For electromyography:**"
+msgstr "**Para la electromiografía:**"
+
+# auto-translated: please review
+msgid "[Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) (Backyard Brains)"
+msgstr "[Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) (Backyard Brains)"
+
+# auto-translated: please review
+msgid "9V battery to power SpikerBox"
+msgstr "Pila de 9 V para alimentar el SpikerBox"
+
+# auto-translated: please review
+msgid "Round surface electrodes (any medical supply provider)"
+msgstr "Electrodos de superficie redondos (cualquier proveedor de material sanitario)"
+
+# auto-translated: please review
+msgid "Cables with alligator clips to connect electrodes to SpikerBox (Backyard Brains)"
+msgstr "Cables con pinzas cocodrilo para conectar los electrodos al SpikerBox (Backyard Brains)"
+
+# auto-translated: please review
+msgid "Cable to connect SpikerBox to a computer, tablet, or smartphone (Backyard Brains)"
+msgstr "Cable para conectar el SpikerBox a un ordenador, una tableta o un smartphone (Backyard Brains)"
+
+# translated by hand: please review
+msgid "Computer, tablet, or phone with free Backyard Brains [Spike Recorder software](https://backyardbrains.com/products/byb-spike-recorder) installed"
+msgstr "Ordenador, tableta o teléfono con el [software Spike Recorder](https://backyardbrains.com/products/byb-spike-recorder) gratuito de Backyard Brains instalado"
+
+# auto-translated: please review
+msgid "Phone or tablet adaptor, 3.5mm aux to USB-C (if no aux port on devices; any provider)"
+msgstr "Adaptador para teléfono o tableta, de auxiliar de 3,5 mm a USB-C (si los dispositivos no tienen puerto auxiliar; de cualquier marca)"
+
+# auto-translated: please review
+msgid "Alcohol and cotton swabs to help remove electrodes after recording (optional)"
+msgstr "Alcohol y bastoncillos de algodón para ayudar a retirar los electrodos tras el registro (opcional)"
+
+# auto-translated: please review
+msgid "Other indications: Wear loose sleeves or no sleeves to permit electrode placement"
+msgstr "Otras indicaciones: Lleva mangas holgadas o sin mangas para facilitar la colocación de los electrodos."
+
+# auto-translated: please review
+msgid "Background"
+msgstr "Antecedentes"
+
+# auto-translated: please review
+msgid "Force generation in muscles"
+msgstr "Generación de fuerza en los músculos"
+
+# auto-translated: please review
+msgid "In[Ch. 1](chapter-1.md) and[Ch. 4](chapter-4.md), we detailed the physiological bases underlying muscle contraction and force generation in muscle, so we will only do a brief overview here. However, this chapter goes into a bit more depth on both the molecular and neural mechanisms."
+msgstr "En [el cap. 1](chapter-1.md)] y [el cap. 4](chapter-4.md)] detallamos las bases fisiológicas que subyacen a la contracción muscular y a la generación de fuerza en el músculo, por lo que aquí nos limitaremos a ofrecer una breve visión general. Sin embargo, en este capítulo se profundiza un poco más en los mecanismos tanto moleculares como neuronales."
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "At the molecular level, force is generated due to the interaction between the cytoskeletal element actin and the molecular motor myosin {cite:p}`rassier2017sarcomere, Rassier2025Mechanisms`. In skeletal muscle, actin and myosin filaments are organized in parallel and with distinct spacing to form a specialized structure called a sarcomere. When actin and myosin bind, the myosin protein heads (the ‘myosin lever arm’) move in what is known as a power stroke, causing the actin filaments to slide toward the sarcomere midline. This action shortens the sarcomere and generates tension. (This is the sliding filament model we saw in [Ch. 1](chapter-1.md).) Thus, as {cite:t}`Rassier2025Mechanisms` write, “Myosin II is an enzyme that **converts chemical energy into mechanical work**: a molecular motor that harnesses the free energy released by adenosine triphosphate (ATP) turnover **to produce force** while interacting with actin filaments” (emphasis added). We saw previously ([Ch. 1](chapter-1.md)) that the amount of force or tension developed in muscle depends on the degree of resting overlap between actin and myosin myofilaments. This is known as the length-tension relationship ({numref}`Figure %s <MlwkqfVYNC>`)."
+msgstr "A nivel molecular, la fuerza se genera debido a la interacción entre la actina —un elemento del citoesqueleto— y la miosina {cite:p}`rassier2017sarcomere, Rassier2025Mechanisms`, un motor molecular. En el músculo esquelético, los filamentos de actina y miosina se organizan en paralelo y con una separación determinada para formar una estructura especializada denominada sarcómero. Cuando la actina y la miosina se unen, las cabezas proteicas de la miosina (el «brazo de palanca de la miosina») se mueven en lo que se conoce como «carrera de potencia», lo que hace que los filamentos de actina se deslicen hacia la línea media del sarcómero. Esta acción acorta el sarcómero y genera tensión. (Este es el modelo de filamentos deslizantes que vimos en [cap. 1](chapter-1.md)). Así, tal y como escriben {cite:t}`Rassier2025Mechanisms`: «La miosina II es una enzima que **convierte la energía química en trabajo mecánico**: un motor molecular que aprovecha la energía libre liberada por el metabolismo del trifosfato de adenosina (ATP) **para producir fuerza** mientras interactúa con los filamentos de actina» (énfasis añadido). Ya vimos anteriormente ([cap. 1](chapter-1.md)) que la cantidad de fuerza o tensión desarrollada en el músculo depende del grado de solapamiento en reposo entre los miofilamentos de actina y miosina. Esto se conoce como la relación longitud-tensión ({numref}`Figure %s <MlwkqfVYNC>`)."
+
+# auto-translated: please review
+msgid "Force production in muscle due to active (contraction; red), passive (stretch; green), and combined (blue) forces. The active curve specifically shows the optimal sarcomere length (i.e. degree of myofilament overlap) to generate maximal force during contraction. Image credit: Original source unknown (multiple sources), obtained from Chris Beardsley <https://x.com/SandCResearch/status/1116234624412409856>."
+msgstr "Producción de fuerza en el músculo debida a fuerzas activas (contracción; rojo), pasivas (estiramiento; verde) y combinadas (azul). La curva activa muestra específicamente la longitud óptima del sarcómero (es decir, el grado de solapamiento de los miofilamentos) para generar la fuerza máxima durante la contracción. Crédito de la imagen: Fuente original desconocida (varias fuentes), obtenida de Chris Beardsley <https://x.com/SandCResearch/status/1116234624412409856>."
+
+# auto-translated: please review
+#, python-brace-format
+msgid "Moving up organizational levels, as sarcomeres are laid out in series along the length of the muscle fiber, many sarcomeres shortening at once will causes a shortening in the fiber {cite:p}`rassier2017sarcomere`. If this then occurs in the many fibers that make up a larger muscle, the muscle itself will shorten, pulling on tendons and thereby generating force. As {cite:t}`Rassier2025Mechanisms` write, “In such an arrangement, the molecular effects of myosin-induced sliding of actin give shortening of the muscle with a velocity that is equal to the half-sarcomere shortening, multiplied by the total number of half-sarcomeres along the muscle. It also **produces a total force that represents the average half-sarcomere force times the number of half-sarcomeres per muscle cross section**” (emphasis added)."
+msgstr "Si ascendemos en los niveles organizativos, dado que los sarcómeros se disponen en serie a lo largo de la fibra muscular, el acortamiento simultáneo de muchos sarcómeros provocará un acortamiento de la fibra {cite:p}`rassier2017sarcomere`. Si esto ocurre en las numerosas fibras que componen un músculo más grande, el propio músculo se acortará, tirando de los tendones y generando así fuerza. Como escriben {cite:t}`Rassier2025Mechanisms`: «En tal disposición, los efectos moleculares del deslizamiento de la actina inducido por la miosina provocan el acortamiento del músculo a una velocidad igual al acortamiento de medio sarcómero, multiplicado por el número total de medios sarcómeros a lo largo del músculo. También **produce una fuerza total que representa la fuerza media por medio sarcómero multiplicada por el número de medios sarcómeros por sección transversal del músculo**» (énfasis añadido)."
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "As we saw in[Ch. 4](chapter-4.md), when muscles need to generate varying levels of force, there are mechanisms that act at both the neural and muscular levels. Within the muscle, greater force is achieved by recruiting additional motor units (MUs) {cite:p}`openStax_neuro`. Since the activity of all the active MUs in a muscle can sum, more MUs means greater force production. Furthermore, the MUs recruited as more force is needed have different properties, namely that the innervated muscle fibers are typically larger and can individually generate larger forces {cite:p}`Mendell2005size`. (This is the size principle we saw in [Ch. 4](chapter-4.md)) . Within each MU, the rate at which they fire action potentials (rate coding) is also important for force production ({numref}`Figure %s <WeuzouGn9A>`), but is often an “underappreciated contribution” {cite:p}`enoka2017rate`. As {cite:t}`enoka2017rate` write, “The 75% discrepancy between the sum of the motor unit forces produced by minimal discharge rates and the peak force that can be achieved underscores the significant role of rate coding in the control of muscle force”. Firing rates of MUs are determined largely by neural drive, but also by the intrinsic properties of motor neurons (MNs) such as ionic currents that underlie “self-sustained firing” {cite:p}`heckman2004physiology`."
+msgstr "Como vimos en el [cap. 4](chapter-4.md)], cuando los músculos necesitan generar distintos niveles de fuerza, existen mecanismos que actúan tanto a nivel neural como muscular. Dentro del músculo, se consigue una mayor fuerza reclutando unidades motoras (UM) adicionales {cite:p}`openStax_neuro`. Dado que la actividad de todas las UM activas de un músculo puede sumarse, un mayor número de UM implica una mayor producción de fuerza. Además, las UM reclutadas a medida que se necesita más fuerza tienen propiedades diferentes, concretamente que las fibras musculares inervadas suelen ser más grandes y pueden generar individualmente fuerzas mayores {cite:p}`Mendell2005size`. (Este es el principio del tamaño que vimos en [cap. 4](chapter-4.md)]). Dentro de cada unidad motora, la frecuencia con la que emiten potenciales de acción (codificación de frecuencia) también es importante para la producción de fuerza ({numref}`Figure %s <WeuzouGn9A>`), pero a menudo se trata de una «contribución infravalorada» {cite:p}`enoka2017rate`. Como escriben {cite:t}`enoka2017rate`: «La discrepancia del 75 % entre la suma de las fuerzas de las unidades motoras producidas por frecuencias de descarga mínimas y la fuerza máxima que se puede alcanzar subraya el importante papel de la codificación de frecuencia en el control de la fuerza muscular». Las frecuencias de disparo de las unidades motoras vienen determinadas en gran medida por el impulso nervioso, pero también por las propiedades intrínsecas de las neuronas motoras (NM), como las corrientes iónicas que subyacen al «disparo autosostenido» {cite:p}`heckman2004physiology`."
+
+# auto-translated: please review
+msgid "“Force of contraction of a single muscle fiber as a function of time for various motor neuron firing rates. Wave summation effect creates variability allong time.” Text and image from: Manriquez et al. (2017). Modeling Laryngeal Muscle Activation Noise for Low-Order Physiological Based Speech Synthesis. Interspeech 2017 <http://dx.doi.org/10.21437/Interspeech.2017-1722>."
+msgstr "«Fuerza de contracción de una sola fibra muscular en función del tiempo para diversas frecuencias de disparo de las neuronas motoras. El efecto de suma de ondas genera variabilidad a lo largo del tiempo». Texto e imagen de: Manriquez et al. (2017). Modelización del ruido de activación de los músculos laríngeos para la síntesis de voz basada en la fisiología de bajo orden. Interspeech 2017 <http://dx.doi.org/10.21437/Interspeech.2017-1722>."
+
+# auto-translated: please review
+msgid "Muscles of the forearm"
+msgstr "Músculos del antebrazo"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "In the human forearm, there are twenty muscles of varying size and length, and found at different depths {cite:p}`openStax_upper, mitchell2023forearm`. {numref}`Figure %s <b2doQoZWdZ>` shows the muscles located on either the anterior (palmar) or posterior (dorsal) side of the forearm, further dividing them into superficial or deep muscles. Note that because we will not be focusing in this practical on displacements of the whole forearm like those involved in extension and flexion at the elbow joint. the biceps brachii, brachialis, and brachioradialis are not covered here (though see [Ch. 6: Dual EMG recordings of muscle pairs](chapter-6.md)). Instead, the focus will be on some of the extensors, flexors, abductors, and adductors of the fingers, hands, and wrists. (Additional muscles of the fingers and hands are covered later in [Ch. 10: Instrumentation of a simple myoelectric prosthetic](chapter-10.md).)"
+msgstr "En el antebrazo humano hay veinte músculos de distintos tamaños y longitudes, situados a diferentes profundidades {cite:p}`openStax_upper, mitchell2023forearm`. {numref}`Figure %s <b2doQoZWdZ>` muestra los músculos situados en la cara anterior (palmar) o posterior (dorsal) del antebrazo, dividiéndolos a su vez en músculos superficiales o profundos. Ten en cuenta que, dado que en esta práctica no nos centraremos en los desplazamientos de todo el antebrazo, como los que se producen en la extensión y la flexión de la articulación del codo, Por lo tanto, el bíceps braquial, el braquial y el braquiorradial no se tratan aquí (aunque véase [Cap. 6: Registros duales de EMG de pares musculares](chapter-6.md)). En su lugar, nos centraremos en algunos de los extensores, flexores, abductores y aductores de los dedos, las manos y las muñecas. (Otros músculos de los dedos y las manos se tratan más adelante en [Cap. 10: Instrumentación de una prótesis mioeléctrica sencilla](chapter-10.md))."
+
+# auto-translated: please review
+msgid "Superficial and deep muscles of the forearm. Image credit: Adapted from OpenStax, CC BY 4.0, via Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/7/73/1120_Muscles_that_Move_the_Forearm.jpg>"
+msgstr "Músculos superficiales y profundos del antebrazo. Crédito de la imagen: Adaptado de OpenStax, CC BY 4.0, a través de Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/7/73/1120_Muscles_that_Move_the_Forearm.jpg>"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "Because the EMG technique here can only record from superficial muscles, we will focus on these, their locations, and different functions. Text in the following sections is pulled from tables in {cite:t}`openStax_upper`."
+msgstr "Dado que la técnica de EMG que se utiliza aquí solo permite registrar la actividad de los músculos superficiales, nos centraremos en ellos, en su ubicación y en sus diferentes funciones. El texto de las siguientes secciones se ha extraído de las tablas de {cite:t}`openStax_upper`."
+
+# auto-translated: please review
+msgid "Superficial anterior compartment of forearm"
+msgstr "Compartimento anterior superficial del antebrazo"
+
+# auto-translated: please review
+msgid "*flexor carpi radialis*: bends wrist toward body; tilts hand to side away from body (i.e. flexion and abduction at the wrist and hand, respectively)"
+msgstr "*flexor radial del carpo*: flexiona la muñeca hacia el cuerpo; inclina la mano hacia el lado opuesto al cuerpo (es decir, flexión y abducción de la muñeca y la mano, respectivamente)"
+
+# auto-translated: please review
+msgid "*flexor carpi ulnaris*: assists in bending hand up toward shoulder; tilts hand to side away from body; stabilizes wrist (i.e. flexion and adduction of the wrist and hand)"
+msgstr "*flexor cubital del carpo*: ayuda a flexionar la mano hacia el hombro; inclina la mano hacia el lado opuesto al cuerpo; estabiliza la muñeca (es decir, la flexión y la aducción de la muñeca y la mano)"
+
+# auto-translated: please review
+msgid "*flexor digitorum superficialis*: bends fingers to make a fist (i.e. flexion in fingers 2-5)"
+msgstr "*flexor superficial de los dedos*: flexiona los dedos para cerrar el puño (es decir, flexión de los dedos 2 a 5)"
+
+# auto-translated: please review
+msgid "*palmaris longus*: assists in bending hand up toward shoulder (i.e. wrist flexion)"
+msgstr "*palmar largo*: ayuda a flexionar la mano hacia el hombro (es decir, flexión de la muñeca)"
+
+# auto-translated: please review
+msgid "Muscles of the superficial anterior compartment of forearm. Each muscle is highlighted in purple to distinguish more easily. Base images from Gray’s Anatomy, public domain."
+msgstr "Músculos del compartimento anterior superficial del antebrazo. Cada músculo aparece resaltado en morado para distinguirlo más fácilmente. Imágenes originales de «Anatomía de Gray», de dominio público."
+
+# auto-translated: please review
+msgid "**Study questions**"
+msgstr "**Preguntas de repaso**"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Will you be able to record from any of the forearm muscles shown in {numref}`Figure %s <b2doQoZWdZ>`? Why, or why not?"
+msgstr "¿Podrás registrar la actividad de alguno de los músculos del antebrazo que aparecen en {numref}`Figure %s <b2doQoZWdZ>`? ¿Por qué sí o por qué no?"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Will the forearm muscles shown in {numref}`Figure %s <ZPEeWRuWdh>` be equally easy to record? To support your answer, take a copy of the figure and draw where you would need to place the EMG electrodes for each muscle."
+msgstr "¿Será igual de fácil registrar los músculos del antebrazo que se muestran en {numref}`Figure %s <ZPEeWRuWdh>`? Para justificar tu respuesta, haz una copia de la figura y dibuja dónde tendrías que colocar los electrodos EMG para cada músculo."
+
+# auto-translated: please review
+msgid "What challenges might you face in recording the forearm muscles, especially if focusing on grip force as measured by the dynamometry?"
+msgstr "¿Qué dificultades podrías encontrar a la hora de registrar los músculos del antebrazo, sobre todo si te centras en la fuerza de prensión medida mediante dinamometría?"
+
+# auto-translated: please review
+msgid "Superficial posterior compartment of forearm"
+msgstr "Compartimento posterior superficial del antebrazo"
+
+# auto-translated: please review
+msgid "*extensor carpi radialis brevis*: assists extensor radialis longus in extending and abducting wrist; also stabilizes hand during finger flexion"
+msgstr "*extensor radial corto del carpo*: colabora con el extensor radial largo en la extensión y la abducción de la muñeca; además, estabiliza la mano durante la flexión de los dedos"
+
+# auto-translated: please review
+msgid "*extensor carpi radialis longus*: straightens wrist away from body: tilts hand to side toward body (i.e. extension and adduction of the wrist)"
+msgstr "*extensor radial largo de la muñeca*: endereza la muñeca alejándola del cuerpo; inclina la mano hacia un lado, hacia el cuerpo (es decir, extensión y aducción de la muñeca)"
+
+# auto-translated: please review
+msgid "*extensor carpi ulnaris*: straightens wrist away from body; tilts hand to side toward body (i.e. extension and adduction of the wrist)"
+msgstr "*extensor cubital del carpo*: endereza la muñeca alejándola del cuerpo; inclina la mano hacia el costado, en dirección al cuerpo (es decir, extensión y aducción de la muñeca)"
+
+# auto-translated: please review
+msgid "*extensor digiti minimi*: extends little finger"
+msgstr "*extensor del dedo meñique*: extiende el dedo meñique"
+
+# auto-translated: please review
+msgid "*extensor digitorum*: open fingers and moves them sideways away from body (i.e. extension and abduction of wrist and fingers)"
+msgstr "*extensor de los dedos*: abre los dedos y los aleja del cuerpo hacia los lados (es decir, extensión y abducción de la muñeca y los dedos)"
+
+# auto-translated: please review
+msgid "Muscles of the superficial posterior compartment of forearm. Each muscle is highlighted in purple to distinguish more easily. Base images from Gray’s Anatomy, public domain."
+msgstr "Músculos del compartimento posterior superficial del antebrazo. Cada músculo aparece resaltado en morado para distinguirlo más fácilmente. Imágenes originales de «Anatomía de Gray», de dominio público."
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Will the forearm muscles shown in {numref}`Figure %s <jlCMu7lmVf>` be equally easy to record? To support your answer, take a copy of the figure and draw where you would need to place the EMG electrodes for each muscle."
+msgstr "¿Será igual de fácil registrar los músculos del antebrazo que se muestran en {numref}`Figure %s <jlCMu7lmVf>`? Para justificar tu respuesta, haz una copia de la figura y dibuja dónde tendrías que colocar los electrodos EMG para cada músculo."
+
+# auto-translated: please review
+msgid "Given that we will be focusing on grip force as measured by the dynamometry, which of any of the above muscles will be activated during that action?"
+msgstr "Teniendo en cuenta que nos centraremos en la fuerza de prensión medida mediante dinamometría, ¿cuál de los músculos mencionados anteriormente se activará durante esa acción?"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Considering the muscles in {numref}`Figure %s <ZPEeWRuWdh>` and {numref}`Figure %s <jlCMu7lmVf>`, which do you think will be the best candidates to record from for this experiment? Explain your answer."
+msgstr "Teniendo en cuenta los músculos de {numref}`Figure %s <ZPEeWRuWdh>` y {numref}`Figure %s <jlCMu7lmVf>`, ¿cuáles crees que serán los mejores candidatos para realizar las mediciones en este experimento? Explica tu respuesta."
+
+# auto-translated: please review
+msgid "Are there other places we could record that are not located in the forearm and would be activated?"
+msgstr "¿Hay otros puntos en los que podríamos realizar la medición que no se encuentren en el antebrazo y que se activaran?"
+
+# auto-translated: please review
+msgid "Force and dynamometry"
+msgstr "Fuerza y dinamometría"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "In physics, force is defined as “a push or pull on an object with a specific magnitude and direction” {cite:p}`physicsBook`, or “that which causes an object to accelerate” {cite:p}`serway2000physics`. But as the authors of Joint Structure and Function point out, “Although a force is most simply described as a push or a pull, it is also described as a “theoretical concept” because only its effects (acceleration) can be measured” {cite:p}`levangie2011joint`. This brings us to the well-known equation: $F = ma$. In other words, to calculate the force applied to a given object, we need to know the mass of that object and its acceleration, and take the product of the two. Force is measured in units of kg-m/sec{sup}`2`, or what in the International System of Units (SI) is called a newton (N) {cite:p}`serway2000physics`. Forces can be either external (acting from outside), or internal (produced within the body) {cite:p}`levangie2011joint`. Force generation in muscles is an example of an internal force. Consider the biceps brachii. In concentric contraction, the muscle shortens, thereby producing a force that pulls on the radius bone (via the tendon) and causes bending (flexion) at the elbow joint."
+msgstr "En física, la fuerza se define como «un empuje o tirón sobre un objeto con una magnitud y una dirección específicas» {cite:p}`physicsBook`, o «aquello que hace que un objeto acelere» {cite:p}`serway2000physics`. Pero, tal y como señalan los autores de *Joint Structure and Function*, «aunque la fuerza se describe de forma más sencilla como un empuje o un tirón, también se describe como un “concepto teórico”, ya que solo se pueden medir sus efectos (la aceleración)» {cite:p}`levangie2011joint`. Esto nos lleva a la conocida ecuación: $F = ma$. En otras palabras, para calcular la fuerza aplicada a un objeto determinado, necesitamos conocer la masa de ese objeto y su aceleración, y multiplicar ambas. La fuerza se mide en unidades de kg-m/s{sup}`2`, o lo que en el Sistema Internacional de Unidades (SI) se denomina newton (N) {cite:p}`serway2000physics`. Las fuerzas pueden ser externas (que actúan desde el exterior) o internas (producidas dentro del cuerpo) {cite:p}`levangie2011joint`. La generación de fuerza en los músculos es un ejemplo de fuerza interna. Consideremos el bíceps braquial. En la contracción concéntrica, el músculo se acorta, produciendo así una fuerza que tira del radio (a través del tendón) y provoca la flexión de la articulación del codo."
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "In[Ch. 4](chapter-4.md), we discussed how EMG recording can be used to study force generation and fatigue in muscles, showing changes in both amplitude and frequency of the electrophysiological signal when force varies. While this can be a useful measure, it is an indirect one and has limitations. As {cite:t}`levangie2011joint` write, “…neither electrical activity nor number of motor units is a measure of absolute force generated by a muscle because different motor units produce different tension under different conditions”. Ideally, we would have an independent measure of force that could accompany our EMG recording to correlate the two measures, or detect when discrepancies exist. One reliable way to measure force in muscles is with handheld dynamometry (HHD), which is commonly used in clinical settings to evaluate muscle strength {cite:p}`kolber2005strength, mendoza2014muscle`. HHD presents a number of advantages, including the typically small size and portability of the devices, non-invasiveness of the technique, and ability to measure force directly in newtons. In some cases, a tester must hold the device against the muscle of interest while the subject exerts force. In the special cases of grip or pinch strength, there are dynamometers that the subject can hold themselves and press to measure force ({numref}`Figure %s <TosSycwkOy>`)."
+msgstr "En el capítulo 4](chapter-4.md), analizamos cómo se puede utilizar el registro de EMG para estudiar la generación de fuerza y la fatiga en los músculos, mostrando los cambios tanto en la amplitud como en la frecuencia de la señal electrofisiológica cuando varía la fuerza. Aunque puede ser una medida útil, se trata de una medida indirecta y presenta limitaciones. Tal y como escriben {cite:t}`levangie2011joint`: «…ni la actividad eléctrica ni el número de unidades motoras constituyen una medida de la fuerza absoluta generada por un músculo, ya que las diferentes unidades motoras producen tensiones distintas en condiciones diferentes». Lo ideal sería disponer de una medida independiente de la fuerza que pudiera acompañar a nuestro registro de EMG para correlacionar ambas medidas o detectar cuándo existen discrepancias. Una forma fiable de medir la fuerza en los músculos es mediante la dinamometría de mano (HHD), que se utiliza habitualmente en entornos clínicos para evaluar la fuerza muscular {cite:p}`kolber2005strength, mendoza2014muscle`. La HHD presenta una serie de ventajas, entre las que se incluyen el tamaño normalmente reducido y la portabilidad de los dispositivos, el carácter no invasivo de la técnica y la capacidad de medir la fuerza directamente en newtons. En algunos casos, el evaluador debe sostener el dispositivo contra el músculo de interés mientras el sujeto ejerce fuerza. En los casos específicos de la fuerza de prensión o de pellizco, existen dinamómetros que el sujeto puede sujetar por sí mismo y presionar para medir la fuerza ({numref}`Figure %s <TosSycwkOy>`)."
+
+# auto-translated: please review
+msgid "Tools for measuring grip and pinch strengths: (**1**) Jamar dynamometer; (**2**) Martin vigorimeter; (**3**) Smedley dynamometer; (**4**) Dyn X dynamometer; (**5**) mechanical pinch gauge; (**6**) five-position hydraulic pinch gauge; (**7**) hydraulic pinch gauge; and (**8**) digital pinch gauge. Image credit: Bergeron & Kajganic (2024). Sensors, 24(17), 5768; <https://doi.org/10.3390/s24175768>"
+msgstr "Herramientas para medir la fuerza de prensión y de pellizco: (**1**) dinamómetro Jamar; (**2**) vigorímetro Martin; (**3**) dinamómetro Smedley; (**4**) dinamómetro Dyn X; (**5**) medidor mecánico de pellizco; (**6**) medidor hidráulico de fuerza de pinza de cinco posiciones; (**7**) medidor hidráulico de fuerza de pinza; y (**8**) medidor digital de fuerza de pinza. Crédito de la imagen: Bergeron y Kajganic (2024). Sensors, 24(17), 5768; <https://doi.org/10.3390/s24175768>"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "Hand dynamometers vary in terms of the mechanism used to transmit and measure force — some use a spring, some are hydraulic, some are pneumatic {cite:p}`bergeron2024pressure`. According to [Vernier’s specifications](https://www.vernier.com/manuals/hd-bta/), the dynamometer we will use is a strain-gauge based isometric force sensor, but other models and types could be used to perform the same experiments."
+msgstr "Los dinamómetros de mano varían en cuanto al mecanismo utilizado para transmitir y medir la fuerza: algunos utilizan un resorte, otros son hidráulicos y otros son neumáticos {cite:p}`bergeron2024pressure`. Según [las especificaciones de Vernier](https://www.vernier.com/manuals/hd-bta/), el dinamómetro que utilizaremos es un sensor de fuerza isométrico basado en galgas extensométricas, aunque se podrían emplear otros modelos y tipos para realizar los mismos experimentos."
+
+# auto-translated: please review
+msgid "Experimental protocol"
+msgstr "Protocolo experimental"
+
+# auto-translated: please review
+msgid "Before carrying out this practical, it is recommended that students perform (or at least read through) the practical described in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)to familiarize themselves with the recording equipment and software. Carry out the steps in stage 1 and 2 of the Ch. 1 experimental protocol to set up the recording device and test the EMG recordings before beginning the force protocols described below. Follow the instructions in [Vernier’s LabQuest® 2—User Manual](http://www2.vernier.com/manuals/labquest2_user_manual.pdf) to set up the recording interface, and their product page to set up the [hand dynamometer](https://www.vernier.com/manuals/hd-bta/)."
+msgstr "Antes de realizar esta práctica, se recomienda que los alumnos lleven a cabo (o, al menos, lean detenidamente) la práctica descrita en [Cap. 1: Fisiología muscular y conceptos básicos del EMG ](chapter-1.md)] para familiarizarse con el equipo de registro y el software. Siga los pasos de las etapas 1 y 2 del protocolo experimental del Cap. 1 para configurar el dispositivo de registro y comprobar los registros EMG antes de comenzar con los protocolos de fuerza que se describen a continuación. Sigue las instrucciones de [Manual de usuario de LabQuest® 2 de Vernier](http://www2.vernier.com/manuals/labquest2_user_manual.pdf) para configurar la interfaz de registro, y la página del producto para configurar el [dinamómetro de mano](https://www.vernier.com/manuals/hd-bta/)."
+
+# auto-translated: please review
+msgid "Sustained contractions at one force level"
+msgstr "Contracciones sostenidas a un mismo nivel de fuerza"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Place two surface electrodes over the forearm muscle of interest, in parallel with the muscle fibers, and one on the back of the hand or wrist to serve as the reference/ground; \\[Based on the exercises in {numref}`Section %s <X19Qa0fb3o>`, we won’t name a specific muscle here (you need to determine which is best); You can also record from different muscles to compare their responses.\\]"
+msgstr "Coloca dos electrodos de superficie sobre el músculo del antebrazo que te interese, en paralelo a las fibras musculares, y uno en el dorso de la mano o en la muñeca para que sirva de referencia o toma de tierra; \\[Basándonos en los ejercicios de {numref}`Section %s <X19Qa0fb3o>`, no vamos a nombrar aquí ningún músculo concreto (tú debes determinar cuál es el más adecuado); También puedes registrar la actividad de diferentes músculos para comparar sus respuestas.]"
+
+# auto-translated: please review
+msgid "Ask the volunteer to rest their arm on the table such that they are completely relaxed and the muscle being recorded is not generating tension"
+msgstr "Pide al voluntario que apoye el brazo sobre la mesa de manera que esté completamente relajado y que el músculo que se está registrando no genere tensión."
+
+# auto-translated: please review
+msgid "Test the EMG recording with the muscle at rest for a few seconds to check there is no activation or noise"
+msgstr "Comprueba el registro EMG con el músculo en reposo durante unos segundos para asegurarte de que no haya activación ni ruido."
+
+# auto-translated: please review
+msgid "Set up the LabQuest interface and connect the dynamometer (see links above)"
+msgstr "Configura la interfaz de LabQuest y conecta el dinamómetro (véanse los enlaces anteriores)"
+
+# auto-translated: please review
+msgid "Ask the volunteer to hold the dynamometer in their hand in a position that will allow them to press down on the sensor and vary their force; They may need to lift their arm off the table a bit so the sensor and cables can hang down"
+msgstr "Pide al voluntario que sostenga el dinamómetro en la mano en una posición que le permita presionar el sensor y variar la fuerza que ejerce; es posible que tenga que levantar un poco el brazo de la mesa para que el sensor y los cables cuelguen hacia abajo."
+
+# auto-translated: please review
+msgid "On the next trial, make sure that the dynamometer and the EMG devices are recording; You may need help from a partner to make sure the recordings begin at the same time"
+msgstr "En la siguiente prueba, asegúrate de que el dinamómetro y los dispositivos de EMG estén registrando datos; es posible que necesites la ayuda de un compañero para asegurarte de que los registros comiencen al mismo tiempo."
+
+# auto-translated: please review
+msgid "Once you start your recordings, ask the volunteer to remain at rest for the first 5-10 s, then press on the dyanomometer sensor such that the reading on the interface hits 50 N, and maintain this level of force for 100 s; If they are unable to maintain at the 50 N level, ask them to exert their maximal force for 100 s"
+msgstr "Una vez que comiences los registros, pide al voluntario que permanezca en reposo durante los primeros 5-10 s; a continuación, presiona el sensor del dinamómetro de tal forma que la lectura en la interfaz alcance los 50 N y mantén este nivel de fuerza durante 100 s; Si no es capaz de mantener el nivel de 50 N, pídale que ejerza su fuerza máxima durante 100 s."
+
+# auto-translated: please review
+msgid "The volunteer should rest 30-60 s before initiating the next trial"
+msgstr "El voluntario debe descansar entre 30 y 60 segundos antes de comenzar la siguiente prueba."
+
+# auto-translated: please review
+msgid "Repeat step 6 several times to see how the response varies, or if fatigue sets it (bringing us back to activities we saw in [Ch. 4: Using EMG to measure muscle fatigue](chapter-4.md) but now with force measured)"
+msgstr "Repite el paso 6 varias veces para ver cómo varía la respuesta o si se produce fatiga (lo que nos lleva de nuevo a las actividades que vimos en [Cap. 4: Uso del EMG para medir la fatiga muscular](chapter-4.md), pero ahora midiendo la fuerza)."
+
+# auto-translated: please review
+msgid "Think about how you would repeat this protocol but for other forearm muscles"
+msgstr "Piensa en cómo repetirías este protocolo, pero aplicado a otros músculos del antebrazo."
+
+# auto-translated: please review
+msgid "Repeat this protocol but with the hand in a horizontal instead of vertical position; Does it change the results? If so, how? Does it depend on the muscle recorded? Do you see any other muscles tensing?"
+msgstr "Repite este protocolo, pero con la mano en posición horizontal en lugar de vertical; ¿cambian los resultados? Si es así, ¿cómo? ¿Depende del músculo que se esté registrando? ¿Ves cómo se tensan otros músculos?"
+
+# auto-translated: please review
+msgid "Repeated contractions at varying force levels"
+msgstr "Contracciones repetidas con distintos niveles de fuerza"
+
+# auto-translated: please review
+msgid "Maintain the recording and ground electrodes in the same places as in the activity above"
+msgstr "Mantén los electrodos de registro y de tierra en los mismos lugares que en la actividad anterior."
+
+# auto-translated: please review
+msgid "Follow the same instructions as above to ensure all devices are connected, working, and you can record simultaneously from the dynamometer and EMG devices"
+msgstr "Sigue las mismas instrucciones que las anteriores para asegurarte de que todos los dispositivos estén conectados y funcionen correctamente, y de que puedas realizar un registro simultáneo desde el dinamómetro y los dispositivos de EMG."
+
+# auto-translated: please review
+msgid "Once you start your recordings, ask the volunteer to perform repeated hand grip actions, pressing down on the sensor to generate a specific force and doing this for a period of 20 s (about one press per second)"
+msgstr "Una vez que comiences las grabaciones, pide al voluntario que realice movimientos repetidos de apretar con la mano, presionando el sensor para generar una fuerza específica y manteniéndolo así durante 20 s (aproximadamente una pulsación por segundo)."
+
+# auto-translated: please review
+msgid "For the first period of 20 s, the volunteer will aim for a force of 50 N; in the second, a force of 100 N; and in the third, a force of 200 N, or whatever the max force is that the volunteer can generate"
+msgstr "Durante el primer periodo de 20 s, el voluntario intentará ejercer una fuerza de 50 N; en el segundo, una fuerza de 100 N; y en el tercero, una fuerza de 200 N, o la fuerza máxima que el voluntario sea capaz de generar."
+
+# auto-translated: please review
+msgid "Aim to get all three periods in one recording (rather than 3 separate recordings) so that they can be compared, knowing that all factors for the dynamometry and EMG recordings are constant; The easiest way to do this will be to have a partner timing the period and indicating to the volunteer when they should change force levels"
+msgstr "Intenta registrar los tres periodos en una sola grabación (en lugar de tres grabaciones separadas) para poder compararlos, teniendo en cuenta que todos los factores relacionados con la dinamometría y los registros de EMG son constantes; la forma más sencilla de hacerlo es que un compañero cronometre el periodo e indique al voluntario cuándo debe cambiar los niveles de fuerza."
+
+# auto-translated: please review
+msgid "Repeat the test in descending, rather than ascending, order of force. Are the results different?"
+msgstr "Repite la prueba en orden descendente, en lugar de ascendente, según la fuerza. ¿Son diferentes los resultados?"
+
+# auto-translated: please review
+msgid "References"
+msgstr "Referencias"

@@ -1,0 +1,409 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023
+# This file is distributed under the same license as the Open-source course
+# in muscle physiology & EMG package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Open-source course in muscle physiology & EMG\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 14:03+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: es <LL@li.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
+"Generated-By: Babel 2.19.0\n"
+
+# auto-translated: please review
+msgid "<mark>Experimental practical</mark>"
+msgstr "<mark>Práctica experimental</mark>"
+
+# auto-translated: please review
+msgid "Ch. 6: Dual EMG recordings of muscle pairs"
+msgstr "Cap. 6: Registros EMG duales de pares musculares"
+
+# auto-translated: please review
+msgid "Overview"
+msgstr "Resumen"
+
+# auto-translated: please review
+msgid "In this experimental practical, students learn how agonist-antagonist muscle pairs work to produce opposing movements like flexion and extension. Students learn how to record electromyograms (EMGs) from various of these muscle pairs and what types of movements activate them. Overall, this practical is designed to help students gain deeper understanding of the biomechanics of the musculoskeletal system, and how movement is related to electrical activity in groups of muscles. The duration of the practical can be as short as 30 minutes or up to 2 hours, depending on the number of muscle pairs recorded and the complexity of the different muscle activities explored. While not necessary, it is recommended that students carry out the experimental practical in [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)prior to this practical."
+msgstr "En esta práctica experimental, los alumnos aprenden cómo funcionan los pares de músculos agonistas y antagonistas para producir movimientos opuestos, como la flexión y la extensión. Los alumnos aprenden a registrar electromiogramas (EMG) de varios de estos pares de músculos y qué tipos de movimientos los activan. En general, esta práctica está diseñada para ayudar a los alumnos a comprender mejor la biomecánica del sistema musculoesquelético y cómo el movimiento está relacionado con la actividad eléctrica en grupos de músculos. La duración de la práctica puede oscilar entre 30 minutos y 2 horas, dependiendo del número de pares musculares registrados y de la complejidad de las diferentes actividades musculares exploradas. Aunque no es obligatorio, se recomienda que los estudiantes realicen la práctica experimental del [Cap. 1: Fisiología muscular y conceptos básicos del EMG ](chapter-1.md) antes de esta práctica."
+
+# auto-translated: please review
+msgid "Learning objectives"
+msgstr "Objetivos de aprendizaje"
+
+# auto-translated: please review
+msgid "**Before** this practical, students should be able to:"
+msgstr "**Antes** de esta actividad práctica, los alumnos deberían ser capaces de:"
+
+# auto-translated: please review
+msgid "understand the basics of muscle contraction, including how muscles contract and relax"
+msgstr "comprender los conceptos básicos de la contracción muscular, incluyendo cómo se contraen y se relajan los músculos"
+
+# auto-translated: please review
+msgid "explain the basics of EMG recording and how it is used to monitor muscle activity"
+msgstr "explicar los conceptos básicos del registro electromiográfico y cómo se utiliza para controlar la actividad muscular"
+
+# auto-translated: please review
+msgid "identify different muscles within the human body that have opposing actions"
+msgstr "identificar los diferentes músculos del cuerpo humano que tienen acciones opuestas"
+
+# auto-translated: please review
+msgid "**During** this practical, students will:"
+msgstr "**Durante** esta actividad práctica, los alumnos:"
+
+# auto-translated: please review
+msgid "learn how to record EMGs from agonist-antagonist muscle pairs, including proper electrode placement"
+msgstr "aprender a registrar EMG de pares de músculos agonistas y antagonistas, incluida la colocación adecuada de los electrodos"
+
+# auto-translated: please review
+msgid "observe and record changes in muscle activity during flexion and extension, or other opposing actions"
+msgstr "observar y registrar los cambios en la actividad muscular durante la flexión y la extensión, u otras acciones opuestas"
+
+# auto-translated: please review
+msgid "compare and contrast recordings from different muscle pairs"
+msgstr "comparar y contrastar las grabaciones de diferentes pares de músculos"
+
+# auto-translated: please review
+msgid "**After** this practical, students should be able to:"
+msgstr "**Tras** esta actividad práctica, los alumnos deberían ser capaces de:"
+
+# auto-translated: please review
+msgid "describe the actions of different muscle pairs and their importance for movements like walking"
+msgstr "describir las funciones de los distintos pares de músculos y su importancia para movimientos como caminar"
+
+# auto-translated: please review
+msgid "visually interpret dual EMG recordings from muscle pairs"
+msgstr "interpretar visualmente registros EMG duales de pares de músculos"
+
+# auto-translated: please review
+msgid "design further experiments to record from additional muscle pairs, or explore under what movement conditions an agonist becomes an antagonist and vice versa"
+msgstr "diseñar nuevos experimentos para registrar la actividad de otros pares de músculos, o investigar en qué condiciones de movimiento un agonista se convierte en antagonista y viceversa"
+
+# auto-translated: please review
+msgid "Equipment and materials"
+msgstr "Equipos y materiales"
+
+# auto-translated: please review
+msgid "EMG recording equipment, either:"
+msgstr "Equipos de registro de EMG, ya sean:"
+
+# auto-translated: please review
+msgid "2x [Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) (Backyard Brains), one for each muscle channel; will need to have some way to synchronize the recordings, e.g. event markers, or"
+msgstr "2 unidades de [Muscle SpikerBox](https://backyardbrains.com/products/muscle-spikerbox) (Backyard Brains)], una para cada canal muscular; será necesario disponer de algún método para sincronizar las grabaciones, por ejemplo, marcadores de eventos, o"
+
+# auto-translated: please review
+msgid "[Human SpikerBox](https://backyardbrains.com/products/human-spikerbox) (Backyard Brains), which has built-in dual recording channels"
+msgstr "[Human SpikerBox](https://backyardbrains.com/products/human-spikerbox) (Backyard Brains), que cuenta con dos canales de grabación integrados"
+
+# auto-translated: please review
+msgid "9V battery to power SpikerBox"
+msgstr "Pila de 9 V para alimentar el SpikerBox"
+
+# auto-translated: please review
+msgid "Round surface electrodes (any medical supply provider)"
+msgstr "Electrodos de superficie redondos (cualquier proveedor de material sanitario)"
+
+# auto-translated: please review
+msgid "Smaller tab electrodes that can be cut for smaller muscles like those in the hand (any provider)"
+msgstr "Electrodos de lengüeta más pequeños que se pueden cortar para músculos más pequeños, como los de la mano (cualquier proveedor)"
+
+# auto-translated: please review
+msgid "Cables with alligator clips to connect electrodes to SpikerBox (Backyard Brains)"
+msgstr "Cables con pinzas cocodrilo para conectar los electrodos al SpikerBox (Backyard Brains)"
+
+# auto-translated: please review
+msgid "Cable to connect SpikerBox to a computer, tablet, or smartphone (Backyard Brains)"
+msgstr "Cable para conectar el SpikerBox a un ordenador, una tableta o un smartphone (Backyard Brains)"
+
+# translated by hand: please review
+msgid "Computer, tablet, or phone with free Backyard Brains [Spike Recorder software](https://backyardbrains.com/products/byb-spike-recorder) installed"
+msgstr "Ordenador, tableta o teléfono con el [software Spike Recorder](https://backyardbrains.com/products/byb-spike-recorder) gratuito de Backyard Brains instalado"
+
+# auto-translated: please review
+msgid "Phone or tablet adaptor, 3.5mm aux to USB-C (if no aux port on devices; any provider)"
+msgstr "Adaptador para teléfono o tableta, de auxiliar de 3,5 mm a USB-C (si los dispositivos no tienen puerto auxiliar; de cualquier marca)"
+
+# auto-translated: please review
+msgid "Alcohol and cotton swabs to help remove electrodes after recording (optional)"
+msgstr "Alcohol y bastoncillos de algodón para ayudar a retirar los electrodos tras el registro (opcional)"
+
+# auto-translated: please review
+msgid "Barbell or other weights to activate muscles (optional; can also do with just body weight)"
+msgstr "Barra u otras pesas para activar los músculos (opcional; también se puede hacer solo con el peso corporal)"
+
+# auto-translated: please review
+msgid "Other indications: Wear loose clothing to permit electrode placement"
+msgstr "Otras indicaciones: Lleva ropa holgada para facilitar la colocación de los electrodos."
+
+# auto-translated: please review
+msgid "Background"
+msgstr "Antecedentes"
+
+# auto-translated: please review
+msgid "Joints of the human body"
+msgstr "Articulaciones del cuerpo humano"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "A joint is a specialized structure where two bones meet {cite:p}`levangie2011joint`. If we think back to [Ch. 1: Muscle physiology and EMG basics](chapter-1.md), joints act as fulcrums or pivot points around which movement occurs. Synovial joints, in which the bones are separated by a space within a joint capsule filled with special fluid, allow for the greatest motility, and are the most prevalent type of joint found in the human body {cite:p}`openStax_joints`. Synovial joints are further classified based on the shape of the bones, the form of their union, and the types of movement possible based on these factors ({numref}`Figure %s <QClq2ogUPX>`) ."
+msgstr "Una articulación es una estructura especializada en la que se unen dos huesos {cite:p}`levangie2011joint`. Si recordamos el [Cap. 1: Fisiología muscular y conceptos básicos del EMG](chapter-1.md), las articulaciones actúan como puntos de apoyo o pivotes en torno a los cuales se produce el movimiento. Las articulaciones sinoviales, en las que los huesos están separados por un espacio dentro de una cápsula articular llena de un líquido especial, permiten la mayor movilidad y son el tipo de articulación más frecuente en el cuerpo humano {cite:p}`openStax_joints`. Las articulaciones sinoviales se clasifican además en función de la forma de los huesos, la forma de su unión y los tipos de movimiento posibles en función de estos factores ({numref}`Figure %s <QClq2ogUPX>`)."
+
+# auto-translated: please review
+msgid "Image credit: OpenStax College, CC BY 3.0, via Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/e/ed/909_Types_of_Synovial_Joints.jpg>"
+msgstr "Crédito de la imagen: OpenStax College, CC BY 3.0, a través de Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/e/ed/909_Types_of_Synovial_Joints.jpg>"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "Some joints only allow for movement in a single plane or around a single axis of rotation (e.g. pivot joints like those that permit head rotation), while others allow for a much larger range of motion and multiple rotation angles (e.g. ball-and-socket joints in the hip or shoulder) {cite:p}`openStax_joints`. Knowing this information about the structure of different joints will be important for understanding how these joints move in response to muscle contractions or relaxations."
+msgstr "Algunas articulaciones solo permiten el movimiento en un único plano o alrededor de un único eje de rotación (por ejemplo, las articulaciones pivotantes, como las que permiten la rotación de la cabeza), mientras que otras permiten un rango de movimiento mucho mayor y múltiples ángulos de rotación (por ejemplo, las articulaciones esféricas de la cadera o el hombro) {cite:p}`openStax_joints`. Conocer esta información sobre la estructura de las diferentes articulaciones será importante para comprender cómo se mueven estas articulaciones en respuesta a las contracciones o relajaciones musculares."
+
+# auto-translated: please review
+msgid "Types of movement"
+msgstr "Tipos de movimiento"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Skeletal muscles rarely work in isolation. Rather, they work in pairs and larger groups to realize complex actions like walking. While walking may seem simple, it consists of a series of movements in which different joints in the body — including ankles, knees, and hips — change their angles, and corresponding muscles which control these joint movements must contract and relax at different moments in the cycle {cite:p}`musculoskeletal`. Physiologists (and related experts like biomechanical engineers) use a number of terms to describe how joint angles change and the direction of movement with respect to the body {cite:p}`openStax_movements`. Select types of movement are summarized in {numref}`Figure %s <quLOxq4fuy>` and discussed in more detail in the following sections."
+msgstr "Los músculos esqueléticos rara vez funcionan de forma aislada. Más bien, trabajan en pares y en grupos más grandes para llevar a cabo acciones complejas como caminar. Aunque caminar pueda parecer sencillo, consiste en una serie de movimientos en los que diferentes articulaciones del cuerpo —como los tobillos, las rodillas y las caderas— cambian de ángulo, y los músculos correspondientes que controlan estos movimientos articulares deben contraerse y relajarse en distintos momentos del ciclo {cite:p}`musculoskeletal`. Los fisiólogos (y otros expertos relacionados, como los ingenieros biomecánicos) utilizan diversos términos para describir cómo cambian los ángulos articulares y la dirección del movimiento con respecto al cuerpo {cite:p}`openStax_movements`. En {numref}`Figure %s <quLOxq4fuy>` se resumen determinados tipos de movimiento, que se analizan con más detalle en las secciones siguientes."
+
+# auto-translated: please review
+msgid "Tonye Ogele CNX, CC BY-SA 3.0, via Wikimedia Commons, <https://upload.wikimedia.org/wikipedia/commons/8/85/Body_Movements_I.jpg>"
+msgstr "Tonye Ogele CNX, CC BY-SA 3.0, vía Wikimedia Commons, <https://upload.wikimedia.org/wikipedia/commons/8/85/Body_Movements_I.jpg>"
+
+# auto-translated: please review
+msgid "Flexion and extension"
+msgstr "Flexión y extensión"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "In simplest terms, flexion involves bending of the joint, while extension involves straightening (see e.g. {numref}`Figure %s <quLOxq4fuy>`a-d). Flexion and extension occurs in several joint types, including ball-and-socket, condyloid, hinge, and saddle joints {cite:p}`openStax_movements`. For many extremities, like the fingers, arms, and legs, full extension is when the joint is at a 180{sup}`o` angle, though some texts will refer to this neutral position as 0{sup}`o`. Flexion begins when the joint angle decreases, with the final angle at full flexion depending on the joint in question. Extension begins again when the limb moves in the opposite direction and the joint angle increases. Many actions, like walking or repeated bicep curls, involve sequential cycles of flexion and extension ({numref}`Figure %s <iKYfFOGvoB>`)."
+msgstr "En términos sencillos, la flexión consiste en doblar la articulación, mientras que la extensión consiste en estirarla (véase, por ejemplo, {numref}`Figure %s <quLOxq4fuy>`a-d). La flexión y la extensión se producen en varios tipos de articulaciones, entre ellas las esféricas, las condíleas, las de bisagra y las de silla de montar {cite:p}`openStax_movements`. En muchas extremidades, como los dedos, los brazos y las piernas, la extensión completa se produce cuando la articulación forma un ángulo de 180{sup}`o`, aunque algunos textos se refieren a esta posición neutra como 0{sup}`o`. La flexión comienza cuando el ángulo de la articulación disminuye, y el ángulo final en flexión completa depende de la articulación en cuestión. La extensión comienza de nuevo cuando la extremidad se mueve en la dirección opuesta y el ángulo de la articulación aumenta. Muchas acciones, como caminar o realizar flexiones repetidas de bíceps, implican ciclos secuenciales de flexión y extensión ({numref}`Figure %s <iKYfFOGvoB>`)."
+
+# auto-translated: please review
+#, python-brace-format
+msgid "Hip movements and corresponding joint angles during the different phases of walking. The limb highlighted in the blue-green color is the one being tracked. Neutral position of the hip joint is considered to be 0{sup}`o`, flexion is a positive value, while extension is a negative value. Image credit: Musculoskeletal Key <https://musculoskeletalkey.com/biomechanics-2/>"
+msgstr "Movimientos de la cadera y ángulos articulares correspondientes durante las diferentes fases de la marcha. La extremidad resaltada en color azul verdoso es la que se está siguiendo. Se considera que la posición neutra de la articulación de la cadera es 0{sup}`o`; la flexión es un valor positivo, mientras que la extensión es un valor negativo. Crédito de la imagen: Musculoskeletal Key <https://musculoskeletalkey.com/biomechanics-2/>"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "In some joints, flexion and extension is less intuitive than bending a knee or elbow. Depending on the type of joint and its full range of motion (as seen in {numref}`Figure %s <QClq2ogUPX>`), there may be different ways that the joint angle can open or close. For example, the shoulder being a ball and socket joint with multiple angles of rotation means that the joint can extend or flex in both the vertical and horizontal directions {cite:p}`cardoso2023activity`. Select muscles participate differently in these movements. Therefore, care should be taken to correctly place electrodes depending on the joint and movements to be studied."
+msgstr "En algunas articulaciones, la flexión y la extensión resultan menos intuitivas que doblar una rodilla o un codo. Dependiendo del tipo de articulación y de su rango completo de movimiento (como se observa en {numref}`Figure %s <QClq2ogUPX>`), puede haber diferentes formas en las que el ángulo de la articulación se abra o se cierre. Por ejemplo, el hombro, al ser una articulación esférica con múltiples ángulos de rotación, puede extenderse o flexionarse tanto en dirección vertical como horizontal {cite:p}`cardoso2023activity`. En estos movimientos intervienen distintos músculos. Por lo tanto, hay que tener cuidado de colocar correctamente los electrodos en función de la articulación y de los movimientos que se vayan a estudiar."
+
+# auto-translated: please review
+msgid "Abduction and adduction"
+msgstr "Abducción y aducción"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Ball-and-socket, condyloid, and saddle joints, but not hinge joints, can also perform opposing movements called abduction and adduction (see {numref}`Figure %s <quLOxq4fuy>`e). In loose terms, abduction refers to moving away, while adduction describes moving toward, though the point of reference for movement is different depending on whether we refer to large limbs like arms and legs, or smaller extremities like fingers {cite:p}`openStax_movements`. In large limbs, the reference point is the midline of the body. For example, abduction of the arm (or more specifically, the shoulder joint) involves lifting the arm laterally away from the torso, while adduction involves lowering the arm back into resting position alongside the torso. For the fingers, abduction means moving the fingers away from one another, e.g. spreading all the fingers or moving a single finger laterally outward, and adduction means bringing them back together ({numref}`Figure %s <BVSYO3GkY2>`). With the thumb, abduction involves moving the digit away from the palm and adduction means bringing the thumb back towards the palm, but these actions can happen in the radial and palmar planes. Angles for abduction and adduction will depend on the joint. For example, the thumb can abduct out to an average of around 50{sup}`o`, while other digits typically reach maximums of 20-30{sup}`o `{cite:p}`erdogan2023evaluation`."
+msgstr "Las articulaciones esféricas, condíleas y en silla de montar, pero no las articulaciones en bisagra, también pueden realizar movimientos opuestos denominados abducción y aducción (véase {numref}`Figure %s <quLOxq4fuy>`e). En términos generales, la abducción se refiere al movimiento de alejamiento, mientras que la aducción describe el movimiento de acercamiento, aunque el punto de referencia del movimiento varía dependiendo de si nos referimos a extremidades grandes, como los brazos y las piernas, o a extremidades más pequeñas, como los dedos {cite:p}`openStax_movements`. En las extremidades grandes, el punto de referencia es la línea media del cuerpo. Por ejemplo, la abducción del brazo (o, más concretamente, de la articulación del hombro) consiste en levantar el brazo lateralmente alejándolo del torso, mientras que la aducción consiste en bajar el brazo hasta la posición de reposo junto al torso. En el caso de los dedos, la abducción significa separarlos entre sí, por ejemplo, extender todos los dedos o mover un solo dedo lateralmente hacia fuera, y la aducción significa volver a juntarlos ({numref}`Figure %s <BVSYO3GkY2>`). En el caso del pulgar, la abducción consiste en alejar el dedo de la palma de la mano y la aducción significa volver a acercarlo a la palma, aunque estos movimientos pueden producirse tanto en el plano radial como en el palmar. Los ángulos de abducción y aducción dependerán de la articulación. Por ejemplo, el pulgar puede abducirse hasta un promedio de unos 50{sup}`o`, mientras que los demás dedos suelen alcanzar máximos de entre 20 y 30{sup}`o `{cite:p}`erdogan2023evaluation`."
+
+# auto-translated: please review
+msgid "Image credit: Modified from <https://doi.org/10.1371/journal.pone.0276799> under the terms of the CC BY license."
+msgstr "Crédito de la imagen: Modificada a partir de <https://doi.org/10.1371/journal.pone.0276799> bajo los términos de la licencia CC BY."
+
+# auto-translated: please review
+msgid "Elevation and depression"
+msgstr "Elevación y depresión"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "As the terms indicate, elevation is an upward movement, while depression is downward {cite:p}`openStax_movements`. These movements occur in the vertical (coronal) plane and only in a limited number of joints. One example is the elevation and depression involved in a shoulder shrug. While this movement may seem simple, it involves the participation of multiple joints, including the sternoclavicular (SC). acromioclavicular (AC), and scapulothoracic (ST) joints {cite:p}`dvir1978shoulder`. In contrast to movements like flexion/extension or abduction/adduction, the elevation-opposing movement of depression may not always require active muscle contraction. In the case of shoulder depression, a good portion of the movement is due to relaxation of the upper trapezius and downward movement due to gravity {cite:p}`cowan2023back`. However, some muscles (lower trapezius, pectoralis muscles, etc.) may engage, especially if moving the shoulder down beyond the relaxed level. If and when these muscles activate will be important for. understanding what might happen with their electrical signals measured via EMG."
+msgstr "Como indican los términos, la elevación es un movimiento hacia arriba, mientras que la depresión es hacia abajo {cite:p}`openStax_movements`. Estos movimientos se producen en el plano vertical (coronal) y solo en un número limitado de articulaciones. Un ejemplo es la elevación y la depresión que se producen al encoger los hombros. Aunque este movimiento pueda parecer sencillo, en él intervienen múltiples articulaciones, entre ellas la esternoclavicular (SC), la acromioclavicular (AC) y la escapulotorácica (ST) {cite:p}`dvir1978shoulder`. A diferencia de movimientos como la flexión/extensión o la abducción/aducción, el movimiento de depresión —opuesto a la elevación— no siempre requiere una contracción muscular activa. En el caso de la depresión del hombro, una buena parte del movimiento se debe a la relajación del trapecio superior y al movimiento hacia abajo provocado por la gravedad {cite:p}`cowan2023back`. Sin embargo, algunos músculos (el trapecio inferior, los músculos pectorales, etc.) pueden activarse, especialmente si se mueve el hombro hacia abajo más allá del nivel de relajación. El momento en que estos músculos se activen será importante para comprender qué podría ocurrir con sus señales eléctricas medidas mediante EMG."
+
+# auto-translated: please review
+msgid "Study questions"
+msgstr "Preguntas del estudio"
+
+# auto-translated: please review
+msgid "What other types of opposing movements occur in the human body? Name and briefly describe each."
+msgstr "¿Qué otros tipos de movimientos opuestos se producen en el cuerpo humano? Nómbralos y descríbelos brevemente."
+
+# auto-translated: please review
+msgid "What would be another example of elevation/depression in the human body? Which joint(s) and muscles are involved and how might you record their activity?"
+msgstr "¿Qué otro ejemplo de elevación o depresión se podría dar en el cuerpo humano? ¿Qué articulaciones y músculos intervienen y cómo se podría registrar su actividad?"
+
+# auto-translated: please review
+msgid "Will you be able to record any and all muscles involved in flexion/extension, abduction/adduction, or elevation/depression? Why or why not? What might be some limiting factors?"
+msgstr "¿Podrás registrar todos y cada uno de los músculos implicados en la flexión/extensión, la abducción/aducción o la elevación/depresión? ¿Por qué sí o por qué no? ¿Cuáles podrían ser algunos factores limitantes?"
+
+# auto-translated: please review
+msgid "Muscle pairs"
+msgstr "Pares musculares"
+
+# auto-translated: please review
+msgid "Agonists and antagonists"
+msgstr "Agonistas y antagonistas"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Opposing movements like flexion and extension are accomplished by agonist and antagonist muscles, known collectively as antagonistic pairs {cite:p}`tortora2018principles`. The classic example of such a pair includes the biceps and triceps muscles. However, which muscle is labelled the agonist or antagonist will depend on the movement being studied {cite:p}`openStax_lever`. The agonist is also called the ‘primer mover’, meaning it is the primary muscle involved in carrying out a specific action. So, the biceps brachii is the prime mover or agonist when examining flexion of the arm, while the triceps brachii fulfills that role in extension ({numref}`Figure %s <oxikRm83EQ>`). If we perform repeated biceps curls, lifting and lowering a weight, we will see alternating cycles of contraction and relaxation in the two muscles."
+msgstr "Los movimientos opuestos, como la flexión y la extensión, son realizados por músculos agonistas y antagonistas, conocidos colectivamente como pares antagonistas {cite:p}`tortora2018principles`. El ejemplo clásico de uno de estos pares lo constituyen los músculos bíceps y tríceps. Sin embargo, qué músculo se considera agonista o antagonista dependerá del movimiento que se esté estudiando {cite:p}`openStax_lever`. Al agonista también se le denomina «motor principal», lo que significa que es el músculo principal implicado en la realización de una acción específica. Así, el bíceps braquial es el motor principal o agonista cuando se analiza la flexión del brazo, mientras que el tríceps braquial desempeña ese papel en la extensión ({numref}`Figure %s <oxikRm83EQ>`). Si realizamos flexiones de bíceps repetidas, levantando y bajando una pesa, observaremos ciclos alternos de contracción y relajación en ambos músculos."
+
+# auto-translated: please review
+msgid "The biceps shortens or contracts and the triceps lengthens or relaxes during arm flexion (left). The triceps shortens or contracts and the biceps lengthens or relaxes during arm extension (right). Image source: Tudor & Deaconescu <https://www.researchgate.net/figure/Agonist-antagonist-operation-of-the-biceps-and-triceps_fig2_326597252>"
+msgstr "El bíceps se acorta o se contrae y el tríceps se alarga o se relaja durante la flexión del brazo (izquierda). El tríceps se acorta o se contrae y el bíceps se alarga o se relaja durante la extensión del brazo (derecha). Fuente de la imagen: Tudor & Deaconescu <https://www.researchgate.net/figure/Agonist-antagonist-operation-of-the-biceps-and-triceps_fig2_326597252>"
+
+# auto-translated: please review
+msgid "Which other muscles are considered antagonistic pairs? Create a table listing the muscle names, their functions, and which acts as the agonist or antagonist in each case."
+msgstr "¿Qué otros músculos se consideran pares antagonistas? Elabora una tabla en la que figuren los nombres de los músculos, sus funciones y cuál de ellos actúa como agonista o antagonista en cada caso."
+
+# auto-translated: please review
+msgid "Will you be able to record EMGs from all the antagonistic pairs listed in exercise 1? What might be some limiting factors?"
+msgstr "¿Podrás registrar los EMG de todos los pares antagonistas que aparecen en el ejercicio 1? ¿Cuáles podrían ser algunos de los factores limitantes?"
+
+# auto-translated: please review
+msgid "Synergists"
+msgstr "Sinergistas"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Instead of opposing each others actions, some muscles work together. These synergists can act to stabilize a joint to ensure that movement happens only in the desired direction {cite:p}`openStax_lever, tortora2018principles`. Or, synergists can also aid in the contraction itself by providing additional force. Continuing with the same example as above — arm flexion — the agonist is often considered the biceps brachii, while the brachialis and brachioradialis are designated as synergists ({numref}`Figure %s <lnZL7Lff4l>`)."
+msgstr "En lugar de oponerse entre sí, algunos músculos trabajan juntos. Estos sinérgicos pueden actuar para estabilizar una articulación y garantizar que el movimiento se produzca únicamente en la dirección deseada {cite:p}`openStax_lever, tortora2018principles`. O bien, los sinérgicos también pueden contribuir a la propia contracción aportando fuerza adicional. Siguiendo con el mismo ejemplo anterior —la flexión del brazo—, a menudo se considera que el agonista es el bíceps braquial, mientras que el braquial y el braquiorradial se designan como sinérgicos ({numref}`Figure %s <lnZL7Lff4l>`)."
+
+# auto-translated: please review
+msgid "Prime mover and synergists shown with full set of muscles (left) and with biceps dissected out to show muscles below. Image source: OpenStax College, CC BY-SA 3.0, via Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/9/96/Biceps_Muscle_CNX.jpg>"
+msgstr "Músculo principal y músculos sinérgicos representados con el conjunto completo de músculos (izquierda) y con el bíceps aislado para mostrar los músculos subyacentes. Fuente de la imagen: OpenStax College, CC BY-SA 3.0, a través de Wikimedia Commons <https://upload.wikimedia.org/wikipedia/commons/9/96/Biceps_Muscle_CNX.jpg>"
+
+# auto-translated: please review
+#, python-brace-format
+msgid "Interestingly, in other references, the brachialis muscle is labelled as the primary mover for arm flexion, since it generates significantly more force during this action than the biceps. However, the relative contribution of the two muscles can depend on the position of the forearm during movement. The biceps may contribute less force during flexion if the forearm is pronated (palm of the hand facing downward) but more force if it is supinated (face upward) {cite:p}`mansfield2019structure, plantz2023back`. Could you test this in your EMG experiments?"
+msgstr "Curiosamente, en otras fuentes, el músculo braquial se considera el principal responsable de la flexión del brazo, ya que genera una fuerza significativamente mayor durante esta acción que el bíceps. Sin embargo, la contribución relativa de ambos músculos puede depender de la posición del antebrazo durante el movimiento. El bíceps puede aportar menos fuerza durante la flexión si el antebrazo está en pronación (la palma de la mano mirando hacia abajo), pero más fuerza si está en supinación (mirando hacia arriba) {cite:p}`mansfield2019structure, plantz2023back`. ¿Podrías comprobar esto en tus experimentos de EMG?"
+
+# auto-translated: please review
+msgid "Experimental protocol"
+msgstr "Protocolo experimental"
+
+# auto-translated: please review
+msgid "Set up the dual EMG recording"
+msgstr "Configurar el registro doble de EMG"
+
+# auto-translated: please review
+msgid "Place two surface electrodes over the bicep muscle, in parallel with the muscle fibers, and one on the back of the hand or wrist to serve as the reference/ground"
+msgstr "Coloca dos electrodos de superficie sobre el músculo bíceps, en paralelo a las fibras musculares, y uno en el dorso de la mano o en la muñeca para que sirva de referencia o toma de tierra."
+
+# auto-translated: please review
+msgid "Place another two surface electrodes over the tricep muscle in parallel with the muscle fibers; you can use the reference electrode already on the back of the hand as a common ground"
+msgstr "Coloca otros dos electrodos de superficie sobre el tríceps, en paralelo a las fibras musculares; puedes utilizar el electrodo de referencia que ya tienes en el dorso de la mano como toma de tierra común."
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "If working with a dual channel SpikerBox (Muscle SpikerBox Pro or the Human SpikerBox), attach two red clips from one of the orange cables to the electrodes over one muscle, and then do the same with the other muscle; both black clips can be connected to the same ground electrode; connect the two orange cables to their corresponding ports on the SpikerBox ({numref}`Figure %s <oI7Gxpn4ek>`)"
+msgstr "Si trabajas con un SpikerBox de doble canal (Muscle SpikerBox Pro o Human SpikerBox), conecta dos pinzas rojas de uno de los cables naranjas a los electrodos situados sobre un músculo y, a continuación, haz lo mismo con el otro músculo; las dos pinzas negras se pueden conectar al mismo electrodo de tierra; conecta los dos cables naranjas a sus puertos correspondientes en el SpikerBox ({numref}`Figure %s <oI7Gxpn4ek>`)"
+
+# auto-translated: please review
+msgid "If using two separate Muscle SpikerBoxes with only one channel each, carry out the steps in stage 1 and 2 of the [Ch. 1: Muscle physiology and EMG basics ](chapter-1.md)experimental protocol to set up the recording devices; you will need two separate phones and two people to press record at the same instant so that the recordings from the two muscles can later be synced (only do if equipment in bullet 3 is not available)"
+msgstr "Si utilizas dos Muscle SpikerBoxes independientes con un solo canal cada uno, sigue los pasos de las fases 1 y 2 del [Canal 1: Fisiología muscular y conceptos básicos de EMG ](chapter-1.md)protocolo experimental para configurar los dispositivos de registro; necesitarás dos teléfonos distintos y dos personas que pulsen «grabar» al mismo tiempo para que las grabaciones de los dos músculos puedan sincronizarse posteriormente (hazlo solo si no dispones del equipo indicado en el punto 3)"
+
+# auto-translated: please review
+msgid "Human SpikerBox from Backyard Brains showing a dual muscle recording. Note that in this case, the volunteer has used their metal ring as a ground instead of a round electrode. Image credit: <https://backyardbrains.com/products/human-spikerbox>"
+msgstr "SpikerBox humano de Backyard Brains en el que se muestra un registro muscular doble. Obsérvese que, en este caso, el voluntario ha utilizado su anillo metálico como toma de tierra en lugar de un electrodo redondo. Crédito de la imagen: <https://backyardbrains.com/products/human-spikerbox>"
+
+# auto-translated: please review
+msgid "Studying flexion and extension"
+msgstr "Estudio de la flexión y la extensión"
+
+# auto-translated: please review
+msgid "Ask the volunteer to stand or sit such that their arm can move freely and is either hanging or resting in a relaxed position; if sitting, make sure arm can extend out fully without being impeded by the chair"
+msgstr "Pide al voluntario que se ponga de pie o se siente de tal forma que pueda mover el brazo con libertad y que este cuelgue o descanse en una posición relajada; si está sentado, asegúrate de que pueda extender el brazo por completo sin que la silla se lo impida."
+
+# auto-translated: please review
+msgid "Begin by asking the subject to flex and extend their am without any weight, and record the two EMG signals; describe what you see in terms of the activation of the bicep and tricep as the arm moves"
+msgstr "Empieza pidiendo al sujeto que flexione y extienda el brazo sin peso alguno, y registra las dos señales de EMG; describe lo que observas en cuanto a la activación del bíceps y el tríceps a medida que se mueve el brazo."
+
+# auto-translated: please review
+msgid "Repeat the flexion and extension a few times during the recording, and then try varying the force applied to the muscles, the maximum angles of the joints, and the speed of the movements"
+msgstr "Repite la flexión y la extensión varias veces durante la grabación y, a continuación, intenta variar la fuerza aplicada a los músculos, los ángulos máximos de las articulaciones y la velocidad de los movimientos."
+
+# auto-translated: please review
+msgid "Now give the subject a barbell (ideal weight will depend on the volunteer’s strength); ask the volunteer to lift the weight by flexing and then lower the weight by extending their arm; describe how this compares to the muscle activation you saw for points 2 and 3"
+msgstr "Ahora entrega al participante una barra (el peso ideal dependerá de la fuerza del voluntario); pídele que levante el peso flexionando el brazo y que luego lo baje extendiéndolo; describe en qué se diferencia esto de la activación muscular que has observado en los puntos 2 y 3."
+
+# auto-translated: please review
+msgid "Again, repeat the activity a few times during the recording, and then try varying the maximum angles of the joints, the speed of the movements, and the weight used"
+msgstr "Vuelve a repetir la actividad varias veces durante la grabación y, a continuación, intenta variar los ángulos máximos de las articulaciones, la velocidad de los movimientos y el peso utilizado."
+
+# auto-translated: please review
+msgid "Repeat this protocol but now for a different movement is which the triceps acts as the prime mover/agonist and the biceps is the antagonist"
+msgstr "Repite este protocolo, pero esta vez con un movimiento diferente en el que el tríceps actúe como músculo principal o agonista y el bíceps como antagonista."
+
+# auto-translated: please review
+msgid "Repeat this protocol for muscle pairs other than the biceps and triceps; think about where else in the body you could study flexion and extension, and where you will need to place the electrodes"
+msgstr "Repite este protocolo con otros pares de músculos además de los bíceps y los tríceps; piensa en qué otras partes del cuerpo podrías estudiar la flexión y la extensión, y dónde tendrás que colocar los electrodos."
+
+# auto-translated: please review
+msgid "Studying abduction and adduction"
+msgstr "Estudio de la abducción y la aducción"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Repeat the general steps in {numref}`Section %s <UmjcfszrGT>` to set up the recordings, but now for finger abductor (dorsal interossei) and adductor (palmar interoosei) muscles"
+msgstr "Repite los pasos generales descritos en {numref}`Section %s <UmjcfszrGT>` para configurar las grabaciones, pero esta vez para los músculos abductores de los dedos (interóseos dorsales) y aductores de los dedos (interóseos palmares)."
+
+# auto-translated: please review
+msgid "Place two surface electrodes on the dorsal muscle and two on the palmar muscles, with the exact location depending on which finger or digit is being studied. Because of the size of the muscles and small areas, use tab electrodes that can be cut to size"
+msgstr "Coloca dos electrodos de superficie en el músculo dorsal y dos en los músculos palmares; la ubicación exacta dependerá del dedo que se esté estudiando. Debido al tamaño de los músculos y a que se trata de zonas pequeñas, utiliza electrodos en forma de lengüeta que se puedan cortar a medida."
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Place a common ground electrode on the wrist, and attach all clips as in {numref}`Section %s <UmjcfszrGT>`"
+msgstr "Coloca un electrodo de tierra común en la muñeca y conecta todas las pinzas tal y como se indica en {numref}`Section %s <UmjcfszrGT>`."
+
+# auto-translated: please review
+msgid "Repeatedly move the digit of interest away from the midline (abduction) and back toward the midline (adduction)"
+msgstr "Mueve repetidamente el dedo en cuestión alejándolo de la línea media (abducción) y volviéndolo a acercar a la línea media (aducción)."
+
+# auto-translated: please review
+msgid "Try varying the force, moving the finger slowly outward or slowly inward and then holding at the maximum position for several seconds"
+msgstr "Intenta variar la fuerza, moviendo el dedo lentamente hacia fuera o hacia dentro y, a continuación, manteniéndolo en la posición máxima durante varios segundos."
+
+# auto-translated: please review
+msgid "Compare the recording when moving the finger in the horizontal plane versus moving it vertically, i.e. lifting the finger up and down"
+msgstr "Compara el registro obtenido al mover el dedo en el plano horizontal con el obtenido al moverlo verticalmente, es decir, al levantar y bajar el dedo."
+
+# auto-translated: please review
+msgid "Compare the recording when moving the finger actively (performing a contraction) versus passively, i.e. using another finger to displace the finger of interest while not contracting"
+msgstr "Compara el registro obtenido al mover el dedo de forma activa (realizando una contracción) con el obtenido de forma pasiva, es decir, utilizando otro dedo para desplazar el dedo en cuestión sin contraerlo."
+
+# auto-translated: please review
+msgid "Studying elevation and depression"
+msgstr "Estudio de las elevaciones y las depresiones"
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Repeat the general steps in {numref}`Section %s <UmjcfszrGT>` to set up the recordings, but now for mandibular muscles controlling elevation (masseter) and depression (lateral pterygoid)"
+msgstr "Repite los pasos generales descritos en {numref}`Section %s <UmjcfszrGT>` para configurar las grabaciones, pero ahora para los músculos mandibulares que controlan la elevación (masetero) y la depresión (pterigoideo lateral)."
+
+# auto-translated: please review
+msgid "Place two surface electrodes on the masseter (vertical placement) and two on the lateral pterygoid (horizontal placement). Because of the size of the muscles and small areas, use smaller round electrodes, e.g. pediatric size (40mm diameter)"
+msgstr "Coloca dos electrodos de superficie en el masetero (colocación vertical) y dos en el pterigoideo lateral (colocación horizontal). Debido al tamaño de los músculos y a que se trata de zonas pequeñas, utiliza electrodos redondos más pequeños, por ejemplo, de tamaño pediátrico (40 mm de diámetro)."
+
+# auto-translated: please review
+#, python-brace-format, python-format
+msgid "Place a common ground electrode over the mastoid process behind the ear, and attach all clips as in {numref}`Section %s <UmjcfszrGT>`"
+msgstr "Coloca un electrodo de tierra común sobre la apófisis mastoides, detrás de la oreja, y conecta todas las pinzas tal y como se indica en {numref}`Section %s <UmjcfszrGT>`."
+
+# auto-translated: please review
+msgid "Repeatedly open (depress) and close (elevate) the jaw"
+msgstr "Abre (baja) y cierra (sube) la mandíbula varias veces"
+
+# auto-translated: please review
+msgid "Try varying the force, opening and closing the jaw slowly and then holding at the maximum open or clenched position for several seconds"
+msgstr "Intenta variar la fuerza, abriendo y cerrando la mandíbula lentamente y, a continuación, manteniéndola en la posición de máxima apertura o de máxima opresión durante varios segundos."
+
+# auto-translated: please review
+msgid "Compare the recording when performing elevation and depression versus other actions like chewing or smiling"
+msgstr "Compara la grabación al realizar movimientos de elevación y depresión con la de otras acciones, como masticar o sonreír."
+
+# auto-translated: please review
+msgid "References"
+msgstr "Referencias"
